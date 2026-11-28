@@ -8,7 +8,8 @@ tags: ["Aachen", "Elements", "Mindfulness", "Beverau", "Donkey Trail", "Urban cl
 # The breath of the city
 ## Why the protection of the Beverau and the Donkey Trail goes beyond climate.
 
-There are places in a city that one hardly notices as spectacular in everyday life, yet which, like silent organs, keep the entire organism alive. In Aachen's southeast, where the dense development of the neighborhoods gradually gives way to wide meadows, old streams, and shady forest edges, lies such a place: the Beverau with its donkey path. Those who walk this path not only leave the noise of the streets behind but enter a space for breathing freely, for encounters, and for a vibrant connection with the earth. But this very unassuming treasure is at the heart of a fundamental debate that extends far beyond mere urban planning.
+There are places in a city that one hardly notices as spectacular in everyday life, yet which, like silent organs, keep the entire organism alive. In Aachen's southeast, where the dense development of the neighborhoods gradually gives way to wide meadows, old streams, and shady forest edges, lies such a place: the Beverau with its donkey path. Those who walk this path not only leave the noise of the streets behind but enter a space for breathing freely, for encounters, and for a vibrant connection with the earth. But this very unassuming treasure is at the heart of a fundamental debate that extends far beyond mere urban planning. More Informations you can find out at [Eselweg-Retten.de](https://eselsweg-retten.de/). 
+
 
 ### The invisible life insurance of the boiler
 

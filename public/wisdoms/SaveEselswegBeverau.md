@@ -11,7 +11,8 @@ categories: ["home", "science"]
 # Der Atem der Stadt
 ## Warum der Schutz der Beverau und des Eselswegs über das Klima hinausweist
 
-Es gibt Orte in einer Stadt, die man im Alltag kaum als spektakulär wahrnimmt und die doch wie stille Organe den gesamten Organismus am Leben erhalten. Im Aachener Südosten, dort, wo die dichte Bebauung der Viertel allmählich in weite Wiesen, alte Bachläufe und schattige Waldränder übergeht, liegt ein solcher Ort: die Beverau mit dem Eselsweg. Wer diesen Pfad beschreitet, verlässt nicht bloß den Lärm der Straßen, sondern tritt ein in einen Raum des Durchatmens, der Begegnung und der lebendigen Erdung. Doch genau dieser unscheinbare Schatz steht im Zentrum einer grundlegenden Auseinandersetzung, die weit über eine bloße Flächenplanung hinausreicht.
+Es gibt Orte in einer Stadt, die man im Alltag kaum als spektakulär wahrnimmt und die doch wie stille Organe den gesamten Organismus am Leben erhalten. Im Aachener Südosten, dort, wo die dichte Bebauung der Viertel allmählich in weite Wiesen, alte Bachläufe und schattige Waldränder übergeht, liegt ein solcher Ort: die Beverau mit dem Eselsweg. Wer diesen Pfad beschreitet, verlässt nicht bloß den Lärm der Straßen, sondern tritt ein in einen Raum des Durchatmens, der Begegnung und der lebendigen Erdung. Doch genau dieser unscheinbare Schatz steht im Zentrum einer grundlegenden Auseinandersetzung, die weit über eine bloße Flächenplanung hinausreicht. Mehr Information findest auch unter [Eselweg-Retten.de](https://eselsweg-retten.de/). 
+
 
 ### Die unsichtbare Lebensversicherung des Kessels
 
