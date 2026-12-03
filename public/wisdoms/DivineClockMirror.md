@@ -33,6 +33,16 @@ Doch jedes Spiegeln birgt eine feine Spannung. Wer ein lebendiges Geschehen verm
 
 ### Die Spiegelung an der Gleichheit
 
+[image:DivineClockMirror2|DivineClockMirror2]
+*Herz-Funktion*
+$$f(x) = x - \frac{e}{2} \cdot x^{e^{1-e}} \cdot (1 - x) \cdot e^x \quad \{0 \le x \le 1\}$$
+$$g(x) = x + \sqrt{2}\ln(e + 1) \cdot \ln\big(1 + x(1 - x)\big) \quad \{0 \le x \le 1\}$$
+
+*Flächeninhalt*
+$$A_{\text{Herz}} = 2 \cdot \int_{0}^{1} \big(x - f(x)\big)\,dx = \sum_{n=0}^{\infty} \frac{e}{n! \cdot (n + e^{1-e} + 1) \cdot (n + e^{1-e} + 2)} $$
+$$A_{\text{Herz}} = \int_{0}^{1} \big(g(x) - f(x)\big)\,dx \approx 0{,}3291 + 0{,}2855 = 0{,}6146\text{ FE}$$
+
+
 Im Koordinatenraum liegt zwischen Exponentialfunktion und Logarithmus die Linie der Gleichheit, auf der beide Achsen denselben Wert tragen. Dort vertauschen sich Hinweg und Rückweg, Stand und Dauer, Fülle und Maß. An dieser Achse wird sichtbar, wie eng beide Seiten miteinander verwoben sind: Dass das Göttliche die Uhr ist – als natürlicher Logarithmus aus der Natur erwachsen –, die versucht, die Natur in der Zahl $e$ zu spiegeln, ohne sie jemals ganz in einem bloßen Takt einfangen zu können.
 
 So bleibt zwischen dem lebendigen Werden, dem stillen Zerfall und dem messenden Blick ein leiser Dialog. Die Natur schreibt ihre Geschichte in Wachstum und Vergänglichkeit, und die Uhr hält den Spiegel vor – damit das Lebendige sich im Maß erkennt und das Maß seine lebendige Wurzel nicht vergisst.

@@ -30,6 +30,15 @@ Yet every reflection carries a subtle tension. Those who miss a living, breathin
 
 ### The reflection on equality
 
+[image:DivineClockMirror2|DivineClockMirror2]
+*Heart-Function*
+$$f(x) = x - \frac{e}{2} \cdot x^{e^{1-e}} \cdot (1 - x) \cdot e^x \quad \{0 \le x \le 1\}$$
+$$g(x) = x + \sqrt{2}\ln(e + 1) \cdot \ln\big(1 + x(1 - x)\big) \quad \{0 \le x \le 1\}$$
+
+*Area*
+$$A_{\text{Herz}} = 2 \cdot \int_{0}^{1} \big(x - f(x)\big)\,dx = \sum_{n=0}^{\infty} \frac{e}{n! \cdot (n + e^{1-e} + 1) \cdot (n + e^{1-e} + 2)} $$
+$$A_{\text{Herz}} = \int_{0}^{1} \big(g(x) - f(x)\big)\,dx \approx 0{,}3291 + 0{,}2855 = 0{,}6146\text{ FE}$$
+
 In coordinate space, the line of equality lies between the exponential function and the logarithm, where both axes bear the same value. There, outward and return paths, static position and duration, fullness and measure are interchanged. This axis reveals how closely intertwined both sides are: that the divine is the clock—born from nature as a natural logarithm—which attempts to reflect nature in the number $e$ , without ever being able to fully capture it in a mere beat.
 
 Thus, a quiet dialogue remains between vibrant becoming, silent decay, and the measuring gaze. Nature writes its story in growth and transience, and the clock holds up a mirror – so that the living recognizes itself in measure, and measure does not forget its living root.
