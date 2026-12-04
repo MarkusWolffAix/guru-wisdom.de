@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use App\Web\NotFound\NotFoundHandler;
+use App\Web\Shared\CacheControlMiddleware;
 use App\Web\Shared\LocaleMiddleware;
 use App\Web\Shared\SecurityHeadersMiddleware;
 use Yiisoft\DataResponse\Middleware\FormatDataResponse;
@@ -29,6 +30,7 @@ return [
                 'withMiddlewares()' => [
                     [
                         SecurityHeadersMiddleware::class, // outermost, so error pages get the headers too
+                        CacheControlMiddleware::class, // outside ErrorCatcher, so 404/500 get no-store
                         ErrorCatcher::class,
                         // No SessionMiddleware/CsrfTokenMiddleware: the site has no forms, and a session
                         // cookie on every page would stop Cloudflare from caching the HTML.
