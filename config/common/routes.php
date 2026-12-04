@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use App\Web\Contact\Action as ContactAction;
+use App\Web\Hit\Action as HitAction;
 use App\Web\Imprint\Action as ImprintAction;
 use App\Web\Privacy\Action as PrivacyAction;
 use App\Web\Robots\Action as RobotsAction;
@@ -37,6 +38,11 @@ return [
     Route::get('/robots.txt')
         ->name('robots')
         ->action([RobotsAction::class, 'handle']),
+
+    // 📊 Reader count: invisible 1x1 image on every wisdom page, never cached (see App\Web\Hit\Action)
+    Route::get('/hit/{id:\w+}')
+        ->name('hit')
+        ->action([HitAction::class, 'handle']),
 
     // 📜 Overview of all words of wisdom (Index)
     Route::get('/')

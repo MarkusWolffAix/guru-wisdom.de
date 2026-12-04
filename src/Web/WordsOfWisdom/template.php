@@ -158,6 +158,10 @@ $jsonLd = json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICO
         </div> <! close text-container -->
       </div> <! close wisdom-card -->
     </div> <! close d-flex -->
+<?php if (empty($isDraft) && empty($scheduledFor)): ?>
+    <?php // Reader count: plain image, no JavaScript, no cookie, never cached (App\Web\Hit\Action) ?>
+    <img src="/hit/<?= Html::encode($id) ?>" width="1" height="1" alt="" aria-hidden="true" style="position:absolute;left:-9999px">
+<?php endif; ?>
 <?php
 // Auto height for own HTML pages embedded with [html:Name|Title|Height]:
 // the script is only loaded when this wisdom actually embeds such a page.
