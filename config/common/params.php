@@ -43,6 +43,12 @@ return [
         'defaultCategory' => 'app', 
     ],
 
+    // No route cache: it lives on the persistent runtime volume and survived deploys, so a new route
+    // (/hit/{id}) answered 404 on test20. With a dozen routes the cache saves nothing measurable.
+    'yiisoft/router-fastroute' => [
+        'enableCache' => false,
+    ],
+
     'locales' => [
         'available' => ['de', 'en'],
         'default' => 'de',
