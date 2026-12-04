@@ -40,11 +40,19 @@
     <h3>Anfrage per E-Mail oder Telefon</h3>
     <p>Wenn Sie uns per E-Mail oder Telefon kontaktieren, wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter. Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sofern diese abgefragt wurde.</p>
 
-    <h3>Server-Log-Dateien</h3>
-    <p>Der Provider der Seiten erhebt und speichert automatisch Informationen in Server-Log-Dateien (Browsertyp, Betriebssystem, Referrer URL, Hostname des Rechners, Uhrzeit der Anfrage, IP-Adresse). Die IP-Adresse gilt nach Art. 4 Nr. 1 DSGVO als personenbezogenes Datum. Grundlage für die Datenverarbeitung ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der technisch fehlerfreien Darstellung und Optimierung der Website).</p>
+    <h3>Hosting und Content Delivery Network</h3>
+    <p>Diese Website wird bei der Hetzner Online GmbH, Industriestr. 25, 91710 Gunzenhausen, Deutschland, auf Servern in Deutschland und Finnland betrieben. Bilder, Audiodateien und Videos liegen ebenfalls bei Hetzner (Object Storage in der EU).</p>
+    <p>Alle Aufrufe laufen über das Content Delivery Network (CDN) der Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA. Cloudflare leitet die Anfragen an unsere Server weiter, hält Seiten für kurze Zeit zwischengespeichert und schützt die Website vor Angriffen. Dabei verarbeitet Cloudflare insbesondere Ihre IP-Adresse und die technischen Angaben Ihres Browsers. Eine Übermittlung in die USA ist dabei nicht ausgeschlossen. Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert, auf dessen Grundlage die Übermittlung erfolgt (Art. 45 DSGVO). Weitere Informationen: <a href="https://www.cloudflare.com/de-de/privacypolicy/" target="_blank" rel="noopener">https://www.cloudflare.com/de-de/privacypolicy/</a>.</p>
+    <p>Hetzner und Cloudflare verarbeiten die Daten als Auftragsverarbeiter in unserem Auftrag (Art. 28 DSGVO). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren, schnellen und zuverlässigen Bereitstellung der Website).</p>
 
-    <h3>Cookies und Consent-Management</h3>
-    <p>Unsere Website verwendet ausschließlich technisch notwendige Cookies, für die keine vorherige Einwilligung erforderlich ist, ausser es wird explizit darauf hingewiesen.</p>
+    <h3>Server-Log-Dateien</h3>
+    <p>Beim Aufruf unserer Website speichern unsere Server automatisch Informationen in Log-Dateien: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Referrer-URL, Browsertyp und Betriebssystem. Die IP-Adresse gilt nach Art. 4 Nr. 1 DSGVO als personenbezogenes Datum. Die Speicherung dient der Sicherheit (Erkennen und Abwehren von Angriffen) und dem fehlerfreien Betrieb der Website. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Die Log-Dateien werden nach 14 Tagen automatisch gelöscht.</p>
+
+    <h3>Reichweitenmessung ohne Cookies</h3>
+    <p>Um zu erfahren, welche Inhalte gelesen werden, enthält jede Weisheit ein unsichtbares Bild, das beim Aufruf von unserem eigenen Server geladen wird. Dabei werden keine Cookies gesetzt, kein JavaScript ausgeführt, keine Informationen auf Ihrem Gerät gespeichert oder ausgelesen und keine Daten an Dritte weitergegeben. Aus den Log-Dateien erstellen wir Statistiken (aufgerufene Seite, Uhrzeit, Land, Browsertyp). Die IP-Adresse wird dafür vorher gekürzt, sodass die Statistiken keinen Personenbezug haben. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer bedarfsgerechten Gestaltung unseres Angebots). Sie können der Verarbeitung nach Art. 21 DSGVO jederzeit widersprechen, zum Beispiel per E-Mail an die oben genannte Adresse.</p>
+
+    <h3>Cookies</h3>
+    <p>Unsere Website setzt keine Cookies.</p>
 </section>
 
 <section>
@@ -57,5 +65,5 @@
     <p>Betreiber ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Durch die Aktivierung des Videos mittels der Zwei-Klick-Lösung wird eine Verbindung zu den Servern von YouTube hergestellt und dem YouTube-Server mitgeteilt, welche unserer Seiten Sie besucht haben. Weitere Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschutzerklärung von YouTube unter: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.</p>
 
     <h3>Spotify</h3>
-    <p>Anbieter des Spotify-Plugins ist die Spotify AB, Birger Jarlsgatan 61, 113 56 Stockholm, Schweden. Wenn Sie der Nutzung über die Zwei-Klick-Lösung zustimmen, wird eine direkte Verbindung zwischen Ihrem Browser und den Spotify-Servern hergestellt. Die Einwilligung ist jederzeit durch Neuladen der Seite oder über die Cookie-Einstellungen widerrufbar. Weitere Informationen finden Sie in der Datenschutzerklärung von Spotify: <a href="https://www.spotify.com/de/legal/privacy-policy/" target="_blank" rel="noopener">https://www.spotify.com/de/legal/privacy-policy/</a>.</p>
+    <p>Anbieter des Spotify-Plugins ist die Spotify AB, Birger Jarlsgatan 61, 113 56 Stockholm, Schweden. Wenn Sie der Nutzung über die Zwei-Klick-Lösung zustimmen, wird eine direkte Verbindung zwischen Ihrem Browser und den Spotify-Servern hergestellt. Die Einwilligung ist jederzeit durch Neuladen der Seite widerrufbar. Weitere Informationen finden Sie in der Datenschutzerklärung von Spotify: <a href="https://www.spotify.com/de/legal/privacy-policy/" target="_blank" rel="noopener">https://www.spotify.com/de/legal/privacy-policy/</a>.</p>
 </section>
