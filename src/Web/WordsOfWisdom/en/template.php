@@ -165,9 +165,11 @@ if (str_contains($wisdomText, 'data-autoheight="true"')) {
     $this->registerJsFile('/js/htmlEmbed.js', WebView::POSITION_HEAD, ['defer' => true]);
 }
 
-$needsMathJax = str_contains($wisdomText, '$') || str_contains($wisdomText, '\[');
+// Only real formulas: $$...$$, \[...\], \(...\) or $x$ (no space after the opening or before the
+// closing $), so a price like "5 $" does not load MathJax.
+$needsMathJax = preg_match('/\$\$|\\\\\[|\\\\\(|\$[^\s$][^$\n]*?(?<!\s)\$/', $wisdomText) === 1;
 
-// Wenn ja, registrieren wir das CDN-Skript für diese Seite
+// Wenn ja, registrieren wir das MathJax-Skript für diese Seite
 if ($needsMathJax) {
 // 1. External MathJax script to render LaTeX formulas within the markdown content.
 // In Yii3, the position is passed as the second argument!
@@ -187,9 +189,9 @@ JS;
 
 $this->registerJs($mathJaxConfig, WebView::POSITION_HEAD);
 
-// 2. CDN Skript laden
+// 2. Self-hosted MathJax (no request to a CDN, so no consent needed). SVG output needs no font files.
 $this->registerJsFile(
-    'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js',
+    '/js/mathjax/tex-svg.js',
     WebView::POSITION_HEAD,
 
     [
