@@ -9,7 +9,6 @@ use Yiisoft\Definitions\Reference;
 use Yiisoft\Router\CurrentRoute;
 use Yiisoft\Router\UrlGeneratorInterface;
 use App\Web\Shared\LanguageSwitchHolder;
-use Yiisoft\Yii\View\Renderer\CsrfViewInjection;
 use Yiisoft\Translator\TranslatorInterface;
 
 return [
@@ -35,9 +34,7 @@ return [
     'yiisoft/yii-view-renderer' => [
         'viewPath' => null,
         'layout' => '@src/Web/Shared/Layout/Main/layout.php',
-        'injections' => [
-            Reference::to(CsrfViewInjection::class),
-        ],
+        'injections' => [],
     ],
 
     'yiisoft/translator' => [

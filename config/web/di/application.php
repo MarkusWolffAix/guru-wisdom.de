@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 use App\Web\NotFound\NotFoundHandler;
 use App\Web\Shared\LocaleMiddleware;
-use Yiisoft\Csrf\CsrfTokenMiddleware;
+use App\Web\Shared\SecurityHeadersMiddleware;
 use Yiisoft\DataResponse\Middleware\FormatDataResponse;
 use Yiisoft\Definitions\DynamicReference;
 use Yiisoft\Definitions\Reference;
@@ -16,7 +16,6 @@ use Yiisoft\Middleware\Dispatcher\MiddlewareDispatcher;
 use Yiisoft\Middleware\Dispatcher\ParametersResolverInterface;
 use Yiisoft\RequestProvider\RequestCatcherMiddleware;
 use Yiisoft\Router\Middleware\Router;
-use Yiisoft\Session\SessionMiddleware;
 use Yiisoft\Translator\TranslatorInterface;
 use Yiisoft\Yii\Http\Application;
 
@@ -29,9 +28,11 @@ return [
                 'class' => MiddlewareDispatcher::class,
                 'withMiddlewares()' => [
                     [
+                        SecurityHeadersMiddleware::class, // outermost, so error pages get the headers too
                         ErrorCatcher::class,
-                        SessionMiddleware::class,
-                        CsrfTokenMiddleware::class,
+                        // No SessionMiddleware/CsrfTokenMiddleware: the site has no forms, and a session
+                        // cookie on every page would stop Cloudflare from caching the HTML.
+                        // Add both back (and CsrfViewInjection in config/common/params.php) if a form is added.
                         LocaleMiddleware::class,
                         FormatDataResponse::class,
                         RequestCatcherMiddleware::class,

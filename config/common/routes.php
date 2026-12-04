@@ -15,7 +15,7 @@ use Yiisoft\Router\Route;
 return [
     // --- Standard-Routen (Englische Pfade & neutrale Namen) ---
     // ✉️ Contact
-    Route::methods(['GET', 'POST'], '/contact')
+    Route::get('/contact')
         ->name('contact')
         ->action([ContactAction::class, 'handle']),
 
