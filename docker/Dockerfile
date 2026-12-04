@@ -32,6 +32,11 @@ RUN { \
     echo 'max_multipart_body_parts = 50'; \
   } > /usr/local/etc/php/conf.d/99-cve-mitigation.ini
 
+# Healthcheck through PHP and the app, not only Caddy (the base image checks :2019/metrics).
+# /robots.txt is cheap (no Markdown rendering) and does not depend on any single wisdom.
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
+  CMD curl -fsS -o /dev/null http://localhost/robots.txt || exit 1
+
 # ==========================================
 # 3. Development Stage
 # ==========================================

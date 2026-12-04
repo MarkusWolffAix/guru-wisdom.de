@@ -1,0 +1,31 @@
+# Compose file for the servers (test20, prod30, prod130), checked out in /opt/guru-wisdom.de.
+# deploy.sh writes .env on every deploy:
+#   APP_ENV=prod|test                       -> project guruwisdom-prod / guruwisdom-test
+#   COMPOSE_FILE=docker-compose.server.yml  -> every "docker compose" there uses this file
+#   BIND_ADDR=<address>                     -> prod: the app network address of the host, test: 0.0.0.0
+# The healthcheck comes from docker/Dockerfile (GET /robots.txt through the app).
+name: guruwisdom-${APP_ENV:-prod}
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      target: prod
+    ports:
+      - "${BIND_ADDR:-0.0.0.0}:80:80"
+    environment:
+      - SERVER_NAME=:80
+      - APP_ENV=${APP_ENV:-prod}
+    restart: always
+    tty: true
+    volumes:
+      - app_public_assets:/app/public/assets
+      - app_runtime:/app/runtime
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  app_public_assets:
+  app_runtime:
+  caddy_data:
+  caddy_config:
