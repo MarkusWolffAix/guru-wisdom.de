@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>guru-wisdom.de – Architekturüberblick</title>
+<style>
+  @page { size: A4; margin: 18mm 18mm 20mm; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color: #1f2933; font-size: 10.5pt; line-height: 1.5; }
+  h1 { font-size: 22pt; margin: 0 0 2pt; letter-spacing: .5pt; }
+  .sub { color: #52606d; margin: 0 0 14pt; }
+  h2 { font-size: 13pt; margin: 18pt 0 6pt; padding-bottom: 3pt; border-bottom: 1.5pt solid #3e7cb1; color: #243b53; break-after: avoid; }
+  p { margin: 0 0 7pt; }
+  ul { margin: 0 0 8pt 16pt; padding: 0; }
+  li { margin-bottom: 3pt; }
+  table { border-collapse: collapse; width: 100%; margin: 4pt 0 8pt; font-size: 10pt; }
+  th, td { text-align: left; padding: 5pt 7pt; border-bottom: .6pt solid #cbd2d9; vertical-align: top; }
+  th { background: #f0f4f8; color: #243b53; }
+  .lead { font-size: 11.5pt; }
+  figure { margin: 8pt 0 10pt; break-inside: avoid; }
+  figcaption { font-size: 9pt; color: #52606d; text-align: center; margin-top: 3pt; }
+  .note { font-size: 9pt; color: #52606d; border-left: 2pt solid #cbd2d9; padding-left: 7pt; }
+  footer { margin-top: 18pt; font-size: 8.5pt; color: #7b8794; text-align: center; }
+  .avoid { break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<h1>GURU-WISDOM.DE</h1>
+<p class="sub">Architekturüberblick · Stand: Dezember 2026</p>
+
+<p class="lead">guru-wisdom.de ist eine zweisprachige Sammlung von Erkenntnistexten („Wisdoms“). Die Plattform kommt ohne Datenbank aus: Alle Inhalte sind versionierte Markdown-Dateien. Die Applikation ist zustandslos und läuft redundant an zwei Standorten.</p>
+
+<h2>1. Leitideen</h2>
+<ul>
+  <li><b>Content as Code:</b> Jede Wisdom ist eine Markdown-Datei mit Metadaten im Kopf, in Deutsch und Englisch. Git ist das Redaktionssystem.</li>
+  <li><b>Zustandslos:</b> Die Applikation hält keine Daten, die nicht aus dem Repository oder dem Objektspeicher wiederherstellbar sind. Jeder Knoten ist ersetzbar.</li>
+  <li><b>Redundanz statt Größe:</b> Kleine, gleichartige Server an zwei Standorten statt eines großen Systems.</li>
+  <li><b>Datensparsam:</b> Keine Cookies, keine Drittanbieter-Skripte. Eingebettete Videos und Musik laden erst nach Klick.</li>
+</ul>
+
+<h2>2. Systemübersicht</h2>
+<figure>
+<svg viewBox="0 0 640 330" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="11">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker>
+  </defs>
+  <!-- visitors -->
+  <rect x="250" y="8" width="140" height="34" rx="6" fill="#f0f4f8" stroke="#9aa5b1"/>
+  <text x="320" y="29" text-anchor="middle" fill="#243b53">Besucher (de / com)</text>
+  <!-- CDN -->
+  <rect x="200" y="68" width="240" height="40" rx="6" fill="#e3f0fb" stroke="#3e7cb1"/>
+  <text x="320" y="86" text-anchor="middle" font-weight="600" fill="#243b53">CDN / Edge</text>
+  <text x="320" y="100" text-anchor="middle" fill="#52606d" font-size="10">TLS · Caching · WAF · DDoS-Schutz · Lastverteilung</text>
+  <line x1="320" y1="42" x2="320" y2="66" stroke="#52606d" marker-end="url(#a)"/>
+  <!-- sites -->
+  <rect x="20" y="132" width="290" height="150" rx="8" fill="none" stroke="#9aa5b1" stroke-dasharray="5 4"/>
+  <text x="32" y="150" fill="#52606d" font-size="10">Standort A</text>
+  <rect x="330" y="132" width="290" height="150" rx="8" fill="none" stroke="#9aa5b1" stroke-dasharray="5 4"/>
+  <text x="342" y="150" fill="#52606d" font-size="10">Standort B</text>
+  <!-- proxies -->
+  <rect x="85" y="158" width="160" height="40" rx="6" fill="#fff" stroke="#3e7cb1"/>
+  <text x="165" y="176" text-anchor="middle" font-weight="600" fill="#243b53">Reverse Proxy</text>
+  <text x="165" y="190" text-anchor="middle" fill="#52606d" font-size="10">NGINX · Medien-Proxy</text>
+  <rect x="395" y="158" width="160" height="40" rx="6" fill="#fff" stroke="#3e7cb1"/>
+  <text x="475" y="176" text-anchor="middle" font-weight="600" fill="#243b53">Reverse Proxy</text>
+  <text x="475" y="190" text-anchor="middle" fill="#52606d" font-size="10">NGINX · Medien-Proxy</text>
+  <line x1="270" y1="108" x2="175" y2="156" stroke="#52606d" marker-end="url(#a)"/>
+  <line x1="370" y1="108" x2="465" y2="156" stroke="#52606d" marker-end="url(#a)"/>
+  <!-- app nodes -->
+  <rect x="85" y="226" width="160" height="40" rx="6" fill="#e6f6ec" stroke="#3f9142"/>
+  <text x="165" y="244" text-anchor="middle" font-weight="600" fill="#243b53">App-Knoten</text>
+  <text x="165" y="258" text-anchor="middle" fill="#52606d" font-size="10">Container · zustandslos</text>
+  <rect x="395" y="226" width="160" height="40" rx="6" fill="#e6f6ec" stroke="#3f9142"/>
+  <text x="475" y="244" text-anchor="middle" font-weight="600" fill="#243b53">App-Knoten</text>
+  <text x="475" y="258" text-anchor="middle" fill="#52606d" font-size="10">Container · zustandslos</text>
+  <!-- proxy -> both apps (cross) -->
+  <line x1="165" y1="198" x2="165" y2="224" stroke="#52606d" marker-end="url(#a)"/>
+  <line x1="475" y1="198" x2="475" y2="224" stroke="#52606d" marker-end="url(#a)"/>
+  <line x1="245" y1="192" x2="400" y2="228" stroke="#9aa5b1" stroke-dasharray="3 3" marker-end="url(#a)"/>
+  <line x1="395" y1="192" x2="240" y2="228" stroke="#9aa5b1" stroke-dasharray="3 3" marker-end="url(#a)"/>
+  <!-- object storage -->
+  <rect x="150" y="296" width="340" height="30" rx="6" fill="#fdf3e1" stroke="#c47f17"/>
+  <text x="320" y="315" text-anchor="middle" fill="#243b53">Objektspeicher für Bilder, Audio, Video (gespiegelt)</text>
+  <line x1="85" y1="185" x2="60" y2="185" stroke="#c47f17"/>
+  <polyline points="60,185 30,185 30,311 148,311" fill="none" stroke="#c47f17" marker-end="url(#a)"/>
+  <polyline points="555,185 610,185 610,311 492,311" fill="none" stroke="#c47f17" marker-end="url(#a)"/>
+</svg>
+<figcaption>Abb. 1: Anfragen laufen über das CDN zu einem von zwei Proxys. Jeder Proxy kann beide App-Knoten erreichen (gestrichelt). Medien kommen aus dem Objektspeicher.</figcaption>
+</figure>
+
+<h2>3. Bausteine</h2>
+<table class="avoid">
+  <tr><th>Baustein</th><th>Anzahl</th><th>Aufgabe</th></tr>
+  <tr><td>CDN / Edge</td><td>–</td><td>TLS, Caching statischer Inhalte, Schutz vor Angriffen, Verteilung auf die Standorte</td></tr>
+  <tr><td>Reverse Proxy</td><td>2, je Standort einer</td><td>Weiterleitung an die App-Knoten mit Ausfallerkennung, Auslieferung der Medien aus dem Objektspeicher</td></tr>
+  <tr><td>App-Knoten (Produktion)</td><td>2, je Standort einer</td><td>Gleiches Container-Image, jeder Knoten kann den gesamten Verkehr allein tragen</td></tr>
+  <tr><td>Staging-Knoten</td><td>1</td><td>Vorabtest jeder Version, eigener Hostname, nicht indexiert</td></tr>
+  <tr><td>Objektspeicher</td><td>gespiegelt</td><td>Originale und abgeleitete Medien: Bilder, Musik, Sprachaufnahmen, Kurzvideos</td></tr>
+</table>
+<p>Die Server stehen bei einem europäischen Cloud-Anbieter in zwei Rechenzentren in verschiedenen Ländern. Administration und Anwendungsverkehr laufen über getrennte interne Netze. Von außen erreichbar sind nur die Proxys, und auch die nur über das CDN.</p>
+
+<h2>4. Applikation</h2>
+<ul>
+  <li><b>Framework:</b> PHP mit Yii3 in einem Container mit integriertem Webserver. Der Prozess läuft ohne Root-Rechte.</li>
+  <li><b>Inhalte:</b> Die Markdown-Dateien werden beim Build ins Image übernommen. Beim Start entsteht ein Index aus den Metadaten. Er erneuert sich selbst, sobald sich eine Datei ändert.</li>
+  <li><b>Zweisprachig:</b> Die deutsche und die englische Domain zeigen dieselbe Anwendung. Die Sprache folgt der Domain, jede Seite verweist auf ihr Gegenstück.</li>
+  <li><b>Veröffentlichung nach Datum:</b> Eine Wisdom mit Datum in der Zukunft bleibt bis zu diesem Tag unsichtbar, auch in Übersicht und Sitemap.</li>
+  <li><b>Sitemap und robots.txt</b> entstehen dynamisch pro Domain.</li>
+  <li><b>Formeln und interaktive Elemente</b> werden selbst ausgeliefert, ohne Anfrage an fremde Server.</li>
+</ul>
+
+<h2>5. Vom Gedanken zur Seite</h2>
+<ol>
+  <li><b>Reflexion:</b> Ein Thema wird im Dialog mit einem KI-Assistenten erarbeitet.</li>
+  <li><b>Archivierung:</b> Daraus entsteht ein Essay als Markdown mit Titel, Beschreibung, Kategorien und Schlagworten aus festen Listen.</li>
+  <li><b>Medien:</b> Skripte erzeugen Bild, Musik, Sprachfassung und Kurzvideo, übersetzen ins Englische und laden alles in den Objektspeicher.</li>
+  <li><b>Prüfung:</b> Automatische Tests sichern Sprachpaare, Metadaten und Überschriften.</li>
+</ol>
+
+<h2 class="avoid">6. Auslieferung</h2>
+<p>Neue Versionen gehen zuerst auf den Staging-Knoten, dann nacheinander auf die beiden Produktions-Knoten. Nach jedem Knoten prüft ein Gesundheitstest, ob die Anwendung antwortet. Schlägt er fehl, bleiben die übrigen Knoten unberührt. So erreicht eine fehlerhafte Version nie beide Standorte zugleich.</p>
+
+<h2>7. Sicherheit und Datenschutz</h2>
+<ul>
+  <li>Verschlüsselte Verbindungen mit HSTS, Sicherheits-Header gegen Einbettung, Typverwechslung und Datenabfluss.</li>
+  <li>Keine Sitzungen und keine Cookies auf öffentlichen Seiten.</li>
+  <li>YouTube und Spotify erst nach ausdrücklicher Zustimmung, alle übrigen Ressourcen vom eigenen Server.</li>
+  <li>Geheimnisse liegen nicht im Repository. Ein automatischer Scan verhindert, dass sie hineingeraten.</li>
+  <li>Datensicherung nach dem 3-2-1-Prinzip: Arbeitskopie, lokales Backup und Kopie außer Haus.</li>
+</ul>
+
+<p class="note">Dieses Dokument beschreibt die Architektur bewusst ohne Hostnamen, Adressen und Größen der Server.</p>
+
+<footer>guru-wisdom.de · © 2026 Markus Wolff</footer>
+</body>
+</html>

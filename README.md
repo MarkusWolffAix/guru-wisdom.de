@@ -19,8 +19,7 @@ Das System ist auf maximale Ausfallsicherheit und Geo-Redundanz ausgelegt:
 
 * **Edge / DNS:** Cloudflare dient als Loadbalancer, WAF und DDoS-Schutz.
 * **Standorte:** Die Infrastruktur ist auf zwei Hetzner-Rechenzentren verteilt (Nürnberg & Helsinki).
-* **Netzwerk-Segmentierung:** * `10.0.0.0/24`: Isoliertes Management-Netzwerk (Out-of-Band SSH, Administration).
-  * `10.0.1.0/24`: Applikations-Netzwerk für den internen Traffic.
+* **Netzwerk-Segmentierung:** Getrenntes Management-Netz (Out-of-Band SSH, Administration) und Applikations-Netz für den internen Traffic.
 * **Server-Rollen:**
   * **Reverse Proxies** (`proxy10`, `proxy110`): NGINX-Gateways. Sie routen den Traffic per Stream (`ip_hash`) an die Docker-Hosts und fungieren als Media-Proxies für die S3-Buckets.
   * **Applikations-Hosts** (`prod30`, `prod130`, `test20`): Stateless Docker-Nodes, auf denen die eigentliche Applikation läuft.
@@ -88,14 +87,11 @@ To prevent "Bit Rot" and accidental corruption of images, a custom **Self-Healin
 
 The macOS development environment is secured by an automated `zsh` script (`backup_guru_full.sh`) executed daily at **08:00 AM** via a macOS **Launch Agent**.
 
-* **1. Primary Copy:** Local SSD on Mac. `/Users/markuswolff/Documents/Arbeit/Development/guru-wisdom.de`
-* **2. Local Backup (Fritz!Box NAS):** Synchronizes the project to a USB drive on the Fritz!Box.
-    * *Target Path:* `/Volumes/FRITZ.NAS/Volume/Backup/guru-wisdom-project`
-    * *Network Intelligence:* Verifies the Router's **MAC Address** via `arp` before mounting.
+* **1. Primary Copy:** Local SSD on the development Mac.
+* **2. Local Backup (NAS):** Synchronizes the project to a USB drive on the local router NAS.
+    * *Network Intelligence:* Verifies the router's **MAC Address** via `arp` before mounting.
     * *Security:* Credentials are retrieved from the **macOS Keychain** (`security find-generic-password`).
-* **3. Cloud Backup (OneDrive):** Synchronizes to the local `OneDrive-Persönlich` folder for off-site redundancy.
-    * *Target Path:* `/Users/marksuswolff/Library/CloudStorage/OneDrive-Persönlich/Backup/guru-wisdom-project`
-    * *Target Path opt.*  `/Users/markuswolff/Library/CloudStorage/GoogleDrive-mwolff77@googlemail.com (Free 30/100G)`
+* **3. Cloud Backup:** Synchronizes to a cloud storage folder for off-site redundancy.
 ---
 
 
