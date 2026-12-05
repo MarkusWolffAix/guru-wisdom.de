@@ -5,16 +5,15 @@ declare(strict_types=1);
 namespace App\Console; 
 
 use App\Service\WisdomCacheService;
+use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-class ClearWisdomCacheCommand extends Command
+#[AsCommand(name: 'wisdom/clear-cache', description: 'Clears the cache for parsed Markdown wisdoms.')]
+final class ClearWisdomCacheCommand extends Command
 {
-    protected static $defaultName = 'wisdom/clear-cache';
-    protected static $defaultDescription = 'Clears the cache for parsed Markdown wisdoms.';
-
     public function __construct(
         private WisdomCacheService $wisdomCacheService
     ) {

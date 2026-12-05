@@ -7,10 +7,10 @@ namespace App\Service;
 use Yiisoft\Cache\CacheInterface;
 use App\Service\GuruWisdomService;
 
-class WisdomCacheService
+final class WisdomCacheService
 {
     /** Time zone in which publication dates are read. */
-    public const TIMEZONE = 'Europe/Berlin';
+    public const string TIMEZONE = 'Europe/Berlin';
 
     public function __construct(
         private CacheInterface $cache,

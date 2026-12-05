@@ -17,15 +17,15 @@ use Yiisoft\Aliases\Aliases;
  * @author Markus Wolff <markus.wolff@guru-wisdom.com>
  * @since 2026-02-13
  */
-class GuruWisdomService
+final class GuruWisdomService
 {
-    private const MEDIA_BASE_URL = 'https://media.guru-wisdom.de';
+    private const string MEDIA_BASE_URL = 'https://media.guru-wisdom.de';
 
     /**
      * Front matter keys that are never inherited from the default-language file, because their
      * value is language specific. A locale file that lacks them falls back to its own H1 instead.
      */
-    private const NON_INHERITED_KEYS = ['title', 'subtitle', 'description'];
+    private const array NON_INHERITED_KEYS = ['title', 'subtitle', 'description'];
 
     /**
      * Folder (below the web root) with own, self-contained HTML pages that can be embedded
@@ -33,7 +33,7 @@ class GuruWisdomService
      * Convention: the page is named after the wisdom ID (<ID>.html, <ID>2.html, ...).
      * The page gets ?lang=de or ?lang=en and may use it or ignore it.
      */
-    private const HTML_BASE_PATH = '/html/';
+    private const string HTML_BASE_PATH = '/html/';
 
     /**
      * MathJax formulas ($...$, $$...$$, \(...\), \[...\]) are protected from the markdown
@@ -41,7 +41,7 @@ class GuruWisdomService
      * backslash of "\[". Code blocks and code spans come first in the pattern, so a "$" inside
      * code is never taken as a formula; they are left as they are.
      */
-    private const MATH_PATTERN = '/(?:^|\n)[ \t]*(?:```|~~~)[\s\S]*?\n[ \t]*(?:```|~~~)[^\n]*'
+    private const string MATH_PATTERN = '/(?:^|\n)[ \t]*(?:```|~~~)[\s\S]*?\n[ \t]*(?:```|~~~)[^\n]*'
         . '|`[^`\n]+`'
         . '|\$\$[\s\S]+?\$\$'
         . '|(?<!\\\\)\$[^$\n]+?\$'
@@ -52,20 +52,20 @@ class GuruWisdomService
      * Start height in pixels of an embedded HTML page and the allowed range. The page
      * may report its real height to /js/htmlEmbed.js, which then resizes the iframe.
      */
-    private const HTML_DEFAULT_HEIGHT = 720;
-    private const HTML_MIN_HEIGHT = 200;
-    private const HTML_MAX_HEIGHT = 3000;
+    private const int HTML_DEFAULT_HEIGHT = 720;
+    private const int HTML_MIN_HEIGHT = 200;
+    private const int HTML_MAX_HEIGHT = 3000;
 
     /**
      * [html:Name|Title|Height]: Name only letters, digits, "_" and "-" (no paths),
      * Title without "|" and "]", Height digits only. Title and Height are optional.
      */
-    private const HTML_PATTERN = '/\[html:([A-Za-z0-9_-]+)(?:\|([^\|\]]*))?(?:\|(\d{1,4}))?\]/';
+    private const string HTML_PATTERN = '/\[html:([A-Za-z0-9_-]+)(?:\|([^\|\]]*))?(?:\|(\d{1,4}))?\]/';
 
     /**
      * Texts for the two-click placeholders, per locale.
      */
-    private const TEXTS = [
+    private const array TEXTS = [
         'de' => [
             'youtube_title' => 'Externes YouTube-Video',
             'youtube_text' => 'Mit dem Klick auf "Video laden" stimmst du zu, dass deine IP-Adresse an Server von Google übermittelt wird.',
@@ -634,6 +634,7 @@ class GuruWisdomService
         }
 
         $path = $this->getWisdomsDirectory($locale);
+        /** @var array<array-key, string> $wisdomsToSort numeric IDs would become int keys */
         $wisdomsToSort = [];
 
         if (!empty($ids)) {

@@ -39,7 +39,7 @@ final class LocaleMiddleware implements MiddlewareInterface
         if (!empty($multilingual['allow_query_override'])) {
             $queryParams = $request->getQueryParams();
             if (isset($queryParams['lang']) && in_array($queryParams['lang'], $available, true)) {
-                $locale = (string) $queryParams['lang'];
+                $locale = $queryParams['lang'];
             }
         }
 

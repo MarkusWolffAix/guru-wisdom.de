@@ -42,7 +42,7 @@ $ogImageUrl = 'https://media.guru-wisdom.de/images/en/' . $id . '.jpg';
 $finalPublisher = !empty($publisherName) ? $publisherName : 'GURU Wisdom';
 $finalAuthor = 'Markus Wolff'; // Standard-Fallback, falls gar nichts angegeben ist
 if (!empty($authorName)) {
-    $authorWords = explode(' ', trim((string)$authorName));
+    $authorWords = explode(' ', trim($authorName));
     $finalAuthor = implode(' ', array_slice($authorWords, 0, 2));
 }
 
@@ -91,8 +91,8 @@ $schemaData = [
 ];
 
 // Falls ein Datum im Markdown hinterlegt war, fügen wir es ISO 8601 formatiert hinzu
-if (!empty($datePublished)) {
-    $schemaData['datePublished'] = date('c', strtotime((string)$datePublished));
+if (!empty($datePublished) && ($publishedTs = strtotime($datePublished)) !== false) {
+    $schemaData['datePublished'] = date('c', $publishedTs);
 }
 
 // Array in einen sicheren JSON-String umwandeln
