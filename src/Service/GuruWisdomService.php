@@ -840,8 +840,15 @@ class GuruWisdomService
                         continue; // never let front matter overwrite the content
                     }
 
+                    // Inline list ["a", "b"]: one clean string per entry, without quotes and empty entries
                     if (preg_match('/^\[(.*)\]$/', $value, $arrayMatches)) {
-                        $value = array_map('trim', explode(',', $arrayMatches[1]));
+                        $value = array_values(array_filter(
+                            array_map(
+                                static fn (string $item): string => trim($item, " \t\"'"),
+                                explode(',', $arrayMatches[1])
+                            ),
+                            static fn (string $item): bool => $item !== ''
+                        ));
                     }
                     $data[$key] = $value;
                 }

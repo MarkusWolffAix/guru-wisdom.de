@@ -129,9 +129,7 @@ final class Action implements RequestHandlerInterface
         $tags = $wisdomData['tags'] ?? [];
         $categories = $wisdomData['categories'] ?? [];
         
-        $cleanTags = array_map(function ($tag) {
-            return trim(str_replace(['"', "'", '&quot;'], '', $tag));
-        }, (array)$tags);
+        $cleanTags = array_map(static fn (mixed $tag): string => (string)$tag, (array)$tags);
 
         $cleanCategories = array_map(function ($cat) use ($locale) {
             return 'Category ' . $this->categoryLabels->label((string)$cat, $locale);

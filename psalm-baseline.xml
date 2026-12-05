@@ -199,7 +199,6 @@
     <MixedArgument>
       <code><![CDATA[$locale]]></code>
       <code><![CDATA[$locale]]></code>
-      <code><![CDATA[$tag]]></code>
     </MixedArgument>
     <MixedArgumentTypeCoercion>
       <code><![CDATA[$this->wisdomCache->getSortedWisdoms($locale)]]></code>
@@ -210,9 +209,6 @@
       <code><![CDATA[$wisdom['date']]]></code>
       <code><![CDATA[$wisdom['slug']]]></code>
     </MixedArrayAccess>
-    <PossiblyInvalidArgument>
-      <code><![CDATA[str_replace(['"', "'", '&quot;'], '', $tag)]]></code>
-    </PossiblyInvalidArgument>
   </file>
   <file src="src/Web/WordsOfWisdom/en/overview.php">
     <InvalidScope>

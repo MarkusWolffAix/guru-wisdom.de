@@ -119,12 +119,9 @@ $this->setTitle($title);
                             $id = $wisdom['id'] ?? $wisdom['slug'];
                             $title = $wisdom['title'] ?? 'Unbekannte Weisheit';
                             $subtitle = $wisdom['subtitle'] ?? '';
-                            $tags = $wisdom['tags'] ?? [];
-                            $tags = array_map(fn($item) => trim($item, '"'), $tags);
-                            // SICHERHEIT: Kategorie sauber auslesen (egal ob Array oder String)
-                            $categories = $wisdom['categories'] ?? ['Allgemein'];
-                            $categories =array_map(fn($item) => trim($item, '"'), $categories);
-                            $category = is_array($categories) ? ($categories[0] ?? 'Allgemein') : $categories;
+                            $tags = (array)($wisdom['tags'] ?? []);
+                            $categories = (array)($wisdom['categories'] ?? []);
+                            $category = (string)($categories[0] ?? 'Allgemein');
 
                             $imageName = !empty($wisdom['image']) ? $wisdom['image'] : 'Urd';
                             $imagePathWebp = "https://media.guru-wisdom.de/images/thumb/{$id}.webp";

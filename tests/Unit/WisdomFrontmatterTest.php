@@ -95,16 +95,21 @@ final class WisdomFrontmatterTest extends TestCase
         foreach (['tags', 'categories'] as $listKey) {
             $this->assertIsArray($data[$listKey], "'{$listKey}' of {$label} must be a list, e.g. [\"A\", \"B\"].");
             foreach ($data[$listKey] as $item) {
+                $this->assertIsString($item);
+                $this->assertDoesNotMatchRegularExpression('/"|^\'|\'$/', $item, "The parser left a quote in '{$listKey}' of {$label}.");
+            }
+            // The raw line (the parser drops the quotes): every entry quoted, no quote or comma missing
+            if (preg_match('/^' . $listKey . ':[ \t]*(.*)$/m', $matches[1], $rawMatch)) {
                 $this->assertMatchesRegularExpression(
-                    '/^"[^"]+"$/',
-                    (string)$item,
-                    "Entry {$item} in '{$listKey}' of {$label} is not a complete quoted string (missing quote or comma inside)."
+                    '/^\[\s*"[^"]+"(?:\s*,\s*"[^"]+")*\s*\]$/',
+                    trim($rawMatch[1]),
+                    "'{$listKey}' of {$label} is not a list of quoted strings like [\"A\", \"B\"] (missing quote or comma?)."
                 );
             }
         }
 
         // Categories: 1 or 2 keys from resources/messages (docs/SkillGuruWisdom.md), otherwise the page shows a raw key
-        $categories = array_map(static fn (mixed $item): string => trim((string)$item, '"'), $data['categories']);
+        $categories = $data['categories'];
         $this->assertLessThanOrEqual(2, count($categories), "{$label} has more than 2 categories.");
         foreach ($categories as $category) {
             $this->assertContains(

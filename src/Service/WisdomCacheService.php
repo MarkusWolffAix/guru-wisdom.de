@@ -51,8 +51,8 @@ class WisdomCacheService
                     'title'       => $data['title'] ?? $slug,
                     'subtitle'    => $data['subtitle'] ?? '',
                     'description' => $data['description'] ?? '',
-                    'tags'        => $data['tags'] ?? [],
-                    'categories'  => $data['categories'] ?? 'allgemein',
+                    'tags'        => (array)($data['tags'] ?? []),
+                    'categories'  => (array)($data['categories'] ?? []),
                     'date'        => $data['date'] ?? date('Y-m-d', (int)filemtime($this->guruWisdom->getFilePath($slug, $locale))),
                     'draft'       => (bool)($data['draft'] ?? false),
                 ];

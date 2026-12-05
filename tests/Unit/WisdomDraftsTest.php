@@ -97,7 +97,7 @@ final class WisdomDraftsTest extends TestCase
         $data = $service->getFrontMatter('OnlyDraft', 'en');
         $this->assertTrue($data['draft']);
         $this->assertSame('Only draft EN', $data['title']);
-        $this->assertSame(['"A"'], $data['tags']);
+        $this->assertSame(['A'], $data['tags']);
         $this->assertContains('OnlyDraft', $service->getAllIds('en'));
     }
 
