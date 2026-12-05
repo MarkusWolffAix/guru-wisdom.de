@@ -155,15 +155,10 @@
     ]]]></code>
     </MixedArrayOffset>
     <MixedMethodCall>
-      <code><![CDATA[getBundle]]></code>
       <code><![CDATA[getLocale]]></code>
       <code><![CDATA[registerLinkTag]]></code>
     </MixedMethodCall>
-    <MixedPropertyFetch>
-      <code><![CDATA[$mainAssetBundle->baseUrl]]></code>
-    </MixedPropertyFetch>
     <UndefinedGlobalVariable>
-      <code><![CDATA[$assetManager]]></code>
       <code><![CDATA[$languageSwitch]]></code>
       <code><![CDATA[$translator]]></code>
     </UndefinedGlobalVariable>

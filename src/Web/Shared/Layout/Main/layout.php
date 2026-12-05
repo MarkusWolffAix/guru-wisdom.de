@@ -15,10 +15,8 @@ declare(strict_types=1);
  */
 
 use App\Web\Shared\LanguageSwitchHolder;
-use App\Web\Shared\Layout\Main\MainAsset;
 use Yiisoft\Html\Html;
 
-// $assetManager->register(MainAsset::class);
 $lang = $translator->getLocale(); 
 // The view parameter is the shared holder object that LocaleMiddleware fills; unwrap it
 if ($languageSwitch instanceof LanguageSwitchHolder) {
@@ -38,44 +36,6 @@ if (is_array($languageSwitch) && is_array($languageSwitch['alternate'] ?? null))
     }
 }
 
-// 1. Dynamische Basis-URL für das Asset Bundle ermitteln
-$mainAssetBundle = $assetManager->getBundle(MainAsset::class);
-$baseUrl = $mainAssetBundle ? $mainAssetBundle->baseUrl : '';
-
-/*
-// 2. Schriftarten vorab laden (Preload) - Verhindert "Render-Blocking"
-if ($baseUrl !== '') {
-    // Caveat (Normal & Fett)
-    $this->registerLinkTag(
-        Html::link($baseUrl . '/fonts/caveat-variable.woff2', [
-            'rel' => 'preload',
-            'as' => 'font',
-            'type' => 'font/woff2',
-            'crossorigin' => 'anonymous'
-        ])
-    );
-
-    // Lora (Normal & Fett)
-    $this->registerLinkTag(
-        Html::link($baseUrl . '/fonts/lora-variable.woff2', [
-            'rel' => 'preload',
-            'as' => 'font',
-            'type' => 'font/woff2',
-            'crossorigin' => 'anonymous'
-        ])
-    );
-
-    // Lora (Kursiv & Kursiv-Fett)
-    $this->registerLinkTag(
-        Html::link($baseUrl . '/fonts/lora-variable-italic.woff2', [
-            'rel' => 'preload',
-            'as' => 'font',
-            'type' => 'font/woff2',
-            'crossorigin' => 'anonymous'
-        ])
-    );
-}
-*/
 
 $this->addCssFiles($assetManager->getCssFiles());
 $this->addJsFiles($assetManager->getJsFiles());

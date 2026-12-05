@@ -87,7 +87,7 @@ WORKDIR /app
 RUN setcap CAP_NET_BIND_SERVICE=+eip /usr/local/bin/frankenphp
 
 # 2. Create directories and set permissions
-RUN mkdir -p /data/caddy /config/caddy /app/assets /app/public/assets /app/runtime && \
+RUN mkdir -p /data/caddy /config/caddy /app/public/assets /app/runtime && \
     chown -R www-data:www-data /data /config /app && \
     chmod -R 775 /app/runtime
 
