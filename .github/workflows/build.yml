@@ -38,6 +38,9 @@ jobs:
       - name: Security advisories of the runtime packages
         run: composer audit --no-dev --locked
 
+      - name: Dependencies in composer.json match the code
+        run: composer deps
+
       - name: Psalm (psalm-baseline.xml holds the known issues, only new ones fail)
         run: vendor/bin/psalm --no-progress --output-format=github
 

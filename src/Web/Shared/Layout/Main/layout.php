@@ -7,7 +7,6 @@ declare(strict_types=1);
  * @var string $content
  * @var \Yiisoft\Assets\AssetManager $assetManager
  * @var \Yiisoft\Router\UrlGeneratorInterface $urlGenerator
- * @var \Yiisoft\User\CurrentUser $currentUser
  * @var \Psr\Http\Message\ServerRequestInterface $request
  * @var string $environment
  * @var string $language
@@ -18,9 +17,6 @@ declare(strict_types=1);
 use App\Web\Shared\LanguageSwitchHolder;
 use App\Web\Shared\Layout\Main\MainAsset;
 use Yiisoft\Html\Html;
-use Yiisoft\Bootstrap5\Nav;
-use Yiisoft\Bootstrap5\NavLink;
-use Yiisoft\Bootstrap5\NavBar;
 
 // $assetManager->register(MainAsset::class);
 $lang = $translator->getLocale(); 
