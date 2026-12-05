@@ -1,147 +1,41 @@
-CLI_ARGS := $(wordlist 2,$(words $(MAKECMDGOALS)),$(MAKECMDGOALS))
-$(eval $(sort $(subst :,\:,$(CLI_ARGS))):;@:)
+# Shortcuts for the local dev container (docker-compose.dev.yml, container guruwisdom-dev, http://localhost:8080).
+# Deploying is done with ~/bin/deploy.sh, not here.
 
-PRIMARY_GOAL := $(firstword $(MAKECMDGOALS))
-ifeq ($(PRIMARY_GOAL),)
-    PRIMARY_GOAL := help
-endif
+DEV := docker compose -f docker-compose.dev.yml
+EXEC := docker exec -i guruwisdom-dev
 
-include docker/.env
+.DEFAULT_GOAL := help
+.PHONY: help up down build shell test check psalm cs-fix yii composer
 
-# Current user ID and group ID except MacOS where it conflicts with Docker abilities
-ifeq ($(shell uname), Darwin)
-    export UID=1000
-    export GID=1000
-else
-    export UID=$(shell id -u)
-    export GID=$(shell id -g)
-endif
+help: ## This help
+	@awk 'BEGIN {FS = ":.*?## "} /^[a-zA-Z_-]+:.*?## / {printf "\033[36m%-10s\033[0m %s\n", $$1, $$2}' $(MAKEFILE_LIST)
 
-export COMPOSE_PROJECT_NAME=${STACK_NAME}
-DOCKER_COMPOSE_DEV := docker compose -f docker/compose.yml -f docker/dev/compose.yml
-DOCKER_COMPOSE_TEST := docker compose -f docker/compose.yml -f docker/test/compose.yml
+up: ## Start the dev container
+	$(DEV) up -d
 
-#
-# Development
-#
+down: ## Stop the dev container
+	$(DEV) down
 
-ifeq ($(PRIMARY_GOAL),build)
-build: ## Build docker images
-	$(DOCKER_COMPOSE_DEV) build $(CLI_ARGS)
-endif
+build: ## Rebuild the dev image
+	$(DEV) build --pull
 
-ifeq ($(PRIMARY_GOAL),up)
-up: ## Up the dev environment
-	$(DOCKER_COMPOSE_DEV) up -d --remove-orphans
-endif
+shell: ## Shell in the dev container
+	docker exec -it guruwisdom-dev bash
 
-ifeq ($(PRIMARY_GOAL),down)
-down: ## Down the dev environment
-	$(DOCKER_COMPOSE_DEV) down --remove-orphans
-endif
+test: ## Unit tests
+	$(EXEC) composer test:unit
 
-ifeq ($(PRIMARY_GOAL),stop)
-stop: ## Stop the dev environment
-	$(DOCKER_COMPOSE_DEV) stop
-endif
+check: ## Everything CI checks: tests, Psalm, dependencies, audit
+	$(EXEC) composer check
 
-ifeq ($(PRIMARY_GOAL),clear)
-clear: ## Remove development docker containers and volumes
-	$(DOCKER_COMPOSE_DEV) down --volumes --remove-orphans
-endif
+psalm: ## Psalm
+	$(EXEC) composer psalm
 
-ifeq ($(PRIMARY_GOAL),shell)
-shell: ## Get into container shell
-	$(DOCKER_COMPOSE_DEV) exec app /bin/bash
-endif
+cs-fix: ## PHP CS Fixer
+	$(EXEC) vendor/bin/php-cs-fixer fix --config=.php-cs-fixer.php --diff
 
-ifeq ($(PRIMARY_GOAL),yii)
-yii: ## Execute Yii command
-	$(DOCKER_COMPOSE_DEV) run --rm app ./yii $(CLI_ARGS)
-.PHONY: yii
-endif
+yii: ## Yii console, e.g. make yii ARGS="wisdom/clear-cache"
+	$(EXEC) ./yii $(ARGS)
 
-ifeq ($(PRIMARY_GOAL),composer)
-composer: ## Run Composer
-	$(DOCKER_COMPOSE_DEV) run --rm app composer $(CLI_ARGS)
-endif
-
-ifeq ($(PRIMARY_GOAL),rector)
-rector: ## Run Rector
-	$(DOCKER_COMPOSE_DEV) run --rm app ./vendor/bin/rector $(CLI_ARGS)
-endif
-
-ifeq ($(PRIMARY_GOAL),cs-fix)
-cs-fix: ## Run PHP CS Fixer
-	$(DOCKER_COMPOSE_DEV) run --rm app ./vendor/bin/php-cs-fixer fix --config=.php-cs-fixer.php --diff
-endif
-
-#
-# Tests and analysis
-#
-
-ifeq ($(PRIMARY_GOAL),test)
-test:
-	$(DOCKER_COMPOSE_TEST) run --rm app ./vendor/bin/codecept run $(CLI_ARGS)
-endif
-
-ifeq ($(PRIMARY_GOAL),test-coverage)
-test-coverage:
-	$(DOCKER_COMPOSE_TEST) run --rm app ./vendor/bin/codecept run --coverage --coverage-html --disable-coverage-php
-endif
-
-ifeq ($(PRIMARY_GOAL),codecept)
-codecept: ## Run Codeception
-	$(DOCKER_COMPOSE_TEST) run --rm app ./vendor/bin/codecept $(CLI_ARGS)
-endif
-
-ifeq ($(PRIMARY_GOAL),psalm)
-psalm: ## Run Psalm
-	$(DOCKER_COMPOSE_DEV) run --rm app ./vendor/bin/psalm $(CLI_ARGS)
-endif
-
-ifeq ($(PRIMARY_GOAL),composer-dependency-analyser)
-composer-dependency-analyser: ## Run Composer Dependency Analyser
-	$(DOCKER_COMPOSE_DEV) run --rm app ./vendor/bin/composer-dependency-analyser --config=composer-dependency-analyser.php $(CLI_ARGS)
-endif
-
-#
-# Production
-#
-
-ifeq ($(PRIMARY_GOAL),prod-build)
-prod-build: ## PROD | Build an image
-	docker build --file docker/Dockerfile --target prod --pull -t ${IMAGE}:${IMAGE_TAG} .
-endif
-
-ifeq ($(PRIMARY_GOAL),prod-push)
-prod-push: ## PROD | Push image to repository
-	docker push ${IMAGE}:${IMAGE_TAG}
-endif
-
-ifeq ($(PRIMARY_GOAL),prod-deploy)
-prod-deploy: ## PROD | Deploy to production
-	set -euo pipefail \
-	docker -H ${PROD_SSH} stack deploy --prune --detach=false --with-registry-auth -c docker/compose.yml -c docker/prod/compose.yml ${STACK_NAME} 2>&1 | tee deploy.log \
-	if grep -qiE 'rollback:|update rolled back' deploy.log then \
-		FAILED_TASK_ID="$(grep -oiE 'task[[:space:]]+[a-z0-9]+' deploy.log | head -n 1 | awk '{print $2}')" \
-		if [ -n "${FAILED_TASK_ID}" ]; then \
-			echo "Docker Swarm update rolled back; failing job. Failed task ID: ${FAILED_TASK_ID}" \
-			echo "--- docker service logs (${FAILED_TASK_ID}) ---" \
-			docker -H ${PROD_SSH} service logs --timestamps --tail 500 "${FAILED_TASK_ID}" || true \
-		else \
-			echo 'Docker Swarm update rolled back; failing job. Failed task ID: not found in deploy output.' \
-		fi \
-		exit 1 \
-	fi
-endif
-
-#
-# Other
-#
-
-ifeq ($(PRIMARY_GOAL),help)
-# Output the help for each task, see https://marmelab.com/blog/2016/02/29/auto-documented-makefile.html
-help: ## This help.
-	@awk 'BEGIN {FS = ":.*?## "} /^[a-zA-Z_-]+:.*?## / {printf "\033[36m%-30s\033[0m %s\n", $$1, $$2}' $(MAKEFILE_LIST)
-endif
+composer: ## Composer, e.g. make composer ARGS="outdated"
+	$(EXEC) composer $(ARGS)
