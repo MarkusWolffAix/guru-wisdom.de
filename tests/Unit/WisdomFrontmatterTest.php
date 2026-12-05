@@ -102,5 +102,36 @@ final class WisdomFrontmatterTest extends TestCase
                 );
             }
         }
+
+        // Categories: 1 or 2 keys from resources/messages (docs/SkillGuruWisdom.md), otherwise the page shows a raw key
+        $categories = array_map(static fn (mixed $item): string => trim((string)$item, '"'), $data['categories']);
+        $this->assertLessThanOrEqual(2, count($categories), "{$label} has more than 2 categories.");
+        foreach ($categories as $category) {
+            $this->assertContains(
+                $category,
+                self::categoryKeys(),
+                "Unknown category '{$category}' in {$label}. Allowed: " . implode(', ', self::categoryKeys())
+            );
+        }
+        $this->assertSame(
+            count($categories),
+            count(array_unique($categories)),
+            "{$label} lists a category twice."
+        );
+
+        // Tags: unified tags plus specific keywords (2 to 4 each per docs/SkillGuruWisdom.md, some older ones have more)
+        $this->assertGreaterThanOrEqual(2, count($data['tags']), "{$label} needs at least 2 tags.");
+        $this->assertLessThanOrEqual(10, count($data['tags']), "{$label} has more than 10 tags.");
+    }
+
+    /**
+     * @return list<string> The category keys the application can show (German messages, CategoryMessagesTest keeps English in line).
+     */
+    private static function categoryKeys(): array
+    {
+        /** @var array<string, string> $messages */
+        $messages = require __DIR__ . '/../../resources/messages/de/categories.php';
+
+        return array_keys($messages);
     }
 }

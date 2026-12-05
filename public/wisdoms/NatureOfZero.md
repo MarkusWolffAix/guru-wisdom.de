@@ -5,7 +5,7 @@ description: "Warum das Nichts nicht leer ist, sondern als fühlendes Wesen das 
 date: 2026-03-27
 author: "Markus Wolff guru-wisdom.de"
 tags: ["Mathematik", "Null", "Schöpfung", "Ohmm", "Potenzialität", "Manifestation"]
-categories: ["symbols", "spirituality", "science"]
+categories: ["symbols", "spirituality"]
 ---
 
 # Die Natur der Null
