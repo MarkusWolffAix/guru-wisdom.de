@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files psalm-version="6.16.1@f1f5de594dc76faf8784e02d3dc4716c91c6f6ac">
+  <file src="src/Console/ClearWisdomCacheCommand.php">
+    <ClassMustBeFinal>
+      <code><![CDATA[ClearWisdomCacheCommand]]></code>
+    </ClassMustBeFinal>
+    <MissingPropertyType>
+      <code><![CDATA[$defaultDescription]]></code>
+      <code><![CDATA[$defaultName]]></code>
+    </MissingPropertyType>
+  </file>
+  <file src="src/Console/TranslateWisdomCommand.php">
+    <MissingPropertyType>
+      <code><![CDATA[$defaultDescription]]></code>
+      <code><![CDATA[$defaultName]]></code>
+    </MissingPropertyType>
+    <MixedArgument>
+      <code><![CDATA[$file]]></code>
+      <code><![CDATA[$file]]></code>
+      <code><![CDATA[$translated]]></code>
+      <code><![CDATA[$yaml['description'] ?? '']]></code>
+      <code><![CDATA[$yaml['subtitle'] ?? '']]></code>
+      <code><![CDATA[$yaml['title'] ?? '']]></code>
+    </MixedArgument>
+    <MixedArrayAccess>
+      <code><![CDATA[$data['data']]]></code>
+      <code><![CDATA[$data['data']['translations']]]></code>
+      <code><![CDATA[$data['data']['translations'][0]]]></code>
+      <code><![CDATA[$data['data']['translations'][0]['translatedText']]]></code>
+      <code><![CDATA[$yaml['description']]]></code>
+      <code><![CDATA[$yaml['subtitle']]]></code>
+      <code><![CDATA[$yaml['title']]]></code>
+    </MixedArrayAccess>
+    <MixedArrayAssignment>
+      <code><![CDATA[$yaml['description']]]></code>
+      <code><![CDATA[$yaml['subtitle']]]></code>
+      <code><![CDATA[$yaml['title']]]></code>
+    </MixedArrayAssignment>
+    <PossiblyFalseArgument>
+      <code><![CDATA[$content]]></code>
+      <code><![CDATA[$files]]></code>
+      <code><![CDATA[$files]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyFalseIterator>
+      <code><![CDATA[$files]]></code>
+    </PossiblyFalseIterator>
+  </file>
+  <file src="src/Service/GuruWisdomService.php">
+    <ClassMustBeFinal>
+      <code><![CDATA[GuruWisdomService]]></code>
+    </ClassMustBeFinal>
+    <InvalidNullableReturnType>
+      <code><![CDATA[string]]></code>
+    </InvalidNullableReturnType>
+    <MissingClassConstType>
+      <code><![CDATA[HTML_BASE_PATH = '/html/']]></code>
+      <code><![CDATA[HTML_DEFAULT_HEIGHT = 720]]></code>
+      <code><![CDATA[HTML_MAX_HEIGHT = 3000]]></code>
+      <code><![CDATA[HTML_MIN_HEIGHT = 200]]></code>
+      <code><![CDATA[HTML_PATTERN = '/\[html:([A-Za-z0-9_-]+)(?:\|([^\|\]]*))?(?:\|(\d{1,4}))?\]/']]></code>
+      <code><![CDATA[MATH_PATTERN = '/(?:^|\n)[ \t]*(?:```|~~~)[\s\S]*?\n[ \t]*(?:```|~~~)[^\n]*'
+        . '|`[^`\n]+`'
+        . '|\$\$[\s\S]+?\$\$'
+        . '|(?<!\\\\)\$[^$\n]+?\$'
+        . '|\\\\\[[\s\S]+?\\\\\]'
+        . '|\\\\\([\s\S]+?\\\\\)/']]></code>
+      <code><![CDATA[MEDIA_BASE_URL = 'https://media.guru-wisdom.de']]></code>
+      <code><![CDATA[NON_INHERITED_KEYS = ['title', 'subtitle', 'description']]]></code>
+      <code><![CDATA[TEXTS = [
+        'de' => [
+            'youtube_title' => 'Externes YouTube-Video',
+            'youtube_text' => 'Mit dem Klick auf "Video laden" stimmst du zu, dass deine IP-Adresse an Server von Google übermittelt wird.',
+            'youtube_more' => 'Mehr Informationen',
+            'see_also' => 'siehe auch',
+            'privacy' => 'Datenschutz',
+            'youtube_button' => 'Video laden',
+            'spotify_title' => 'Externer Spotify-Player',
+            'spotify_text' => 'Mit dem Klick auf "Inhalt laden" stimmst du zu, dass deine IP-Adresse an Server von Spotify übermittelt wird, siehe',
+            'content_button' => 'Inhalt laden',
+            'video_unsupported' => 'Dein Browser unterstützt das Video-Tag nicht. Bitte aktualisiere deinen Browser.',
+            'image_alt' => 'Bild zur Weisheit',
+            'html_fullscreen' => 'Im Vollbild öffnen',
+        ],
+        'en' => [
+            'youtube_title' => 'External YouTube video',
+            'youtube_text' => 'By clicking "Load video" you agree that your IP address will be transmitted to Google servers.',
+            'youtube_more' => 'More information',
+            'see_also' => 'see also',
+            'privacy' => 'Privacy policy',
+            'youtube_button' => 'Load video',
+            'spotify_title' => 'External Spotify player',
+            'spotify_text' => 'By clicking "Load content" you agree that your IP address will be transmitted to Spotify servers, see',
+            'content_button' => 'Load content',
+            'video_unsupported' => 'Your browser does not support the video tag. Please update your browser.',
+            'image_alt' => 'Image of wisdom',
+            'html_fullscreen' => 'Open full screen',
+        ],
+    ]]]></code>
+    </MissingClassConstType>
+    <MixedArgument>
+      <code><![CDATA[$data['raw_markdown']]]></code>
+      <code><![CDATA[$data['raw_markdown']]]></code>
+      <code><![CDATA[$data['raw_markdown']]]></code>
+      <code><![CDATA[$data['raw_markdown']]]></code>
+    </MixedArgument>
+    <NullableReturnStatement>
+      <code><![CDATA[$text]]></code>
+    </NullableReturnStatement>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$data['raw_markdown']]]></code>
+      <code><![CDATA[$data['raw_markdown']]]></code>
+    </PossiblyInvalidArgument>
+    <PossiblyNullArgument>
+      <code><![CDATA[$text]]></code>
+      <code><![CDATA[$text]]></code>
+      <code><![CDATA[$text]]></code>
+      <code><![CDATA[$text]]></code>
+    </PossiblyNullArgument>
+    <RedundantCast>
+      <code><![CDATA[(string)$id]]></code>
+      <code><![CDATA[(string)$id]]></code>
+    </RedundantCast>
+  </file>
+  <file src="src/Service/SitemapBuilder.php">
+    <PossiblyNullOperand>
+      <code><![CDATA[$partnerBaseUrl]]></code>
+    </PossiblyNullOperand>
+  </file>
+  <file src="src/Service/WisdomCacheService.php">
+    <ClassMustBeFinal>
+      <code><![CDATA[WisdomCacheService]]></code>
+    </ClassMustBeFinal>
+    <InvalidOperand>
+      <code><![CDATA[$currentIndex]]></code>
+      <code><![CDATA[$currentIndex]]></code>
+    </InvalidOperand>
+    <MissingClassConstType>
+      <code><![CDATA[TIMEZONE = 'Europe/Berlin']]></code>
+    </MissingClassConstType>
+    <MixedArgument>
+      <code><![CDATA[$wisdoms]]></code>
+    </MixedArgument>
+    <MixedArrayAccess>
+      <code><![CDATA[$a['date']]]></code>
+      <code><![CDATA[$b['date']]]></code>
+      <code><![CDATA[$wisdom['slug']]]></code>
+    </MixedArrayAccess>
+    <MixedReturnStatement>
+      <code><![CDATA[!empty($wisdoms) ? $wisdoms[0] : null]]></code>
+      <code><![CDATA[!empty($wisdoms) ? $wisdoms[0] : null]]></code>
+    </MixedReturnStatement>
+    <PossiblyInvalidArrayOffset>
+      <code><![CDATA[$wisdoms[$newerIndex]]]></code>
+      <code><![CDATA[$wisdoms[$olderIndex]]]></code>
+    </PossiblyInvalidArrayOffset>
+  </file>
+  <file src="src/Web/NotFound/NotFoundHandler.php">
+    <DeprecatedClass>
+      <code><![CDATA[$this->viewRenderer
+            ->render(__DIR__ . '/template', ['urlGenerator' => $this->urlGenerator, 'currentRoute' => $this->currentRoute])]]></code>
+      <code><![CDATA[private]]></code>
+    </DeprecatedClass>
+  </file>
+  <file src="src/Web/NotFound/template.php">
+    <InvalidScope>
+      <code><![CDATA[$this->setTitle($title)]]></code>
+    </InvalidScope>
+  </file>
+  <file src="src/Web/Shared/LanguageSwitcherHelper.php">
+    <MixedArgument>
+      <code><![CDATA[$targetHost]]></code>
+    </MixedArgument>
+  </file>
+  <file src="src/Web/Shared/Layout/Main/layout.php">
+    <InvalidScope>
+      <code><![CDATA[$this]]></code>
+      <code><![CDATA[$this]]></code>
+      <code><![CDATA[$this->registerLinkTag(Html::link($hreflangUrl, ['rel' => 'alternate', 'hreflang' => $hreflang]))]]></code>
+    </InvalidScope>
+    <MixedArgument>
+      <code><![CDATA[$hreflangUrl]]></code>
+    </MixedArgument>
+    <MixedArrayAccess>
+      <code><![CDATA[$languageSwitch['alternate']['other']]]></code>
+      <code><![CDATA[$languageSwitch['alternate']['self']]]></code>
+    </MixedArrayAccess>
+    <MixedArrayOffset>
+      <code><![CDATA[[
+        $languageSwitch['current'] => $languageSwitch['alternate']['self'],
+        $languageSwitch['target'] => $languageSwitch['alternate']['other'],
+    ]]]></code>
+    </MixedArrayOffset>
+    <MixedMethodCall>
+      <code><![CDATA[getBundle]]></code>
+      <code><![CDATA[getLocale]]></code>
+      <code><![CDATA[registerLinkTag]]></code>
+    </MixedMethodCall>
+    <MixedPropertyFetch>
+      <code><![CDATA[$mainAssetBundle->baseUrl]]></code>
+    </MixedPropertyFetch>
+    <UndefinedGlobalVariable>
+      <code><![CDATA[$assetManager]]></code>
+      <code><![CDATA[$languageSwitch]]></code>
+      <code><![CDATA[$translator]]></code>
+    </UndefinedGlobalVariable>
+  </file>
+  <file src="src/Web/Shared/LocaleMiddleware.php">
+    <MixedArgument>
+      <code><![CDATA[$available]]></code>
+      <code><![CDATA[$locale]]></code>
+      <code><![CDATA[$multilingual]]></code>
+    </MixedArgument>
+    <MixedArrayAccess>
+      <code><![CDATA[$domainToLocale[$host]]]></code>
+      <code><![CDATA[$multilingual['default_locale']]]></code>
+      <code><![CDATA[$multilingual['domain_to_locale']]]></code>
+      <code><![CDATA[$multilingual['enable_lang_support_button']]]></code>
+      <code><![CDATA[$multilingual['locales']]]></code>
+      <code><![CDATA[$multilingual['locales']['available']]]></code>
+    </MixedArrayAccess>
+    <RedundantCastGivenDocblockType>
+      <code><![CDATA[(string) $queryParams['lang']]]></code>
+    </RedundantCastGivenDocblockType>
+  </file>
+  <file src="src/Web/Sitemap/Action.php">
+    <MixedArgument>
+      <code><![CDATA[$switchMap]]></code>
+    </MixedArgument>
+    <MixedArgumentTypeCoercion>
+      <code><![CDATA[$partnerWisdoms]]></code>
+      <code><![CDATA[$this->wisdomCache->getSortedWisdoms($locale)]]></code>
+    </MixedArgumentTypeCoercion>
+  </file>
+  <file src="src/Web/WordsOfWisdom/Action.php">
+    <MixedArgument>
+      <code><![CDATA[$locale]]></code>
+      <code><![CDATA[$locale]]></code>
+      <code><![CDATA[$tag]]></code>
+    </MixedArgument>
+    <MixedArgumentTypeCoercion>
+      <code><![CDATA[$this->wisdomCache->getSortedWisdoms($locale)]]></code>
+    </MixedArgumentTypeCoercion>
+    <MixedArrayAccess>
+      <code><![CDATA[$newerWisdom['slug']]]></code>
+      <code><![CDATA[$olderWisdom['slug']]]></code>
+      <code><![CDATA[$wisdom['date']]]></code>
+      <code><![CDATA[$wisdom['slug']]]></code>
+    </MixedArrayAccess>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[str_replace(['"', "'", '&quot;'], '', $tag)]]></code>
+    </PossiblyInvalidArgument>
+  </file>
+  <file src="src/Web/WordsOfWisdom/en/overview.php">
+    <InvalidScope>
+      <code><![CDATA[$this]]></code>
+    </InvalidScope>
+  </file>
+  <file src="src/Web/WordsOfWisdom/en/template.php">
+    <PossiblyFalseArgument>
+      <code><![CDATA[strtotime((string)$datePublished)]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyNullOperand>
+      <code><![CDATA[$nextId]]></code>
+      <code><![CDATA[$prevId]]></code>
+    </PossiblyNullOperand>
+    <RedundantCast>
+      <code><![CDATA[(string)$authorName]]></code>
+      <code><![CDATA[(string)$datePublished]]></code>
+    </RedundantCast>
+  </file>
+  <file src="src/Web/WordsOfWisdom/overview.php">
+    <InvalidScope>
+      <code><![CDATA[$this]]></code>
+    </InvalidScope>
+  </file>
+  <file src="src/Web/WordsOfWisdom/template.php">
+    <PossiblyFalseArgument>
+      <code><![CDATA[strtotime((string)$datePublished)]]></code>
+    </PossiblyFalseArgument>
+    <PossiblyNullOperand>
+      <code><![CDATA[$nextId]]></code>
+      <code><![CDATA[$prevId]]></code>
+    </PossiblyNullOperand>
+    <RedundantCast>
+      <code><![CDATA[(string)$authorName]]></code>
+      <code><![CDATA[(string)$datePublished]]></code>
+    </RedundantCast>
+  </file>
+</files>

@@ -1,0 +1,76 @@
+# Checks every push to main and builds the production image. It does not deploy: deploy.sh (in ~/bin)
+# waits for this run, then pulls the image ghcr.io/markuswolffaix/guru-wisdom.de-app:sha-<commit>
+# on test20, prod30 and prod130. The package is public (the repo is too), so the servers pull without login.
+name: Build
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Tests, audit, Psalm
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        with:
+          php-version: '8.5'
+          extensions: intl, mbstring
+          coverage: none
+          tools: composer:v2
+
+      - name: Install dependencies
+        run: composer install --prefer-dist --no-progress --no-interaction
+
+      - name: Unit tests (wisdom pairs, front matter, headings, services)
+        run: composer test:unit
+
+      - name: Security advisories of the runtime packages
+        run: composer audit --no-dev --locked
+
+      - name: Psalm (psalm-baseline.xml holds the known issues, only new ones fail)
+        run: vendor/bin/psalm --no-progress --output-format=github
+
+  image:
+    name: Build and push image
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          file: docker/Dockerfile
+          target: prod
+          platforms: linux/amd64
+          push: true
+          tags: |
+            ghcr.io/markuswolffaix/guru-wisdom.de-app:sha-${{ github.sha }}
+            ghcr.io/markuswolffaix/guru-wisdom.de-app:latest
+          labels: |
+            org.opencontainers.image.source=https://github.com/${{ github.repository }}
+            org.opencontainers.image.revision=${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

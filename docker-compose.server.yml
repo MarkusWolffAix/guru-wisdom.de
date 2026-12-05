@@ -3,14 +3,15 @@
 #   APP_ENV=prod|test                       -> project guruwisdom-prod / guruwisdom-test
 #   COMPOSE_FILE=docker-compose.server.yml  -> every "docker compose" there uses this file
 #   BIND_ADDR=<address>                     -> prod: the app network address of the host, test: 0.0.0.0
+#   IMAGE_TAG=sha-<commit>                  -> image built by .github/workflows/build.yml (GHCR)
+#   PREVIOUS_IMAGE_TAG=sha-<commit>         -> the one before, for "deploy.sh rollback"
+# The servers do not build: they pull the tested image, so all three run exactly the same one.
 # The healthcheck comes from docker/Dockerfile (GET /robots.txt through the app).
 name: guruwisdom-${APP_ENV:-prod}
 services:
   app:
-    build:
-      context: .
-      dockerfile: docker/Dockerfile
-      target: prod
+    image: ghcr.io/markuswolffaix/guru-wisdom.de-app:${IMAGE_TAG:?IMAGE_TAG missing, deploy with deploy.sh}
+    pull_policy: missing
     ports:
       - "${BIND_ADDR:-0.0.0.0}:80:80"
     environment:
