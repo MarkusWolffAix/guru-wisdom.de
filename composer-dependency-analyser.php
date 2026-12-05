@@ -17,4 +17,6 @@ return (new Configuration())
     ->ignoreErrorsOnPackage('psr/container', [ErrorType::UNUSED_DEPENDENCY])
     ->ignoreErrorsOnPackage('yiisoft/config', [ErrorType::UNUSED_DEPENDENCY])
     ->ignoreErrorsOnPackage('yiisoft/di', [ErrorType::UNUSED_DEPENDENCY])
-    ->ignoreErrorsOnPackage('yiisoft/router-fastroute', [ErrorType::UNUSED_DEPENDENCY]);
+    ->ignoreErrorsOnPackage('yiisoft/router-fastroute', [ErrorType::UNUSED_DEPENDENCY])
+    // runs ./yii (wisdom/clear-cache in deploy.sh) through the config plugin, no class is used directly
+    ->ignoreErrorsOnPackage('yiisoft/yii-console', [ErrorType::UNUSED_DEPENDENCY]);

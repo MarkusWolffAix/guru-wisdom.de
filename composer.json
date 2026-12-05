@@ -12,7 +12,7 @@
             "Composer\\Config::disableProcessTimeout",
             "@php ./yii serve"
         ],
-        "test:unit": "phpunit tests/Unit",
+        "test:unit": "phpunit",
         "psalm": "psalm --no-cache --no-progress",
         "deps": "composer-dependency-analyser",
         "check": [
@@ -64,11 +64,6 @@
     },
     "require-dev": {
         "ext-dom": "*",
-        "codeception/c3": "^2.9",
-        "codeception/codeception": "^5.3.5",
-        "codeception/module-asserts": "^3.3.0",
-        "codeception/module-cli": "^2.0.1",
-        "codeception/module-phpbrowser": "^3.0.2",
         "friendsofphp/php-cs-fixer": "^3.95.1",
         "phpdocumentor/shim": "^3.9.1",
         "phpunit/phpunit": "^11.5.55",
@@ -93,7 +88,6 @@
         "sort-packages": true,
         "bump-after-update": true,
         "allow-plugins": {
-            "codeception/c3": true,
             "composer/installers": true,
             "phpdocumentor/shim": true,
             "yiisoft/config": true

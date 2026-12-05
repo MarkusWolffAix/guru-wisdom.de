@@ -74,8 +74,6 @@ Thumbs.db
 # composer vendor dir
 /vendor
 
-# Codeception C3
-c3.php
 
 # Generated API docs (~/bin/phpdoc.sh)
 /docs/api/

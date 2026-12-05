@@ -306,7 +306,7 @@ final class GuruWisdomServiceTest extends TestCase
         $this->assertSame('Sub', $data['subtitle']);
         $this->assertSame('Markus', $data['author']);
         $this->assertSame('2026-03-01', $data['date']);
-        $this->assertSame(['"a"', '"b"'], $data['tags']);
+        $this->assertSame(['a', 'b'], $data['tags']);
         $this->assertSame('pair', $data['id']);
         $this->assertArrayNotHasKey('raw_markdown', $data);
     }
@@ -318,7 +318,7 @@ final class GuruWisdomServiceTest extends TestCase
 
         $data = $this->guruWisdom->getFrontMatter('pair', 'en');
 
-        $this->assertSame(['"x"', '"y"'], $data['tags'], 'A key in the locale file overrides the default.');
+        $this->assertSame(['x', 'y'], $data['tags'], 'A key in the locale file overrides the default.');
         $this->assertArrayNotHasKey('subtitle', $data, 'Subtitle is language specific and not inherited.');
         $this->assertArrayNotHasKey('description', $data, 'Description is language specific and not inherited.');
     }
