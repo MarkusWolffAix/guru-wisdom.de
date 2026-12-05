@@ -25,7 +25,7 @@ Yii3-Seite ohne Datenbank: Inhalte sind Markdown-Dateien mit YAML-Front-Matter. 
 - Ausgerollt wird von Hand mit `~/bin/deploy.sh`: erst test20, dann prod30 und prod130. Das Skript wartet auf den Build von origin/main, lässt die Hosts das Image ziehen und bricht ab, wenn ein Host nicht HTTP 200 liefert. `deploy.sh rollback <ziel>` startet das vorherige Image (`PREVIOUS_IMAGE_TAG` in der `.env` auf dem Host).
 - Nie direkt auf prod ausrollen, ohne dass test20 geprüft ist.
 - NGINX auf proxy10 und proxy110: Änderungen mit `nginx -t` prüfen und neu laden, erst proxy110, dann proxy10. Die NGINX- und Server-Compose-Konfiguration liegt nicht im Repo.
-- Jede Änderung per SSH auf einem Server wird danach in `~/env/doc/server/protokoll/` protokolliert und erklärt (Vorlage `~/env/doc/server/README.md`, privates Repo `env`). Neue Benutzer, Schlüssel, sudo-Rechte oder Firewall-Öffnungen vorher erfragen.
+- SSH auf die Server (auch `deploy.sh`) nur nach Zusage von Markus, eine Zusage gilt für den jeweiligen Arbeitsschritt. Änderungen danach in `~/env/doc/server/protokoll/` als Entwurf protokollieren und erklären (Vorlage `~/env/doc/server/README.md`, privates Repo `env`), erst nach Freigabe durch Markus committen. Neue Benutzer, Schlüssel, sudo-Rechte oder Firewall-Öffnungen vorher erfragen.
 - Medien (Bilder, Audio, Reels) liegen in Hetzner S3, nicht im Repo. Erzeugung und Upload über die `wisdom*.sh`-Skripte in `~/bin` (nicht im Repo, eigenes Git). Schlüssel stehen in `~/bin/.env`.
 
 ## Regeln
