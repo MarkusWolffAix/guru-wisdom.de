@@ -16,6 +16,51 @@
     <InvalidNullableReturnType>
       <code><![CDATA[string]]></code>
     </InvalidNullableReturnType>
+    <MissingClassConstType>
+      <code><![CDATA[HTML_BASE_PATH = '/html/']]></code>
+      <code><![CDATA[HTML_DEFAULT_HEIGHT = 720]]></code>
+      <code><![CDATA[HTML_MAX_HEIGHT = 3000]]></code>
+      <code><![CDATA[HTML_MIN_HEIGHT = 200]]></code>
+      <code><![CDATA[HTML_PATTERN = '/\[html:([A-Za-z0-9_-]+)(?:\|([^\|\]]*))?(?:\|(\d{1,4}))?\]/']]></code>
+      <code><![CDATA[MATH_PATTERN = '/(?:^|\n)[ \t]*(?:```|~~~)[\s\S]*?\n[ \t]*(?:```|~~~)[^\n]*'
+        . '|`[^`\n]+`'
+        . '|\$\$[\s\S]+?\$\$'
+        . '|(?<!\\\\)\$[^$\n]+?\$'
+        . '|\\\\\[[\s\S]+?\\\\\]'
+        . '|\\\\\([\s\S]+?\\\\\)/']]></code>
+      <code><![CDATA[MEDIA_BASE_URL = 'https://media.guru-wisdom.de']]></code>
+      <code><![CDATA[NON_INHERITED_KEYS = ['title', 'subtitle', 'description']]]></code>
+      <code><![CDATA[TEXTS = [
+        'de' => [
+            'youtube_title' => 'Externes YouTube-Video',
+            'youtube_text' => 'Mit dem Klick auf "Video laden" stimmst du zu, dass deine IP-Adresse an Server von Google übermittelt wird.',
+            'youtube_more' => 'Mehr Informationen',
+            'see_also' => 'siehe auch',
+            'privacy' => 'Datenschutz',
+            'youtube_button' => 'Video laden',
+            'spotify_title' => 'Externer Spotify-Player',
+            'spotify_text' => 'Mit dem Klick auf "Inhalt laden" stimmst du zu, dass deine IP-Adresse an Server von Spotify übermittelt wird, siehe',
+            'content_button' => 'Inhalt laden',
+            'video_unsupported' => 'Dein Browser unterstützt das Video-Tag nicht. Bitte aktualisiere deinen Browser.',
+            'image_alt' => 'Bild zur Weisheit',
+            'html_fullscreen' => 'Im Vollbild öffnen',
+        ],
+        'en' => [
+            'youtube_title' => 'External YouTube video',
+            'youtube_text' => 'By clicking "Load video" you agree that your IP address will be transmitted to Google servers.',
+            'youtube_more' => 'More information',
+            'see_also' => 'see also',
+            'privacy' => 'Privacy policy',
+            'youtube_button' => 'Load video',
+            'spotify_title' => 'External Spotify player',
+            'spotify_text' => 'By clicking "Load content" you agree that your IP address will be transmitted to Spotify servers, see',
+            'content_button' => 'Load content',
+            'video_unsupported' => 'Your browser does not support the video tag. Please update your browser.',
+            'image_alt' => 'Image of wisdom',
+            'html_fullscreen' => 'Open full screen',
+        ],
+    ]]]></code>
+    </MissingClassConstType>
     <MixedArgument>
       <code><![CDATA[$data['raw_markdown']]]></code>
       <code><![CDATA[$data['raw_markdown']]]></code>
@@ -53,6 +98,9 @@
       <code><![CDATA[$currentIndex]]></code>
       <code><![CDATA[$currentIndex]]></code>
     </InvalidOperand>
+    <MissingClassConstType>
+      <code><![CDATA[TIMEZONE = 'Europe/Berlin']]></code>
+    </MissingClassConstType>
     <MixedArgument>
       <code><![CDATA[$wisdoms]]></code>
     </MixedArgument>

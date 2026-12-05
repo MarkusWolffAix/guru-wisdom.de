@@ -13,7 +13,7 @@
             "@php ./yii serve"
         ],
         "test:unit": "phpunit tests/Unit",
-        "psalm": "psalm --no-progress",
+        "psalm": "psalm --no-cache --no-progress",
         "deps": "composer-dependency-analyser",
         "check": [
             "@test:unit",
