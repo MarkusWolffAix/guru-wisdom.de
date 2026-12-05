@@ -6,6 +6,7 @@ date: 2026-03-27
 author: "Markus Wolff guru-wisdom.de"
 tags: ["OM", "AUM", "Mantra", "Klang", "Meditation", "Schwingung", "Fünf Elemente", "Weißes Licht"]
 categories: ["spirituality", "healing"]
+audio: false
 ---
 # Der Klang von Om
 ## Die Urfrequenz des Universums

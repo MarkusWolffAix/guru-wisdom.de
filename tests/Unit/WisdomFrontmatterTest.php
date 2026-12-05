@@ -119,6 +119,11 @@ final class WisdomFrontmatterTest extends TestCase
             "{$label} lists a category twice."
         );
 
+        // Optional switch: "audio: false" = no audio player (see WisdomAudioTest)
+        if (array_key_exists('audio', $data)) {
+            $this->assertSame('false', $data['audio'], "'audio' in {$label} may only be false (leave it out otherwise).");
+        }
+
         // Tags: unified tags plus specific keywords (2 to 4 each per docs/SkillGuruWisdom.md, some older ones have more)
         $this->assertGreaterThanOrEqual(2, count($data['tags']), "{$label} needs at least 2 tags.");
         $this->assertLessThanOrEqual(10, count($data['tags']), "{$label} has more than 10 tags.");

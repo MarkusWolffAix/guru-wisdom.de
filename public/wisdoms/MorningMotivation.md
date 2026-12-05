@@ -6,6 +6,7 @@ date: 2026-04-12
 author: "Markus Wolff guru-wisdom.de"
 tags: ["Achtsamkeit", "Psychologie", "Morgenroutine", "Dankbarkeit", "Mindset"]
 categories: ["healing", "spirituality"]
+audio: false
 ---
 
 # The Winning Day

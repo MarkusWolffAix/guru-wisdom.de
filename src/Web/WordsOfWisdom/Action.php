@@ -118,7 +118,7 @@ final class Action implements RequestHandlerInterface
         // 4. DATEN LADEN: Ab hier ist absolut garantiert, dass $id ein gültiger String ist.
         $wisdomData = $this->guruWisdom->parseFile($id,$locale);
         $image      = $this->guruWisdom->getImageHtml($id,$locale);
-        $audio      = $this->guruWisdom->getAudioHtml($id,$locale);
+        $audio      = GuruWisdomService::hasAudio($wisdomData) ? $this->guruWisdom->getAudioHtml($id, $locale) : '';
         
         // Navigation (Neuere / Ältere Weisheit für die Pfeile)
         $neighbors = $this->wisdomCache->getNeighbors($id,$locale);

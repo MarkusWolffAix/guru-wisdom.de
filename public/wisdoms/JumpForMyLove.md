@@ -6,6 +6,7 @@ date: 2026-04-26
 author: "Markus Wolff guru-wisdom.de"
 tags: ["Liebe", "Psychologie", "Mut", "Verletzlichkeit", "Komfortzone"]
 categories: ["love", "healing"]
+audio: false
 ---
 
 # Der Sprung ins Ungewisse

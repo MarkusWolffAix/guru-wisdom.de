@@ -330,6 +330,19 @@ class GuruWisdomService
     }
 
     /**
+     * Whether the wisdom has a spoken audio file. "audio: false" in the front matter switches the player
+     * off (wisdoms that only embed a song, e.g. via Spotify); wisdomMediaGate.sh then expects no audio and no reel.
+     *
+     * @param array<array-key, mixed> $data Parsed wisdom (parseFile) or front matter (getFrontMatter).
+     */
+    public static function hasAudio(array $data): bool
+    {
+        $value = $data['audio'] ?? null;
+
+        return !is_string($value) || !in_array(strtolower(trim($value)), ['false', 'no', 'off', '0'], true);
+    }
+
+    /**
      * Generates the HTML string for the wisdom's audio player.
      * Uses /audio/en/ for English requests, relying on NGINX for fallback.
      *
