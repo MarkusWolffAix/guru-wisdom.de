@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6b83895e0e4a90d8704f1b02d2849e82",
+    "content-hash": "af0fa6cb5f7826d57fd859eb4b0a01ee",
     "packages": [
         {
             "name": "alexkart/curl-builder",

@@ -40,7 +40,6 @@
         "yiisoft/cache": "^3.2",
         "yiisoft/cache-file": "^3.2",
         "yiisoft/config": "^1.6.2",
-        "yiisoft/data-response": "^2.2.0",
         "yiisoft/definitions": "^3.4.1",
         "yiisoft/di": "^1.4.1",
         "yiisoft/error-handler": "^4.3.2",

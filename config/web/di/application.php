@@ -6,7 +6,6 @@ use App\Web\NotFound\NotFoundHandler;
 use App\Web\Shared\CacheControlMiddleware;
 use App\Web\Shared\LocaleMiddleware;
 use App\Web\Shared\SecurityHeadersMiddleware;
-use Yiisoft\DataResponse\Middleware\FormatDataResponse;
 use Yiisoft\Definitions\DynamicReference;
 use Yiisoft\Definitions\Reference;
 use Yiisoft\ErrorHandler\Middleware\ErrorCatcher;
@@ -36,7 +35,6 @@ return [
                         // cookie on every page would stop Cloudflare from caching the HTML.
                         // Add both back (and CsrfViewInjection in config/common/params.php) if a form is added.
                         LocaleMiddleware::class,
-                        FormatDataResponse::class,
                         RequestCatcherMiddleware::class,
                         Router::class,
                     ],
