@@ -4,8 +4,6 @@
     <MixedArgument>
       <code><![CDATA[$data['raw_markdown']]]></code>
       <code><![CDATA[$data['raw_markdown']]]></code>
-      <code><![CDATA[$data['raw_markdown']]]></code>
-      <code><![CDATA[$data['raw_markdown']]]></code>
     </MixedArgument>
   </file>
   <file src="src/Service/WisdomCacheService.php">
