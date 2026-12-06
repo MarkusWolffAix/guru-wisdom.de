@@ -1,101 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <files psalm-version="6.16.1@f1f5de594dc76faf8784e02d3dc4716c91c6f6ac">
-  <file src="src/Service/GuruWisdomService.php">
-    <MixedArgument>
-      <code><![CDATA[$data['raw_markdown']]]></code>
-      <code><![CDATA[$data['raw_markdown']]]></code>
-    </MixedArgument>
-  </file>
-  <file src="src/Service/WisdomCacheService.php">
-    <MixedArgument>
-      <code><![CDATA[$wisdoms]]></code>
-    </MixedArgument>
-    <MixedArrayAccess>
-      <code><![CDATA[$a['date']]]></code>
-      <code><![CDATA[$b['date']]]></code>
-      <code><![CDATA[$wisdom['slug']]]></code>
-    </MixedArrayAccess>
-    <MixedReturnStatement>
-      <code><![CDATA[!empty($wisdoms) ? $wisdoms[0] : null]]></code>
-      <code><![CDATA[!empty($wisdoms) ? $wisdoms[0] : null]]></code>
-    </MixedReturnStatement>
-  </file>
   <file src="src/Web/NotFound/template.php">
     <InvalidScope>
       <code><![CDATA[$this->setTitle($title)]]></code>
     </InvalidScope>
   </file>
-  <file src="src/Web/Shared/LanguageSwitcherHelper.php">
-    <MixedArgument>
-      <code><![CDATA[$targetHost]]></code>
-    </MixedArgument>
-  </file>
   <file src="src/Web/Shared/Layout/Main/layout.php">
     <InvalidScope>
-      <code><![CDATA[$this]]></code>
-      <code><![CDATA[$this]]></code>
+      <code><![CDATA[$this->addCssFiles($assetManager->getCssFiles())]]></code>
       <code><![CDATA[$this->registerLinkTag(Html::link($hreflangUrl, ['rel' => 'alternate', 'hreflang' => $hreflang]))]]></code>
     </InvalidScope>
-    <MixedArgument>
-      <code><![CDATA[$hreflangUrl]]></code>
-    </MixedArgument>
-    <MixedArrayAccess>
-      <code><![CDATA[$languageSwitch['alternate']['other']]]></code>
-      <code><![CDATA[$languageSwitch['alternate']['self']]]></code>
-    </MixedArrayAccess>
-    <MixedArrayOffset>
-      <code><![CDATA[[
-        $languageSwitch['current'] => $languageSwitch['alternate']['self'],
-        $languageSwitch['target'] => $languageSwitch['alternate']['other'],
-    ]]]></code>
-    </MixedArrayOffset>
-    <MixedMethodCall>
-      <code><![CDATA[getLocale]]></code>
-      <code><![CDATA[registerLinkTag]]></code>
-    </MixedMethodCall>
-    <UndefinedGlobalVariable>
-      <code><![CDATA[$languageSwitch]]></code>
-      <code><![CDATA[$translator]]></code>
-    </UndefinedGlobalVariable>
-  </file>
-  <file src="src/Web/Shared/LocaleMiddleware.php">
-    <MixedArgument>
-      <code><![CDATA[$available]]></code>
-      <code><![CDATA[$locale]]></code>
-      <code><![CDATA[$multilingual]]></code>
-    </MixedArgument>
-    <MixedArrayAccess>
-      <code><![CDATA[$domainToLocale[$host]]]></code>
-      <code><![CDATA[$multilingual['default_locale']]]></code>
-      <code><![CDATA[$multilingual['domain_to_locale']]]></code>
-      <code><![CDATA[$multilingual['enable_lang_support_button']]]></code>
-      <code><![CDATA[$multilingual['locales']]]></code>
-      <code><![CDATA[$multilingual['locales']['available']]]></code>
-    </MixedArrayAccess>
-  </file>
-  <file src="src/Web/Sitemap/Action.php">
-    <MixedArgument>
-      <code><![CDATA[$switchMap]]></code>
-    </MixedArgument>
-    <MixedArgumentTypeCoercion>
-      <code><![CDATA[$partnerWisdoms]]></code>
-      <code><![CDATA[$this->wisdomCache->getSortedWisdoms($locale)]]></code>
-    </MixedArgumentTypeCoercion>
-  </file>
-  <file src="src/Web/WordsOfWisdom/Action.php">
-    <MixedArgument>
-      <code><![CDATA[$locale]]></code>
-      <code><![CDATA[$locale]]></code>
-    </MixedArgument>
-    <MixedArgumentTypeCoercion>
-      <code><![CDATA[$this->wisdomCache->getSortedWisdoms($locale)]]></code>
-    </MixedArgumentTypeCoercion>
-    <MixedArrayAccess>
-      <code><![CDATA[$newerWisdom['slug']]]></code>
-      <code><![CDATA[$olderWisdom['slug']]]></code>
-      <code><![CDATA[$wisdom['date']]]></code>
-      <code><![CDATA[$wisdom['slug']]]></code>
-    </MixedArrayAccess>
   </file>
   <file src="src/Web/WordsOfWisdom/en/overview.php">
     <InvalidScope>

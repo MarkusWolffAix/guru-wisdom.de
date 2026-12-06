@@ -27,7 +27,11 @@ final class Action implements RequestHandlerInterface
     {
         $uri = $request->getUri();
         $locale = (string) $request->getAttribute('current_locale', 'de');
-        $switchMap = $this->params['multilingual']['domain_switch_map'] ?? [];
+        $multilingual = $this->params['multilingual'] ?? null;
+        /** @var array<string, string> $switchMap */
+        $switchMap = is_array($multilingual) && is_array($multilingual['domain_switch_map'] ?? null)
+            ? $multilingual['domain_switch_map']
+            : [];
 
         $baseUrl = SitemapBuilder::baseUrl($uri->getHost(), $uri->getScheme(), $uri->getPort());
         $partnerBaseUrl = SitemapBuilder::partnerBaseUrl($switchMap, $uri->getHost(), $uri->getScheme(), $uri->getPort());

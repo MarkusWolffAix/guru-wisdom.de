@@ -21,6 +21,8 @@ final class WisdomCacheService
     /**
      * Liefert alle sortierten Weisheiten für die gewünschte Sprache.
      * Nutzt für jede Sprache einen separaten Cache-Eintrag.
+     *
+     * @return list<array<string, mixed>>
      */
     public function getSortedWisdoms(string $locale = 'de'): array
     {
@@ -31,7 +33,8 @@ final class WisdomCacheService
         $cacheKey = self::cacheKey($locale, $this->guruWisdom->getContentStamp($locale));
         $ttl = $draftsEnabled ? 3600 : 86400;
 
-        $wisdoms = $this->cache->getOrSet($cacheKey, function () use ($locale) {
+        /** @var list<array<string, mixed>> $wisdoms the cache holds what the callback below returns */
+        $wisdoms = $this->cache->getOrSet($cacheKey, function () use ($locale): array {
             $wisdoms = [];
 
             // 1. Alle IDs der Sprache (veröffentlichte Weisheiten, in dev zusätzlich die Entwürfe)
@@ -60,7 +63,7 @@ final class WisdomCacheService
 
             // 3. Chronologisch absteigend sortieren
             // Nach Zeitstempel statt per String-Vergleich, damit z. B. "2026-11-7" nicht vor "2026-11-10" landet
-            usort($wisdoms, fn($a, $b) => (strtotime((string)$b['date']) ?: 0) <=> (strtotime((string)$a['date']) ?: 0));
+            usort($wisdoms, fn(array $a, array $b): int => (strtotime((string)$b['date']) ?: 0) <=> (strtotime((string)$a['date']) ?: 0));
 
             return $wisdoms;
         }, $ttl);
@@ -80,7 +83,7 @@ final class WisdomCacheService
      * "2026-11-18 08:00" from 08:00.
      *
      * @param array<int, array<string, mixed>> $wisdoms
-     * @return array<int, array<string, mixed>>
+     * @return list<array<string, mixed>>
      */
     public static function applySchedule(array $wisdoms, \DateTimeImmutable $now, bool $keepScheduled): array
     {
@@ -123,7 +126,7 @@ final class WisdomCacheService
      * The order inside both groups stays as it is (newest first). Pure function, no side effects.
      *
      * @param array<int, array<string, mixed>> $wisdoms
-     * @return array<int, array<string, mixed>>
+     * @return list<array<string, mixed>>
      */
     public static function draftsFirst(array $wisdoms): array
     {
@@ -142,10 +145,12 @@ final class WisdomCacheService
 
     /**
      * Ermittelt die vorherige und nächste Weisheit für die Navigationspfeile.
+     *
+     * @return array{newer: array<string, mixed>|null, older: array<string, mixed>|null}
      */
     public function getNeighbors(string $currentId, string $locale = 'de'): array
     {
-        $wisdoms = array_values($this->getSortedWisdoms($locale));
+        $wisdoms = $this->getSortedWisdoms($locale);
         $currentIndex = null;
         $totalCount = count($wisdoms);
 
@@ -170,6 +175,7 @@ final class WisdomCacheService
         ];
     }
 
+    /** @return array<string, mixed>|null */
     public function getLatestWisdom(string $locale = 'de'): ?array
     {
         $wisdoms = $this->getSortedWisdoms($locale);

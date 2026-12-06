@@ -10,16 +10,16 @@ namespace App\Web\Shared;
  */
 final class LanguageSwitchHolder
 {
-    /** @var array<string, mixed>|null */
+    /** @var array{current: string, target: string, currentLabel: string, targetLabel: string, targetName: string, url: string, alternate: ?array{self: string, other: string}}|null */
     private ?array $data = null;
 
-    /** @param array<string, mixed>|null $data */
+    /** @param array{current: string, target: string, currentLabel: string, targetLabel: string, targetName: string, url: string, alternate: ?array{self: string, other: string}}|null $data */
     public function set(?array $data): void
     {
         $this->data = $data;
     }
 
-    /** @return array<string, mixed>|null */
+    /** @return array{current: string, target: string, currentLabel: string, targetLabel: string, targetName: string, url: string, alternate: ?array{self: string, other: string}}|null */
     public function get(): ?array
     {
         return $this->data;

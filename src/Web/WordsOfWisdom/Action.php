@@ -74,7 +74,7 @@ final class Action implements RequestHandlerInterface
         /** @var string|null $id */
         $id = $this->currentRoute->getArgument('id');
 
-	$locale = $request->getAttribute('current_locale', 'de');
+        $locale = (string) $request->getAttribute('current_locale', 'de');
 
         // 1. STARTSEITE: Wenn KEINE ID übergeben wurde, zeigen wir die Übersicht (Schriftrolle)
         if ($id === null) {

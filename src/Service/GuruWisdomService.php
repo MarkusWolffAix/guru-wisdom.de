@@ -517,7 +517,8 @@ final class GuruWisdomService
         // Replace placeholders by neutral tokens BEFORE markdown parsing, so that characters like
         // "_" or "*" in YouTube IDs, file names or alt texts cannot be turned into <em>/<strong>.
         $stash = [];
-        $markdown = $this->protectPlaceholders($data['raw_markdown'], $locale, $stash);
+        $rawMarkdown = $data['raw_markdown'] ?? null;
+        $markdown = $this->protectPlaceholders(is_string($rawMarkdown) ? $rawMarkdown : '', $locale, $stash);
 
         // Same for MathJax formulas: they must reach the browser exactly as written.
         $mathStash = [];
@@ -869,8 +870,11 @@ final class GuruWisdomService
     {
         $updated = false;
 
+        $rawMarkdown = $data['raw_markdown'] ?? null;
+        $markdown = is_string($rawMarkdown) ? $rawMarkdown : '';
+
         // Detect H1 with a colon and split it into H1 + H2
-        $data['raw_markdown'] = preg_replace_callback(
+        $markdown = preg_replace_callback(
             '/^#[ \t]+([^:\n]+):[ \t]*(.+)$/m',
             function (array $matches) use (&$data, &$updated) {
                 $mainTitle = trim($matches[1]);
@@ -887,10 +891,9 @@ final class GuruWisdomService
 
                 return '# ' . $mainTitle . "\n## " . $subTitle;
             },
-            $data['raw_markdown']
-        ) ?? $data['raw_markdown'];
-
-        $markdown = is_string($data['raw_markdown']) ? $data['raw_markdown'] : '';
+            $markdown
+        ) ?? $markdown;
+        $data['raw_markdown'] = $markdown;
 
         // Fallback for title
         if (empty($data['title'])) {

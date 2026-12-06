@@ -48,8 +48,9 @@ final class LanguageSwitcherHelper
         }
 
         $host = strtolower((string) strtok($host, ':'));
-        $targetHost = $multilingual['domain_switch_map'][$host] ?? null;
-        if ($targetHost === null) {
+        $switchMap = $multilingual['domain_switch_map'] ?? null;
+        $targetHost = is_array($switchMap) ? ($switchMap[$host] ?? null) : null;
+        if (!is_string($targetHost)) {
             return null;
         }
 

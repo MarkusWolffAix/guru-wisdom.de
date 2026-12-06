@@ -13,6 +13,7 @@ use Yiisoft\Translator\TranslatorInterface;
 
 final class LocaleMiddleware implements MiddlewareInterface
 {
+    /** @param array<string, mixed> $params */
     public function __construct(
         private readonly TranslatorInterface $translator,
         private readonly array $params,
@@ -23,23 +24,31 @@ final class LocaleMiddleware implements MiddlewareInterface
 
     public function process(ServerRequestInterface $request, RequestHandlerInterface $handler): ResponseInterface
     {
-        $multilingual = $this->params['multilingual'] ?? [];
-        $defaultLocale = $multilingual['default_locale'] ?? 'de';
-        $available = $multilingual['locales']['available'] ?? ['de', 'en'];
-        $domainToLocale = $multilingual['domain_to_locale'] ?? [];
+        $multilingual = $this->params['multilingual'] ?? null;
+        /** @var array<string, mixed> $multilingual */
+        $multilingual = is_array($multilingual) ? $multilingual : [];
+        $defaultLocale = $multilingual['default_locale'] ?? null;
+        $defaultLocale = is_string($defaultLocale) ? $defaultLocale : 'de';
+        $locales = $multilingual['locales'] ?? null;
+        $available = is_array($locales) ? ($locales['available'] ?? null) : null;
+        $available = is_array($available) ? $available : ['de', 'en'];
+        $domainToLocale = $multilingual['domain_to_locale'] ?? null;
+        $domainToLocale = is_array($domainToLocale) ? $domainToLocale : [];
 
         // Strip optional port from host header (e.g. localhost:8080 -> localhost)
         $rawHost = $request->getUri()->getHost();
-        $host = strtok($rawHost, ':');
+        $host = (string) strtok($rawHost, ':');
 
         // 1. Exact domain resolution with fallback to default locale
-        $locale = $domainToLocale[$host] ?? $defaultLocale;
+        $mapped = $domainToLocale[$host] ?? null;
+        $locale = is_string($mapped) ? $mapped : $defaultLocale;
 
         // 2. Query parameter override (strictly when explicitly enabled)
         if (!empty($multilingual['allow_query_override'])) {
             $queryParams = $request->getQueryParams();
-            if (isset($queryParams['lang']) && in_array($queryParams['lang'], $available, true)) {
-                $locale = $queryParams['lang'];
+            $lang = $queryParams['lang'] ?? null;
+            if (is_string($lang) && in_array($lang, $available, true)) {
+                $locale = $lang;
             }
         }
 

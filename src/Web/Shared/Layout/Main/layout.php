@@ -2,6 +2,9 @@
 
 declare(strict_types=1);
 
+use App\Web\Shared\LanguageSwitchHolder;
+use Yiisoft\Html\Html;
+
 /**
  * @var \Yiisoft\View\WebView $this
  * @var string $content
@@ -14,21 +17,20 @@ declare(strict_types=1);
  * @var \App\Web\Shared\LanguageSwitchHolder|array<string, mixed>|null $languageSwitch Holder with the DE | EN switch data (array or null = switch off).
  */
 
-use App\Web\Shared\LanguageSwitchHolder;
-use Yiisoft\Html\Html;
-
 $lang = $translator->getLocale(); 
 // The view parameter is the shared holder object that LocaleMiddleware fills; unwrap it
 if ($languageSwitch instanceof LanguageSwitchHolder) {
     $languageSwitch = $languageSwitch->get();
 }
+/** @var array{current: string, target: string, currentLabel: string, targetLabel: string, targetName: string, url: string, alternate: ?array{self: string, other: string}}|null $languageSwitch */
 $languageSwitch = is_array($languageSwitch) ? $languageSwitch : null;
 
 // hreflang pair, only for pages that exist in both languages
-if (is_array($languageSwitch) && is_array($languageSwitch['alternate'] ?? null)) {
+$alternate = $languageSwitch['alternate'] ?? null;
+if ($languageSwitch !== null && $alternate !== null) {
     $hreflangUrls = [
-        $languageSwitch['current'] => $languageSwitch['alternate']['self'],
-        $languageSwitch['target'] => $languageSwitch['alternate']['other'],
+        $languageSwitch['current'] => $alternate['self'],
+        $languageSwitch['target'] => $alternate['other'],
     ];
     ksort($hreflangUrls);
     foreach ($hreflangUrls as $hreflang => $hreflangUrl) {
