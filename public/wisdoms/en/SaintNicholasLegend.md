@@ -2,7 +2,7 @@
 title: "The silent gift of the heart"
 subtitle: "What the story of Nicholas of Myra teaches us about true generosity"
 description: "Behind the festive customs surrounding the sixth of December lies the timeless wisdom of a man who secretly helped to preserve the dignity of his fellow human beings."
-tags: ["Christianity", "Ancient times", "Love", "Nicholas of Myra", "Generosity", "Would"]
+tags: ["Christianity", "Ancient times", "Love", "Nicholas of Myra", "Generosity", "Dignity"]
 ---
 
 # The silent gift of the heart
