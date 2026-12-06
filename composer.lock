@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "af0fa6cb5f7826d57fd859eb4b0a01ee",
+    "content-hash": "b1350e6e81b25edc78d93b57f04de435",
     "packages": [
         {
             "name": "alexkart/curl-builder",
@@ -2061,28 +2061,29 @@
         },
         {
             "name": "yiisoft/definitions",
-            "version": "3.4.1",
+            "version": "3.4.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/definitions.git",
-                "reference": "efba764905b89b549e2b5a7a72f50a79b3d5b0cc"
+                "reference": "5cb6e09832ec07db65d1f4c52c917e45815c1938"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/definitions/zipball/efba764905b89b549e2b5a7a72f50a79b3d5b0cc",
-                "reference": "efba764905b89b549e2b5a7a72f50a79b3d5b0cc",
+                "url": "https://api.github.com/repos/yiisoft/definitions/zipball/5cb6e09832ec07db65d1f4c52c917e45815c1938",
+                "reference": "5cb6e09832ec07db65d1f4c52c917e45815c1938",
                 "shasum": ""
             },
             "require": {
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "psr/container": "^1.0 || ^2.0"
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.3",
                 "friendsofphp/php-cs-fixer": "^3.69",
-                "maglnet/composer-require-checker": "^4.7.1",
+                "phpstan/phpstan": "^2.3",
                 "phpunit/phpunit": "^10.5.45",
-                "rector/rector": "^2.0.9",
+                "rector/rector": "^2.4.2",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "spatie/phpunit-watcher": "^1.24",
                 "yiisoft/test-support": "^3.0.1"
             },
@@ -2126,25 +2127,24 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-12-02T05:29:43+00:00"
+            "time": "2026-11-11T19:08:02+00:00"
         },
         {
             "name": "yiisoft/di",
-            "version": "1.4.1",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/di.git",
-                "reference": "09545283f29b6311805eca870bf01d2603704c63"
+                "reference": "8ff31c61238cc17f047ef0f7aebf22f184910ad9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/di/zipball/09545283f29b6311805eca870bf01d2603704c63",
-                "reference": "09545283f29b6311805eca870bf01d2603704c63",
+                "url": "https://api.github.com/repos/yiisoft/di/zipball/8ff31c61238cc17f047ef0f7aebf22f184910ad9",
+                "reference": "8ff31c61238cc17f047ef0f7aebf22f184910ad9",
                 "shasum": ""
             },
             "require": {
-                "ext-mbstring": "*",
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "psr/container": "^1.1 || ^2.0",
                 "yiisoft/definitions": "^3.0",
                 "yiisoft/friendly-exception": "^1.1.0"
@@ -2154,11 +2154,13 @@
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.3",
+                "friendsofphp/php-cs-fixer": "^3.92.5",
                 "league/container": "^5.1.0",
-                "maglnet/composer-require-checker": "^4.7.1",
                 "phpbench/phpbench": "^1.4.1",
+                "phpstan/phpstan": "^2.3.7",
                 "phpunit/phpunit": "^10.5.46",
-                "rector/rector": "^2.0.17",
+                "rector/rector": "^2.8.5",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "spatie/phpunit-watcher": "^1.24",
                 "yiisoft/injector": "^1.2.1",
                 "yiisoft/test-support": "^3.1"
@@ -2213,28 +2215,27 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-12-01T11:55:03+00:00"
+            "time": "2026-11-22T08:28:56+00:00"
         },
         {
             "name": "yiisoft/error-handler",
-            "version": "4.3.2",
+            "version": "4.3.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/error-handler.git",
-                "reference": "562778cf2cab8b09c85249b0d0075f2e12560f53"
+                "reference": "0985d36dbee1f79acb182f3574111e7de776f682"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/error-handler/zipball/562778cf2cab8b09c85249b0d0075f2e12560f53",
-                "reference": "562778cf2cab8b09c85249b0d0075f2e12560f53",
+                "url": "https://api.github.com/repos/yiisoft/error-handler/zipball/0985d36dbee1f79acb182f3574111e7de776f682",
+                "reference": "0985d36dbee1f79acb182f3574111e7de776f682",
                 "shasum": ""
             },
             "require": {
                 "alexkart/curl-builder": "^1.0",
                 "cebe/markdown": "^1.2",
-                "ext-dom": "*",
                 "ext-mbstring": "*",
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "psr/container": "^1.0|^2.0",
                 "psr/http-factory": "^1.0",
                 "psr/http-message": "^1.0|^2.0",
@@ -2248,12 +2249,12 @@
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.2",
                 "httpsoft/http-message": "^1.1.6",
+                "infection/infection": "^0.29.8 || ^0.35.8",
                 "phpunit/phpunit": "^10.5.51",
                 "psr/event-dispatcher": "^1.0",
                 "rector/rector": "^2.1.3",
-                "roave/infection-static-analysis-plugin": "^1.35",
                 "spatie/phpunit-watcher": "^1.24",
-                "vimeo/psalm": "^5.26.1 || ^6.13.1",
+                "vimeo/psalm": "^6.21 || ^7.20",
                 "yiisoft/di": "^1.4",
                 "yiisoft/test-support": "^3.0.2"
             },
@@ -2308,7 +2309,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-01-09T08:26:33+00:00"
+            "time": "2026-11-25T18:37:40+00:00"
         },
         {
             "name": "yiisoft/event-dispatcher",
@@ -2577,28 +2578,31 @@
         },
         {
             "name": "yiisoft/http",
-            "version": "1.3.0",
+            "version": "1.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/http.git",
-                "reference": "8949fa6ab32b943c3e45794fceec220ddfa1e5e4"
+                "reference": "37adee7a594d41ff6e976500a39bc215e67c2ef4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/http/zipball/8949fa6ab32b943c3e45794fceec220ddfa1e5e4",
-                "reference": "8949fa6ab32b943c3e45794fceec220ddfa1e5e4",
+                "url": "https://api.github.com/repos/yiisoft/http/zipball/37adee7a594d41ff6e976500a39bc215e67c2ef4",
+                "reference": "37adee7a594d41ff6e976500a39bc215e67c2ef4",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
-                "php": "7.4.* || 8.0 - 8.5"
+                "php": "7.4.* || 8.0 - 8.6"
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.2",
-                "maglnet/composer-require-checker": "^3.8 || ^4.3",
+                "friendsofphp/php-cs-fixer": "^3.92",
+                "phpstan/phpstan": "^2.3",
                 "phpunit/phpunit": "^9.6.22",
                 "rector/rector": "^2.0.10",
-                "spatie/phpunit-watcher": "^1.23.6"
+                "shipmonk/composer-dependency-analyser": "^1.8",
+                "spatie/phpunit-watcher": "^1.23.6",
+                "yiisoft/code-style": "^1.1"
             },
             "type": "library",
             "extra": {
@@ -2645,7 +2649,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-11-25T09:08:29+00:00"
+            "time": "2026-11-30T14:33:48+00:00"
         },
         {
             "name": "yiisoft/hydrator",
@@ -3482,41 +3486,36 @@
         },
         {
             "name": "yiisoft/request-provider",
-            "version": "1.3.0",
+            "version": "1.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/request-provider.git",
-                "reference": "6676b0e4d213fc987f01bcede8053b2be4ce2c63"
+                "reference": "9b11c2837345f974a63a950b0693fcfd81ddb013"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/request-provider/zipball/6676b0e4d213fc987f01bcede8053b2be4ce2c63",
-                "reference": "6676b0e4d213fc987f01bcede8053b2be4ce2c63",
+                "url": "https://api.github.com/repos/yiisoft/request-provider/zipball/9b11c2837345f974a63a950b0693fcfd81ddb013",
+                "reference": "9b11c2837345f974a63a950b0693fcfd81ddb013",
                 "shasum": ""
             },
             "require": {
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "psr/http-message": "^1.0 || ^2.0",
                 "psr/http-server-handler": "^1.0",
                 "psr/http-server-middleware": "^1.0"
             },
             "require-dev": {
-                "bamarni/composer-bin-plugin": "^1.8.3",
                 "friendsofphp/php-cs-fixer": "^3.93",
+                "infection/infection": "^0.29.8 || ^0.35.8",
+                "phpstan/phpstan": "^2.3",
                 "phpunit/phpunit": "^10.5.45",
                 "rector/rector": "^2.0.10",
-                "roave/infection-static-analysis-plugin": "^1.35",
-                "vimeo/psalm": "^5.26.1 || ^6.8.9",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "yiisoft/code-style": "^1.0",
                 "yiisoft/di": "^1.3"
             },
             "type": "library",
             "extra": {
-                "bamarni-bin": {
-                    "bin-links": true,
-                    "forward-command": true,
-                    "target-directory": "tools"
-                },
                 "config-plugin": {
                     "di-web": "di-web.php",
                     "events-web": "events-web.php"
@@ -3561,7 +3560,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-01-29T14:03:21+00:00"
+            "time": "2026-11-24T11:32:21+00:00"
         },
         {
             "name": "yiisoft/router",
@@ -3977,30 +3976,33 @@
         },
         {
             "name": "yiisoft/translator",
-            "version": "3.2.1",
+            "version": "3.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/translator.git",
-                "reference": "62c64c9009a570597cc31dd42ff951d74049a60b"
+                "reference": "3febfebd24ffc6be5f089767e97bfefae5035275"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/translator/zipball/62c64c9009a570597cc31dd42ff951d74049a60b",
-                "reference": "62c64c9009a570597cc31dd42ff951d74049a60b",
+                "url": "https://api.github.com/repos/yiisoft/translator/zipball/3febfebd24ffc6be5f089767e97bfefae5035275",
+                "reference": "3febfebd24ffc6be5f089767e97bfefae5035275",
                 "shasum": ""
             },
             "require": {
-                "php": "8.0 - 8.5",
+                "php": "8.0 - 8.6",
                 "psr/event-dispatcher": "1.0.0",
                 "yiisoft/files": "^1.0 || ^2.0",
                 "yiisoft/i18n": "^1.0"
             },
             "require-dev": {
-                "bamarni/composer-bin-plugin": "^1.8.3",
-                "maglnet/composer-require-checker": "^4.4",
+                "bamarni/composer-bin-plugin": "^1.9.1",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "phpstan/phpstan": "^2.1.14",
                 "phpunit/phpunit": "^9.6.29",
                 "rector/rector": "^2.1.7",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "spatie/phpunit-watcher": "^1.23.6",
+                "yiisoft/code-style": "^1.0",
                 "yiisoft/di": "^1.2.1"
             },
             "suggest": {
@@ -4057,32 +4059,35 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-12-06T05:18:44+00:00"
+            "time": "2026-11-22T17:12:23+00:00"
         },
         {
             "name": "yiisoft/translator-message-php",
-            "version": "1.1.2",
+            "version": "1.1.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/translator-message-php.git",
-                "reference": "ef597d4df3d991ba4d7e9feb98d818870e8c747a"
+                "reference": "b574f03276ca3575ca9cf64095e954dec6fcc028"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/translator-message-php/zipball/ef597d4df3d991ba4d7e9feb98d818870e8c747a",
-                "reference": "ef597d4df3d991ba4d7e9feb98d818870e8c747a",
+                "url": "https://api.github.com/repos/yiisoft/translator-message-php/zipball/b574f03276ca3575ca9cf64095e954dec6fcc028",
+                "reference": "b574f03276ca3575ca9cf64095e954dec6fcc028",
                 "shasum": ""
             },
             "require": {
-                "php": "8.0 - 8.5",
+                "php": "8.0 - 8.6",
                 "yiisoft/translator": "1.0 - 3"
             },
             "require-dev": {
-                "bamarni/composer-bin-plugin": "^1.8.3",
-                "maglnet/composer-require-checker": "^4.4",
+                "bamarni/composer-bin-plugin": "^1.9.1",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "phpstan/phpstan": "^2.3",
                 "phpunit/phpunit": "^9.6.22",
                 "rector/rector": "^2.0.10",
-                "spatie/phpunit-watcher": "^1.23.6"
+                "shipmonk/composer-dependency-analyser": "^1.8",
+                "spatie/phpunit-watcher": "^1.23.6",
+                "yiisoft/code-style": "^1.1"
             },
             "type": "library",
             "extra": {
@@ -4127,7 +4132,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-12-06T14:38:12+00:00"
+            "time": "2026-11-25T11:18:11+00:00"
         },
         {
             "name": "yiisoft/validator",
