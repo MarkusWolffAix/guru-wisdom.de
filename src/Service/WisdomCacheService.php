@@ -145,7 +145,7 @@ final class WisdomCacheService
      */
     public function getNeighbors(string $currentId, string $locale = 'de'): array
     {
-        $wisdoms = $this->getSortedWisdoms($locale);
+        $wisdoms = array_values($this->getSortedWisdoms($locale));
         $currentIndex = null;
         $totalCount = count($wisdoms);
 

@@ -1,39 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <files psalm-version="6.16.1@f1f5de594dc76faf8784e02d3dc4716c91c6f6ac">
   <file src="src/Service/GuruWisdomService.php">
-    <InvalidNullableReturnType>
-      <code><![CDATA[string]]></code>
-    </InvalidNullableReturnType>
     <MixedArgument>
       <code><![CDATA[$data['raw_markdown']]]></code>
       <code><![CDATA[$data['raw_markdown']]]></code>
       <code><![CDATA[$data['raw_markdown']]]></code>
       <code><![CDATA[$data['raw_markdown']]]></code>
     </MixedArgument>
-    <NullableReturnStatement>
-      <code><![CDATA[$text]]></code>
-    </NullableReturnStatement>
-    <PossiblyInvalidArgument>
-      <code><![CDATA[$data['raw_markdown']]]></code>
-      <code><![CDATA[$data['raw_markdown']]]></code>
-    </PossiblyInvalidArgument>
-    <PossiblyNullArgument>
-      <code><![CDATA[$text]]></code>
-      <code><![CDATA[$text]]></code>
-      <code><![CDATA[$text]]></code>
-      <code><![CDATA[$text]]></code>
-    </PossiblyNullArgument>
-  </file>
-  <file src="src/Service/SitemapBuilder.php">
-    <PossiblyNullOperand>
-      <code><![CDATA[$partnerBaseUrl]]></code>
-    </PossiblyNullOperand>
   </file>
   <file src="src/Service/WisdomCacheService.php">
-    <InvalidOperand>
-      <code><![CDATA[$currentIndex]]></code>
-      <code><![CDATA[$currentIndex]]></code>
-    </InvalidOperand>
     <MixedArgument>
       <code><![CDATA[$wisdoms]]></code>
     </MixedArgument>
@@ -46,17 +21,6 @@
       <code><![CDATA[!empty($wisdoms) ? $wisdoms[0] : null]]></code>
       <code><![CDATA[!empty($wisdoms) ? $wisdoms[0] : null]]></code>
     </MixedReturnStatement>
-    <PossiblyInvalidArrayOffset>
-      <code><![CDATA[$wisdoms[$newerIndex]]]></code>
-      <code><![CDATA[$wisdoms[$olderIndex]]]></code>
-    </PossiblyInvalidArrayOffset>
-  </file>
-  <file src="src/Web/NotFound/NotFoundHandler.php">
-    <DeprecatedClass>
-      <code><![CDATA[$this->viewRenderer
-            ->render(__DIR__ . '/template', ['urlGenerator' => $this->urlGenerator, 'currentRoute' => $this->currentRoute])]]></code>
-      <code><![CDATA[private]]></code>
-    </DeprecatedClass>
   </file>
   <file src="src/Web/NotFound/template.php">
     <InvalidScope>
@@ -140,21 +104,9 @@
       <code><![CDATA[$this]]></code>
     </InvalidScope>
   </file>
-  <file src="src/Web/WordsOfWisdom/en/template.php">
-    <PossiblyNullOperand>
-      <code><![CDATA[$nextId]]></code>
-      <code><![CDATA[$prevId]]></code>
-    </PossiblyNullOperand>
-  </file>
   <file src="src/Web/WordsOfWisdom/overview.php">
     <InvalidScope>
       <code><![CDATA[$this]]></code>
     </InvalidScope>
-  </file>
-  <file src="src/Web/WordsOfWisdom/template.php">
-    <PossiblyNullOperand>
-      <code><![CDATA[$nextId]]></code>
-      <code><![CDATA[$prevId]]></code>
-    </PossiblyNullOperand>
   </file>
 </files>

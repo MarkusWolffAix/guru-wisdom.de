@@ -127,7 +127,7 @@ final class SitemapBuilder
             if ($entry['lastmod'] !== null) {
                 $xml .= '    <lastmod>' . $entry['lastmod'] . "</lastmod>\n";
             }
-            if ($entry['alternate']) {
+            if ($entry['alternate'] && $partnerBaseUrl !== null) {
                 $other = $partnerBaseUrl . ($path === '' ? '/' : $path);
                 $de = $locale === 'de' ? $self : $other;
                 $xml .= self::link($locale, $self)

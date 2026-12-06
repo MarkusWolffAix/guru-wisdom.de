@@ -113,7 +113,7 @@ $jsonLd = json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICO
                     ->id('before-button')
                     ->alt('previous wisdom')
                     ->attribute('width', '24'),
-                '/' . $prevId
+                '/' . ($prevId ?? '')
             )->class('nav-btn')->attribute('aria-label', 'Previous wisdom') ?>
 
             <div class="audio-player"><?= $audio ?></div>
@@ -126,7 +126,7 @@ $jsonLd = json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICO
                     ->id('next-button')
                     ->alt('next wisdom')
                     ->attribute('width', '24'),
-                '/' . $nextId
+                '/' . ($nextId ?? '')
             )->class('nav-btn')->attribute('aria-label', 'Next wisdom') ?>
         
         </div>

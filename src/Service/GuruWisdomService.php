@@ -405,7 +405,7 @@ final class GuruWisdomService
                     <button class="btn btn-primary mt-1 load-media-btn">' . $t('youtube_button') . '</button>
                 </div>
             </div>';
-        }, $text);
+        }, $text) ?? $text;
 
         // 2. Spotify placeholders
         $text = preg_replace_callback(
@@ -424,7 +424,7 @@ final class GuruWisdomService
             </div>';
             },
             $text
-        );
+        ) ?? $text;
 
         // 3. Image placeholders
         $text = preg_replace_callback(
@@ -446,7 +446,7 @@ final class GuruWisdomService
             </picture>';
             },
             $text
-        );
+        ) ?? $text;
 
         // 4. Video placeholders
         $text = preg_replace_callback(
@@ -464,7 +464,7 @@ final class GuruWisdomService
             </div>';
             },
             $text
-        );
+        ) ?? $text;
 
         // 5. Own HTML pages: self-hosted HTML from /html/ in an iframe.
         //    [html:Name], [html:Name|Title] or [html:Name|Title|Height]
@@ -492,7 +492,7 @@ final class GuruWisdomService
             </figure>';
             },
             $text
-        );
+        ) ?? $text;
 
         return $text;
     }
@@ -890,9 +890,11 @@ final class GuruWisdomService
             $data['raw_markdown']
         ) ?? $data['raw_markdown'];
 
+        $markdown = is_string($data['raw_markdown']) ? $data['raw_markdown'] : '';
+
         // Fallback for title
         if (empty($data['title'])) {
-            if (preg_match('/^#[ \t]+(.+)$/m', $data['raw_markdown'], $titleMatches)) {
+            if (preg_match('/^#[ \t]+(.+)$/m', $markdown, $titleMatches)) {
                 $data['title'] = trim($titleMatches[1]);
                 $updated = true;
             } else {
@@ -901,7 +903,7 @@ final class GuruWisdomService
         }
 
         // Fallback for subtitle
-        if (empty($data['subtitle']) && preg_match('/^##[ \t]+(.+)$/m', $data['raw_markdown'], $subMatches)) {
+        if (empty($data['subtitle']) && preg_match('/^##[ \t]+(.+)$/m', $markdown, $subMatches)) {
             $data['subtitle'] = trim($subMatches[1]);
             $updated = true;
         }
