@@ -42,29 +42,21 @@ if ($languageSwitch !== null && $alternate !== null) {
 $this->addCssFiles($assetManager->getCssFiles());
 $this->addJsFiles($assetManager->getJsFiles());
 
-$this->registerMeta(['charset' => 'UTF-8'], 'charset');
 $this->registerMeta(['name' => 'viewport', 'content' => 'width=device-width, initial-scale=1, shrink-to-fit=no'], 'viewport');
 
 $this->registerMeta(['name' => 'author', 'content' => 'Markus Wolff'], 'author');
 $this->registerMeta(['name' => 'robots', 'content' => 'index, follow'], 'robots');
-
-$this->registerLinkTag(
-    Html::link('/favicon.ico', [
-        'rel' => 'icon',
-        'type' => 'image/x-icon'
-    ])
-);
-
 
 $this->beginPage();
 ?>
 <!DOCTYPE html>
 <html lang="<?= Html::encode($lang ?? 'de') ?>" class="h-100">
 <head>
-<title><?= Html::encode($this->getTitle()) ?></title>    
+<meta charset="UTF-8">
+<title><?= Html::encode($this->getTitle()) ?></title>
 
 <?php $this->head() ?>
-<link type="font/woff2" href="fonts/caveat-variable.woff2" rel="preload" as="font" crossorigin="anonymous">
+<link type="font/woff2" href="/fonts/caveat-variable.woff2" rel="preload" as="font" crossorigin="anonymous">
 <link type="font/woff2" href="/fonts/lora-variable.woff2" rel="preload" as="font" crossorigin="anonymous">
 <link type="font/woff2" href="/fonts/lora-variable-italic.woff2" rel="preload" as="font" crossorigin="anonymous">
 <link type="image/x-icon" href="/favicon.ico" rel="icon">
@@ -100,42 +92,34 @@ $this->beginPage();
 
 <main id="main" class="flex-shrink-0" role="main">
   <div class="container">
-        <?php /* Falls Breadcrumbs benötigt werden: echo Breadcrumbs::widget()->links($this->getParameter('breadcrumbs', [])); */ ?>
-        <?= '' /* Alert::widget() - Bitte prüfen, ob das Alert-Widget für Yii3 portiert wurde */ ?>
         <?= $content ?>
-  </div> <! close container -->
+  </div>
 </main>
 
-<footer id="footer" class="mt-auto py-3 bg-white text-white">
-    <div class="container">
-        <div class="row text-muted">
-    
-        <div class="container text-center">
-        <div class="mb-3">
-           
-            <a href="https://www.instagram.com/guru2wisdom" class="me-3" ><img src="/images/icons/instagram.png" alt="Instagram" width="20" height="20" ></a>
-            <a href="https://www.facebook.com/profile.php?id=61577589013906" class="me-3"><img src="/images/icons/facebook.png" alt="Facebook" width="20" height="20" ></a>
-            <a href="https://www.youtube.com/@guru2wisdom" class="me-3"><img src="/images/icons/youtube.png" alt="Youtube" width="20" height="20" ></a>
-            <a href="https://www.linkedin.com/company/guru-wisdom" class="me-3"><img src="/images/icons/linkedin-30.png" alt="LinkedIn" width="20" height="20" ></a>
-           <a href="https://www.xing.com/pages/guru-wisdom-gmbh" class="me-3"><img src="/images/icons/xing-50.png" alt="Xing" width="20" height="20" ></a>
-        
-        <div class="small text-muted mb-2">
-            <a href="<?= $urlGenerator->generate('contact' ) ?>" class="text-decoration-none text-muted mx-2"><?= $translator->translate('menu.contact', [], 'app') ?></a> |
+<footer id="footer" class="mt-auto py-3 bg-white">
+    <div class="container text-center text-muted">
+        <div>
+            <a href="https://www.instagram.com/guru2wisdom" class="me-3"><img src="/images/icons/instagram.png" alt="Instagram" width="20" height="20"></a>
+            <a href="https://www.facebook.com/profile.php?id=61577589013906" class="me-3"><img src="/images/icons/facebook.png" alt="Facebook" width="20" height="20"></a>
+            <a href="https://www.youtube.com/@guru2wisdom" class="me-3"><img src="/images/icons/youtube.png" alt="Youtube" width="20" height="20"></a>
+            <a href="https://www.linkedin.com/company/guru-wisdom" class="me-3"><img src="/images/icons/linkedin-30.png" alt="LinkedIn" width="20" height="20"></a>
+            <a href="https://www.xing.com/pages/guru-wisdom-gmbh" class="me-3"><img src="/images/icons/xing-50.png" alt="Xing" width="20" height="20"></a>
+        </div>
+        <div class="small mb-2">
+            <a href="<?= $urlGenerator->generate('contact') ?>" class="text-decoration-none text-muted mx-2"><?= $translator->translate('menu.contact', [], 'app') ?></a> |
             <a href="<?= $urlGenerator->generate('imprint') ?>" class="text-decoration-none text-muted mx-2"><?= $translator->translate('menu.imprint', [], 'app') ?></a> |
             <a href="<?= $urlGenerator->generate('privacy') ?>" class="text-decoration-none text-muted mx-2"><?= $translator->translate('menu.privacy', [], 'app') ?></a>
         </div>
-
-        <div class="text-muted">
+        <div class="mb-3">
             <small>&copy; GURU Wisdom <?= date('Y') ?></small>
-        </div> <!-- close text-muted -->
-       <div> <!-- close container -->
-    </div> <!-- close row -->
+        </div>
+    </div>
 </footer>
-<?php $this->endBody() ?>
-</body>
 <script src="/js/bootstrap.bundle.5.3.2.min.js"></script>
 <script src="/js/toggle.js"></script>
 <script src="/js/youtube.js"></script>
-<script src="/js/indexWisdomFilter.js"></script></body>
+<script src="/js/indexWisdomFilter.js"></script>
+<?php $this->endBody() ?>
+</body>
 </html>
 <?php $this->endPage() ?>

@@ -17,7 +17,7 @@ $title = 'Archive of Wisdom';
 $description = 'Discover profound wisdom on Guru-Wisdom. Get inspired and find new perspectives for your life.';
 
 $this->registerMeta(['property' => 'og:title', 'content' => $title], 'og:title');
-$this->registerMeta(['property' => 'og:description', 'content' =>  $description ], 'og:description');
+$this->registerMeta(['property' => 'og:description', 'content' => $description], 'og:description');
 $this->registerMeta(['property' => 'og:image', 'content' => $ogImageUrl], 'og:image');
 $this->registerMeta(['property' => 'og:url', 'content' => $currentUrl], 'og:url');
 $this->registerMeta(['property' => 'og:type', 'content' => 'article'], 'og:type');
@@ -38,7 +38,7 @@ $this->registerMeta(['name' => 'theme-color', 'content' => '#ffffff'], 'theme-co
 
 $schemaData = [
     '@context' => 'https://schema.org',
-    '@type' => 'Article',
+    '@type' => 'CollectionPage',
     'headline' => $title,
     'description' => $description,
     'image' => [
@@ -57,19 +57,26 @@ $schemaData = [
             'url' => 'https://guru-wisdom.de/images/logo/GuruWisdom.jpg'
         ]
     ],
-    'mainEntityOfPage' => [
-        '@type' => 'WebPage',
-        '@id' => $currentUrl
-    ]
+    'url' => $currentUrl
 ];
 
-// Falls ein Datum im Markdown hinterlegt war, fügen wir es ISO 8601 formatiert hinzu
-if (!empty($datePublished)) {
-    $schemaData['datePublished'] = date('c', strtotime((string)array_first($wisdoms)['date'] ?? 'now'));
+// The archive changes with every new wisdom: dateModified = date of the newest published one
+$newestTs = null;
+foreach ($wisdoms as $wisdom) {
+    if (!empty($wisdom['draft']) || !empty($wisdom['scheduled']) || empty($wisdom['date'])) {
+        continue;
+    }
+    $ts = strtotime((string)$wisdom['date']);
+    if ($ts !== false && ($newestTs === null || $ts > $newestTs)) {
+        $newestTs = $ts;
+    }
+}
+if ($newestTs !== null) {
+    $schemaData['dateModified'] = date('c', $newestTs);
 }
 
-// Array in einen sicheren JSON-String umwandeln
-$jsonLd = json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+// JSON_HEX_TAG and JSON_HEX_AMP escape < > &, so a "</script>" in a title cannot end the script block
+$jsonLd = json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP);
 
 $this->setTitle($title);
 ?>

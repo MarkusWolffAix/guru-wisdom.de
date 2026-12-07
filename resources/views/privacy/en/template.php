@@ -1,3 +1,11 @@
+<?php
+
+declare(strict_types=1);
+
+/** @var \Yiisoft\View\WebView $this */
+
+$this->setTitle('Privacy Policy');
+?>
 <h1>Privacy Policy</h1>
 
 <section>

@@ -1,3 +1,11 @@
+<?php
+
+declare(strict_types=1);
+
+/** @var \Yiisoft\View\WebView $this */
+
+$this->setTitle('Datenschutzerklärung');
+?>
 <h1>Datenschutzerklärung</h1>
 
 <section>

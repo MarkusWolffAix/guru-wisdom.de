@@ -27,11 +27,9 @@ use Yiisoft\View\WebView;
 
 
 $this->setTitle($title);
-if (!empty($description)) {
-    $this->registerMeta(['name' => 'description', 'content' => "$description"], 'description');
-} else  {
-    $this->registerMeta(['name' => 'description', 'content' => 'Entdecke tiefgründige Weisheiten und Zitate für jeden Tag. Lass dich inspirieren und finde neue Perspektiven für dein Leben.'], 'description');
-}
+// One description for meta, Open Graph, Twitter and JSON-LD; the visible preview keeps $description
+$metaDescription = !empty($description) ? $description : 'Entdecke tiefgründige Weisheiten und Zitate für jeden Tag. Lass dich inspirieren und finde neue Perspektiven für dein Leben.';
+$this->registerMeta(['name' => 'description', 'content' => $metaDescription], 'description');
 
 if (!empty($keywords)) {
     $this->registerMeta(['name' => 'keywords', 'content' => "$keywords"], 'keywords');
@@ -48,7 +46,7 @@ if (!empty($authorName)) {
 
 
 $this->registerMeta(['property' => 'og:title', 'content' => $title], 'og:title');
-$this->registerMeta(['property' => 'og:description', 'content' =>  $description ], 'og:description');
+$this->registerMeta(['property' => 'og:description', 'content' => $metaDescription], 'og:description');
 $this->registerMeta(['property' => 'og:image', 'content' => $ogImageUrl], 'og:image');
 $this->registerMeta(['property' => 'og:url', 'content' => $currentUrl], 'og:url');
 $this->registerMeta(['property' => 'og:type', 'content' => 'article'], 'og:type'); 
@@ -56,7 +54,7 @@ $this->registerMeta(['property' => 'og:type', 'content' => 'article'], 'og:type'
 
 $this->registerMeta(['name' => 'twitter:card', 'content' => 'summary_large_image'], 'twitter:card');
 $this->registerMeta(['name' => 'twitter:title', 'content' => $title], 'twitter:title');
-$this->registerMeta(['name' => 'twitter:description', 'content' => $description], 'twitter:description');
+$this->registerMeta(['name' => 'twitter:description', 'content' => $metaDescription], 'twitter:description');
 $this->registerMeta(['name' => 'twitter:image', 'content' => $ogImageUrl], 'twitter:image');
 
 $this->registerLinkTag(Html::link($currentUrl, ['rel' => 'canonical']));
@@ -67,7 +65,7 @@ $schemaData = [
     '@context' => 'https://schema.org',
     '@type' => 'Article',
     'headline' => $title,
-    'description' => $description,
+    'description' => $metaDescription,
     'image' => [
         $ogImageUrl
     ],
@@ -95,8 +93,8 @@ if (!empty($datePublished) && ($publishedTs = strtotime($datePublished)) !== fal
     $schemaData['datePublished'] = date('c', $publishedTs);
 }
 
-// Array in einen sicheren JSON-String umwandeln
-$jsonLd = json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+// JSON_HEX_TAG and JSON_HEX_AMP escape < > &, so a "</script>" in a title cannot end the script block
+$jsonLd = json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP);
 ?>
 
     <script type="application/ld+json"><?= $jsonLd ?></script>
@@ -153,11 +151,11 @@ $jsonLd = json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICO
             <div class="text-content">
                 <div id="markdown-body" class="p-4">
                     <?= $wisdomText ?>
-                </div> <! close markdown-body -->
-            </div> <! close text-content -->
-        </div> <! close text-container -->
-      </div> <! close wisdom-card -->
-    </div> <! close d-flex -->
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
 <?php if (empty($isDraft) && empty($scheduledFor)): ?>
     <?php // Reader count: plain image, no JavaScript, no cookie, never cached (App\Web\Hit\Action) ?>
     <img src="/hit/<?= Html::encode($id) ?>" width="1" height="1" alt="" aria-hidden="true" style="position:absolute;left:-9999px">
@@ -188,7 +186,7 @@ window.MathJax = {
     inlineMath: [['$', '$'], ['\\(', '\\)']],
     displayMath: [['$$', '$$'], ['\\[', '\\]']]
   }
-};
+}
 JS;
 
 $this->registerJs($mathJaxConfig, WebView::POSITION_HEAD);
@@ -205,7 +203,7 @@ $this->registerJsFile(
 );
 
 
-}; 
+}
 
 
 ?>

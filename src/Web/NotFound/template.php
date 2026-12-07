@@ -12,6 +12,9 @@ $this->setTitle($title);
 
 // Meta-Tags für SEO: Verhindern, dass Google diese Fehlerseite fälschlicherweise indexiert
 $this->registerMeta(['name' => 'robots', 'content' => 'noindex, nofollow'], 'robots');
+
+// Hover effect for the back button, only on this page (in <head>, a <style> in <body> is invalid)
+$this->registerCss('.btn-outline-dark:hover { background-color: #2c3e50; color: #fff; transform: translateY(-2px); }');
 ?>
 
 <div class="container d-flex flex-column align-items-center justify-content-center py-5" style="min-height: 70vh;">
@@ -55,12 +58,3 @@ $this->registerMeta(['name' => 'robots', 'content' => 'noindex, nofollow'], 'rob
         </div>
     </div>
 </div>
-
-<style>
-    /* Ein kleiner Hover-Effekt exklusiv für den Zurück-Button auf dieser Seite */
-    .btn-outline-dark:hover {
-        background-color: #2c3e50;
-        color: #fff;
-        transform: translateY(-2px);
-    }
-</style>
