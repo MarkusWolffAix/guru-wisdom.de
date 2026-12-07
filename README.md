@@ -1,129 +1,60 @@
-# 🧘‍♂️ guru-wisdom.de
+# guru-wisdom.de
 
-Willkommen im offiziellen Repository von **guru-wisdom.de**. Dieses Projekt ist eine moderne, hochverfügbare und komplett zustandslose (stateless) Web-Plattform, die philosophische, spirituelle und historische Erkenntnisse ("Wisdoms") in einer performanten Architektur bereitstellt.
+Quellcode von [guru-wisdom.de](https://guru-wisdom.de) (Deutsch) und [guru-wisdom.com](https://guru-wisdom.com) (Englisch): philosophische, spirituelle und historische Texte („Wisdoms“) mit Bild, Audio und Musik.
 
-## 🚀 Über das Projekt
+Die Seite kommt ohne Datenbank aus. Jede Wisdom ist eine Markdown-Datei mit YAML-Front-Matter, die App liest die Dateien und hält einen Index im Datei-Cache.
 
-Die Plattform verzichtet bewusst auf eine klassische relationale Datenbank. Stattdessen folgt sie einem konsequenten **Content-as-Code**-Ansatz:
-Alle Inhalte werden als Markdown-Dateien mit YAML-Frontmatter versioniert (`public/wisdoms/`). Die Applikation generiert daraus zur Laufzeit einen extrem schnellen, flüchtigen JSON-Cache. 
+## Technik
 
-### 🛠️ Tech Stack
-* **Framework:** [Yii3](https://github.com/yiisoft)
-* **Webserver / PHP:** [FrankenPHP](https://frankenphp.dev/) (PHP 8.5)
-* **Infrastruktur:** Docker, Hetzner Cloud, Cloudflare
-* **Storage:** Georedundante Hetzner S3-Buckets
+- [Yii3](https://github.com/yiisoft) auf [FrankenPHP](https://frankenphp.dev/) (PHP 8.5), ausgeliefert als Docker-Image
+- Medien (Bilder, Audio, Reels) liegen in S3-Object-Storage, nicht im Repository
+- Cloudflare vor der Seite, Seiten werden dort einige Minuten gecacht
+- Keine Cookies, keine Drittanbieter ohne Zwei-Klick-Einwilligung
 
-## 🏗️ Systemarchitektur
+## Inhalte
 
-Das System ist auf maximale Ausfallsicherheit und Geo-Redundanz ausgelegt:
+| Ort | Inhalt |
+|---|---|
+| `public/wisdoms/<ID>.md` | Wisdom auf Deutsch |
+| `public/wisdoms/en/<ID>.md` | dieselbe Wisdom auf Englisch (jede Wisdom gibt es als Paar) |
+| `drafts/` | Entwürfe, nur in der Entwicklungsumgebung sichtbar |
+| `public/html/<ID>.html` | eigene HTML-Seiten, eingebettet mit `[html:Name\|Titel\|Höhe]` |
 
-* **Edge / DNS:** Cloudflare dient als Loadbalancer, WAF und DDoS-Schutz.
-* **Standorte:** Die Infrastruktur ist auf zwei Hetzner-Rechenzentren verteilt (Nürnberg & Helsinki).
-* **Netzwerk-Segmentierung:** Getrenntes Management-Netz (Out-of-Band SSH, Administration) und Applikations-Netz für den internen Traffic.
-* **Server-Rollen:**
-  * **Reverse Proxies** (`proxy10`, `proxy110`): NGINX-Gateways. Sie routen den Traffic per Stream (`ip_hash`) an die Docker-Hosts und fungieren als Media-Proxies für die S3-Buckets.
-  * **Applikations-Hosts** (`prod30`, `prod130`, `test20`): Stateless Docker-Nodes, auf denen die eigentliche Applikation läuft.
+Die `<ID>` ist zugleich Dateiname und URL (`/SaintNicholasLegend`): englisch, PascalCase, ohne Sonderzeichen. Ein `date` in der Zukunft blendet die Wisdom bis zu diesem Tag aus. Erlaubte Kategorien und Tags stehen in [`docs/SkillGuruWisdom.md`](docs/SkillGuruWisdom.md), die Regeln für Front Matter und Überschriften prüfen die Unit-Tests.
 
-## 🤖 Content Workflow (Das "Guru Wisdom" Gem)
+Cache und Sitemap aktualisieren sich selbst, sobald sich eine Datei ändert.
 
-Die Erstellung der Inhalte ist stark automatisiert und wird durch einen KI-Agenten (das "Guru Wisdom" Gem) unterstützt. 
+## Lokale Entwicklung
 
-Der Workflow funktioniert über definierte Trigger:
-1. **Reflexion:** Dialogische Erarbeitung des Inhalts.
-2. **Generierung:** Durch den Befehl `/wisdom` erzeugt das System ein komplettes Content-Paket:
-   * Metaphorische Bildbeschreibung
-   * Musik-Konzept / Track
-   * Strukturiertes Markdown-Dokument (inkl. vorgegebenen Kategorien, Unified Tags und H1/H2-Logik)
-   * Routing-URLs für die Umgebungen (Local, Staging, Live)
+Voraussetzung: Docker mit Docker Compose.
 
-## 🔄 CI/CD & Deployment
+```bash
+git clone https://github.com/MarkusWolffAix/guru-wisdom.de.git
+cd guru-wisdom.de
+make up        # Dev-Container starten (docker-compose.dev.yml)
+```
 
-Deployments erfolgen vollautomatisiert über **GitHub Actions**. Ein Push in den `main`-Branch löst folgende Pipeline aus:
+Danach läuft die Seite auf <http://localhost:8080> (Deutsch) und <http://en.localhost:8080> (Englisch). Der Quellcode ist in den Container eingebunden, Änderungen sind sofort sichtbar.
 
-1. **Test-Stage:** Ausführung der PHPUnit-Tests zur Sicherstellung der Code-Qualität.
-2. **Staging:** Automatisches Deployment auf den Test-Server (`test20`).
-3. **Manual Gate:** Manuelle Freigabe (Approval) durch den Administrator.
-4. **Production & Replica:** Paralleles Deployment via SSH auf die produktiven Nodes in Nürnberg (`prod30`) und Helsinki (`prod130`).
-   * *Mechanik:* `git pull` ➔ `docker compose up -d --build app` (Markdown wird ins Image gebacken) ➔ Cache-Invalidierung.
+Weitere Befehle zeigt `make help`, die wichtigsten:
 
-## 💻 Lokale Entwicklung
+| Befehl | Zweck |
+|---|---|
+| `make test` | Unit- und Funktionstests (PHPUnit) |
+| `make check` | alles, was die CI prüft: Tests, Psalm, Abhängigkeiten, `composer audit` |
+| `make psalm` | statische Analyse |
+| `make build` | Dev-Image neu bauen |
+| `make shell` | Shell im Container |
 
-Voraussetzungen: [Docker](https://www.docker.com/) und [Docker Compose](https://docs.docker.com/compose/).
+## CI und Deployment
 
-1. **Repository klonen:**
-   git clone [https://github.com/MarkusWolffAix/guru-wisdom.de.git](https://github.com/MarkusWolffAix/guru-wisdom.de.git)
-   cd guru-wisdom.de
+Jeder Push auf `main` startet [`.github/workflows/build.yml`](.github/workflows/build.yml):
 
-2. **Umgebungsvariablen konfigurieren:**
-   Kopiere die .env.example zu .env und passe die Werte für die lokale Entwicklung an.
+1. Unit-Tests, `composer audit --no-dev`, Abhängigkeits-Check und Psalm (gegen `psalm-baseline.xml`)
+2. Bau des Produktions-Images `ghcr.io/markuswolffaix/guru-wisdom.de-app:sha-<commit>`
 
-3. **Container starten:**
-   Wir nutzen eine dedizierte Compose-Datei für die Entwicklung.
-   docker compose -f docker-compose.dev.yml up -d --build
-   Cache leeren (falls nötig):
+Die Pipeline rollt nicht aus. Ausgerollt wird von Hand mit einem Skript außerhalb dieses Repositorys: Es wartet auf den Build des aktuellen Commits, lässt erst den Testserver und danach die beiden Produktionsserver das Image ziehen und bricht ab, sobald ein Server nicht mit HTTP 200 antwortet. Ein Rollback startet das vorherige Image. Die Server bauen nichts selbst, sie starten nur das fertige Image mit [`docker-compose.server.yml`](docker-compose.server.yml).
 
-   rm -rf runtime/cache/*
+## Kontakt
 
-Das Projekt ist nun lokal erreichbar. Die genauen Ports hängen von der .env-Konfiguration ab (standardmäßig Port 80/8080).
-
-
----
-
-
-## Data Integrity & Self-Healing
-
-To prevent "Bit Rot" and accidental corruption of images, a custom **Self-Healing** mechanism is implemented:
-
-1. **Integrity Check:** A 
-2. **Master Vault (Hetzner S3):** High-resolution originals are mirrored to a **Hetzner S3 Object Storage** bucket.
-3. **Automatic Repair:** If a local file is found to be corrupt or missing, the system automatically pulls the original from Hetzner S3 and restores it.
-4. **Reporting:** Failures trigger email alerts via `msmtp` using Google Workspace SMTP.
-
-
----
-
-
-## Local Backup Strategy (3-2-1 Rule)
-
-The macOS development environment is secured by an automated `zsh` script (`backup_guru_full.sh`) executed daily at **08:00 AM** via a macOS **Launch Agent**.
-
-* **1. Primary Copy:** Local SSD on the development Mac.
-* **2. Local Backup (NAS):** Synchronizes the project to a USB drive on the local router NAS.
-    * *Network Intelligence:* Verifies the router's **MAC Address** via `arp` before mounting.
-    * *Security:* Credentials are retrieved from the **macOS Keychain** (`security find-generic-password`).
-* **3. Cloud Backup:** Synchronizes to a cloud storage folder for off-site redundancy.
----
-
-
-
-## Testing & Deployment
-
-
-
-## Project TODOs
-### ✅ Completed
-- [x] **Infrastructure:** 3-2-1 Strategy Design `[01.04.2026]`
-- [x] **Automation:** Local macOS Setup (Launchd, Keychain, msmtp) `[01.04.2026]`
-- [x] **Web Server:** Email Integration `[02.04.2026]`
-- [x] **Feature:** Newsletter Function `[02.04.2026]`
-- [x] **CLI:** Gemini Implementation `[02.04.2026]`
-- [x] **Git:** Gemini Hook Implementation `[02.04.2026]`
-- [x] **Content:** Migrate original images to high-resolution JPGs `[03.04.2026]`
-- [X] **Create Test VM:** New Test VM Yii3 
-- [X] **Create Prod VM :** New Prod VM Yii3
-- [X] **Create one Public Proxy:** For Test and Prod 
-- [X] **Git:** History Cleanup (remove legacy binary blobs from repo)
-- [X] **QA:** Perform comprehensive testing
-- [X] **Yi 3:** Migration to Yii 3 
-- [X] **Routing/Pages:** Create overview site for all wisdoms
-
- 
-
-### 📋 Open Tasks (Unprioritized)
-
-**Backend & Storage**
-- [ ] **Storage:** Implement Hetzner S3 Integration & `IntegrityController` (Self-Healing)
-
-**Frontend & Structure**
-- [ ] **Routing/Pages:** Set up "About me" as entry site
-
+Impressum und Kontakt: [guru-wisdom.de/imprint](https://guru-wisdom.de/imprint)

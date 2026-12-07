@@ -21,7 +21,7 @@ Yii3-Seite ohne Datenbank: Inhalte sind Markdown-Dateien mit YAML-Front-Matter. 
 
 ## Deployment und Betrieb
 
-- Die GitHub-Workflows deployen nicht, die README beschreibt das veraltet. `.github/workflows/build.yml` prüft jeden Push auf main (Unit-Tests, `composer audit --no-dev`, Psalm gegen `psalm-baseline.xml`) und baut das Image `ghcr.io/markuswolffaix/guru-wisdom.de-app:sha-<commit>`. Die Server bauen nicht selbst.
+- Die GitHub-Workflows deployen nicht. `.github/workflows/build.yml` prüft jeden Push auf main (Unit-Tests, `composer audit --no-dev`, Psalm gegen `psalm-baseline.xml`) und baut das Image `ghcr.io/markuswolffaix/guru-wisdom.de-app:sha-<commit>`. Die Server bauen nicht selbst.
 - Ausgerollt wird von Hand mit `~/bin/deploy.sh`: erst test20, dann prod30 und prod130. Das Skript wartet auf den Build von origin/main, lässt die Hosts das Image ziehen und bricht ab, wenn ein Host nicht HTTP 200 liefert. `deploy.sh rollback <ziel>` startet das vorherige Image (`PREVIOUS_IMAGE_TAG` in der `.env` auf dem Host).
 - Nie direkt auf prod ausrollen, ohne dass test20 geprüft ist.
 - NGINX auf proxy10 und proxy110: Änderungen mit `nginx -t` prüfen und neu laden, erst proxy110, dann proxy10. Die NGINX- und Server-Compose-Konfiguration liegt nicht im Repo.
