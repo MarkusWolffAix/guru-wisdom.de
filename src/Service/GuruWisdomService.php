@@ -155,7 +155,8 @@ final class GuruWisdomService
      */
     public function isValidId(string $id): bool
     {
-        return preg_match('/^[A-Za-z0-9_-]+$/', $id) === 1;
+        // D: "$" must not match before a trailing line break ("Name\n" is not a valid ID)
+        return preg_match('/^[A-Za-z0-9_-]+$/D', $id) === 1;
     }
 
     /**

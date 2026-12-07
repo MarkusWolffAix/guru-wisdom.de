@@ -366,4 +366,61 @@ final class GuruWisdomServiceTest extends TestCase
 
         $this->assertSame(['newer', 'older'], $this->guruWisdom->getSortedWisdomIds(null, 'en'));
     }
+
+    // --- IDs, exceptions and the English fallback ---
+
+    public function testValidIdsAreAccepted(): void
+    {
+        foreach (['SaintNicholasLegend', 'first-wisdom', 'Name_2', '42'] as $id) {
+            $this->assertTrue($this->guruWisdom->isValidId($id), $id);
+        }
+    }
+
+    public function testUnsafeIdsAreRejected(): void
+    {
+        foreach (['', '../etc/passwd', 'a/b', 'a\\b', 'name.md', 'a b', 'Grüße', "name\n", "na\0me", '%2e%2e'] as $id) {
+            $this->assertFalse($this->guruWisdom->isValidId($id), var_export($id, true));
+        }
+    }
+
+    public function testGetFilePathThrowsForAnUnsafeId(): void
+    {
+        $this->expectException(\InvalidArgumentException::class);
+        $this->guruWisdom->getFilePath('../etc/passwd');
+    }
+
+    public function testSanitizeIdNeverReturnsAnUnsafeId(): void
+    {
+        foreach (['../first-wisdom', "first-wisdom\n", null, ['first-wisdom'], 42.5] as $id) {
+            $this->assertContains($this->guruWisdom->sanitizeId($id), ['first-wisdom', 'second-wisdom']);
+        }
+    }
+
+    public function testSanitizeIdThrowsWithoutAnyWisdom(): void
+    {
+        $empty = $this->tempDir . '/empty';
+        mkdir($empty);
+        try {
+            $service = new GuruWisdomService(new Aliases(['@public/wisdoms' => $empty]), false);
+            $this->expectException(\RuntimeException::class);
+            $service->sanitizeId('anything');
+        } finally {
+            rmdir($empty);
+        }
+    }
+
+    public function testEnglishFilePathFallsBackToGerman(): void
+    {
+        $this->writeWisdom('pair', "---\ntitle: Titel\n---\n\n# Titel");
+        $this->writeWisdom('pair', "---\ntitle: Title\n---\n\n# Title", 'en');
+
+        $this->assertSame($this->tempDir . '/en/pair.md', $this->guruWisdom->getFilePath('pair', 'en'));
+        $this->assertSame($this->tempDir . '/first-wisdom.md', $this->guruWisdom->getFilePath('first-wisdom', 'en'));
+    }
+
+    public function testEnglishImageComesFromTheEnglishFolder(): void
+    {
+        $this->assertStringContainsString('/images/en/first-wisdom.webp', $this->guruWisdom->getImageHtml('first-wisdom', 'en'));
+        $this->assertStringNotContainsString('/images/en/', $this->guruWisdom->getImageHtml('first-wisdom'));
+    }
 }
