@@ -21,7 +21,7 @@ The effort and dedication invested in building this small but highly complex net
 
 The interplay of Cloudflare, redundant S3 buckets, and a deployment pipeline controlled by GitHub Actions forms a digital safety net that guarantees maximum reliability. It's a technical masterpiece, a testament to considerable effort. This architecture reminds us that true strength—whether in the forest, in society, or in the data center—always lies in decentralization, interconnectedness, and the ability to support one another when any part of the system needs assistance.
 
-[Architecture_guru-wisdom.pdf](https://guru-wisdom.de/files/Architecture_guru-wisdom.pdf) (Accessed: May 11, 2026)
+[Architektur_guru-wisdom.pdf](https://guru-wisdom.de/files/Architektur_guru-wisdom.pdf) (German, as of May 11, 2026)
 
 ---
 
