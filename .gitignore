@@ -77,3 +77,6 @@ Thumbs.db
 
 # Generated API docs (~/bin/phpdoc.sh)
 /docs/api/
+
+# Local Claude Code notes with host names and paths
+/CLAUDE.local.md
