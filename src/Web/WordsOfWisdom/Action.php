@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Web\WordsOfWisdom;
 
+use Psr\Http\Message\ResponseFactoryInterface;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;
 use Psr\Http\Server\RequestHandlerInterface;
@@ -43,7 +44,8 @@ final class Action implements RequestHandlerInterface
         private GuruWisdomService $guruWisdom,
         private WisdomCacheService $wisdomCache,
         private NotFoundHandler $notFoundHandler,
-        private CategoryLabelService $categoryLabels
+        private CategoryLabelService $categoryLabels,
+        private ResponseFactoryInterface $responseFactory
     ) {
         // Set the view path to the current directory of this class
         $this->viewRenderer = $viewRenderer->withViewPath(__DIR__);
@@ -111,6 +113,13 @@ final class Action implements RequestHandlerInterface
             // Wir übergeben den Request direkt an den NotFoundHandler.
             // Dieser kümmert sich um den 404 HTTP-Header und das Design-Template.
             return $this->notFoundHandler->handle($request);
+        }
+
+        // The route pattern also matches a path with a trailing line break ("/Id%0A"), because "$" in the
+        // route regex matches before a final "\n". Send such variants to the one clean URL instead of
+        // serving the page under a second address with that address as canonical.
+        if ($request->getUri()->getPath() !== '/' . $id) {
+            return $this->responseFactory->createResponse(301)->withHeader('Location', '/' . $id);
         }
 
 

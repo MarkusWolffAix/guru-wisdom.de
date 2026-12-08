@@ -34,6 +34,7 @@ final class PagesTest extends TestCase
         yield 'imprint' => ['https://guru-wisdom.de/imprint', 200, 'text/html', 'Markus Wolff'];
         yield 'privacy' => ['https://guru-wisdom.de/privacy', 200, 'text/html', 'Cloudflare'];
         yield 'old German path' => ['https://guru-wisdom.de/impressum', 301, '', ''];
+        yield 'wisdom with trailing line break' => ['https://guru-wisdom.de/AmberEternity%0A', 301, '', ''];
         yield 'unknown wisdom' => ['https://guru-wisdom.de/DoesNotExist', 404, 'text/html', '404'];
         yield 'robots.txt' => ['https://guru-wisdom.de/robots.txt', 200, 'text/plain', 'Sitemap: https://guru-wisdom.de/sitemap.xml'];
         yield 'sitemap' => ['https://guru-wisdom.com/sitemap.xml', 200, 'xml', 'https://guru-wisdom.com/AmberEternity'];
@@ -54,6 +55,14 @@ final class PagesTest extends TestCase
     public function testAudioFalseHidesThePlayer(): void
     {
         $this->assertStringNotContainsString('<audio', (string)$this->get('https://guru-wisdom.de/OmSound')->getBody());
+    }
+
+    public function testTrailingLineBreakRedirectsToTheCleanUrl(): void
+    {
+        $response = $this->get('https://guru-wisdom.com/AmberEternity%0A');
+
+        $this->assertSame(301, $response->getStatusCode());
+        $this->assertSame('/AmberEternity', $response->getHeaderLine('Location'));
     }
 
     private function get(string $url): ResponseInterface
