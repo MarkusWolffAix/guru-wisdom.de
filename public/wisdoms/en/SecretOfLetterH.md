@@ -8,6 +8,8 @@ tags: ["Sound", "Love", "Mindfulness", "Letter H", "Resin", "Hansel and Grete", 
 # Hans and the Secret of the Eighth Letter
 ## From Hanover through the Harz Mountains to the Port of Hamburg
 
+**This wisdom makes sense in the German original because of the wordplay.**
+
 The fog hung low over the port of Hamburg when Johannes from Hanover , called Hans , wrapped a warm scarf around his neck and pulled on a knitted glove . He particularly liked this shortened form, because it proudly moved the "h" from the middle of his long name to the very front. He was a quiet man, not one for many words, but he knew absolutely everything about that one letter. He stood there under a simple woolen cap , beneath which his slightly disheveled hair peeped out in the damp harbor breeze, a small, impeccably decorated harp under his arm, its strings neatly strung and humming softly in the wind.
 
 " *What little Hans doesn't learn, big Hans will never learn* ," Hans murmured, smiling. His grandfather had repeated this saying to him so often when he was a boy, until little Johannes had grown into a man who had decided to learn absolutely *everything* about the eighth letter of the alphabet. And so, one day, he had left his parents' house in Hanover, just like in the old children's song: *"Little Hans went alone into the wide world."* Just recently, his path had led him through the deep, legendary forests of the Harz Mountains between Hanover and Göttingen – always with a small harp under his arm, a warm scarf , and a glove for the cold breeze, always following the letter H all the way up to the Elbe River.
@@ -36,4 +38,4 @@ As another cloud moved in front of the sun, the low three on the wood faded as q
 
 Grete clapped her hands softly and leaned her head on his shoulder. She looked at him and smiled: "You don't need great wealth or suitcases full of treasure, brother – you're a real lucky guy ."
 
-Hans pulled his glove back on, adjusted his neckerchief and wool hat , and tucked the small harp under his arm. As the two of them gazed up at the sunlit brick gables of the Speicherstadt, he knew Grete had been right: Sometimes you don't need a grand entrance to make an impression – sometimes a single, stylish H in the middle, bathed in the right light, is enough to transcend itself.
+Hans put his glove back on, because his hand has sensitive skin, adjusted his neckerchief and woolen cap, and tucked the small harp under his arm. As the two of them gazed up at the sunlit brick gables of the Speicherstadt, he knew Grete had been right: Sometimes you don't need a grand entrance to make an impression – sometimes a single, stylish H in the middle, bathed in the right light, is enough to transcend itself.
