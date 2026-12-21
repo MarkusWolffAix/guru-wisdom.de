@@ -4136,21 +4136,21 @@
         },
         {
             "name": "yiisoft/validator",
-            "version": "2.5.1",
+            "version": "2.6.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/validator.git",
-                "reference": "0679b3d2f33acf1b8d0cbe329d6e305e18769fbb"
+                "reference": "e3bb2c0928c84fd09d4e06984dfe57e9fbd69f9a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/validator/zipball/0679b3d2f33acf1b8d0cbe329d6e305e18769fbb",
-                "reference": "0679b3d2f33acf1b8d0cbe329d6e305e18769fbb",
+                "url": "https://api.github.com/repos/yiisoft/validator/zipball/e3bb2c0928c84fd09d4e06984dfe57e9fbd69f9a",
+                "reference": "e3bb2c0928c84fd09d4e06984dfe57e9fbd69f9a",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "psr/container": "^1.0 || ^2.0",
                 "psr/http-message": "^1.0 || ^2.0",
                 "yiisoft/arrays": "^2.1 || ^3.0",
@@ -4162,11 +4162,13 @@
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.3",
                 "friendsofphp/php-cs-fixer": "^3.91",
+                "guzzlehttp/psr7": "^2.13",
                 "jetbrains/phpstorm-attributes": "^1.2",
-                "maglnet/composer-require-checker": "^4.7.1",
                 "phpbench/phpbench": "^1.4.1",
+                "phpstan/phpstan": "^2.4",
                 "phpunit/phpunit": "^10.5.46",
-                "rector/rector": "^2.0.16",
+                "rector/rector": "^2.6.6",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "spatie/phpunit-watcher": "^1.24",
                 "yiisoft/di": "^1.3",
                 "yiisoft/test-support": "^3.0.2",
@@ -4226,7 +4228,8 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-12-12T14:36:09+00:00"
+            "time": "2026-12-19T08:56:04+00:00",
+            "published-time": "2026-12-19T08:56:43+00:00"
         },
         {
             "name": "yiisoft/var-dumper",
@@ -10847,5 +10850,5 @@
     "platform-overrides": {
         "php": "8.5.0"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
