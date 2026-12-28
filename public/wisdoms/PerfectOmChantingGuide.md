@@ -66,34 +66,3 @@ Die abschließende Stille nach dem Chanten ist kein leeres Nichts. Man kann sie 
 ### Die Perfekte Stille
 Um ein Gefühl für die Dimension und die majestätische Tiefe dieser formlosen Stille zu bekommen, lässt sich ein gewaltiges Bild aus der christlichen Mystik heranziehen: In [Offenbarung 8,1](https://www.bibelkommentare.de/offenbarung/8-1/8-1.htm) heißt es: *„Da entstand eine Stille im Himmel von etwa einer halben Stunde.“*
 Auch wenn die physische Atempause nach einem gesungenen OM natürlich nur wenige friedvolle Sekunden dauert, veranschaulicht dieses Bild wunderbar das spirituelle *Gefühl* des Turiya-Zustands. Geht man nach den Chants in die rein geistige Meditation über, kann diese himmlische, innere Perfekte Stille wunderbar für 30 Minuten (oder länger) genossen werden.
-
----
-
-## Musikalische Begleitung: Die Resonanz der Atemzüge
-
-Passend zur Smiley-Bogen-Visualisierung gibt es einen begleitenden Liedtext, der die Reise des Klangs durch den Körper und das sanfte Ankommen in der Stille poetisch beschreibt:
-
-> Aaaah... 
-> (Aaaah...)
-> Der große Bogen am Grund,
-> zieht die Tiefe in den Bauch.
-> 
-> Uuuuh... 
-> (Uuuuh...)
-> Der mittlere Bogen steigt auf,
-> durch die Kehle in den Raum.
-> 
-> Mmmm... 
-> (Mmmm...)
-> Der oberste Bogen schließt sich,
-> summt in den Lippen und im Geist.
-> 
-> Aaaaaauuuuummmmmm 
-> (Aaaaaauuuuummmmmm)
-> Die drei Bögen werden eins,
-> im goldenen Schnitt der Stille.
-> 
-> (Hauch... Atem...)
-> (Atem...)
-> (Stille...)
-> (Stille... Turiya...)

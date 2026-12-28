@@ -118,39 +118,3 @@ Ab **1562** (Maximilian II.) wurden die Könige in **Frankfurt am Main** gekrön
 
 ### Internationale Dimensionen des Reiches
 Obwohl das Reich später den Zusatz „Deutscher Nation“ erhielt, war es ein übernationales Gebilde. Viele Herrscher waren kulturell international geprägt (z. B. die **Luxemburger** in Prag oder **Karl V.** in Flandern und Spanien). Dies unterstreicht den europäischen Kern des Kaisertums, der in der Person Karls des Großen seinen Ursprung fand.
-
----
-## Lyrik
-### Schwereloses Gold
-
-**Strophe 1**
-Der Mörtel hält den Atem vergangener Jahrhunderte,
-Hundertvierundvierzig, das festgelegte Maß.
-Nicht nur der Fels, sondern Adern aus älterem Licht,
-In das Grau gemeißelt, der kommenden Nacht trotzend.
-Der Kreis wartet darauf, das Viereck aufzuheben,
-Wo die Stille die Sprache des Tages erlernt.
-
-**Refrain**
-Schwereloses Gold, das Gewölbe beginnt zu atmen,
-Über dem Boden, wo uralte Schatten wogen.
-Zwischen der Erde, dem Grund unter unseren Füßen,
-Und dort, wo der Himmel und die Steinmauern sich berühren.
-Wir sind der Mörtel, wir leben in der Fuge,
-Der erwachende Teil vom Traum eines anderen.
-Der erwachende Teil vom Traum eines anderen.
-
-**Strophe 2**
-Schritte haben die Pfade von Königen und Geistern gezeichnet,
-Eine stille Armee unzähliger Heerscharen.
-Die Bronze hält stand, das Eisen bewahrt die Kälte,
-Während Geschichten in ihrer Form zu Glut verglimmen.
-Keine Krone kann den Lauf der Sonne aufhalten,
-Die Vielen vergehen, und die Vielen werden zu Eins.
-
-**Outro**
-Ermesse die Höhe,
-Ermesse die Gnade,
-Der Stein verweilt an diesem heiligen Ort.
-Still...
-Das Licht bleibt.

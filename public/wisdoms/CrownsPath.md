@@ -56,27 +56,3 @@ Der Pulverdampf der preußischen Kanonen und die rauchenden Schlote der hereinbr
 Am Ende unseres Pfades, hoch oben auf den schroffen Felsen der Alpen, wendet sich **Ludwig II.** von Bayern (spätes 19. Jahrhundert) voller Abscheu von dieser modernen, stählernen Welt ab. Er fährt in einer Kutsche, gezogen von weißen Schwänen, hinauf in sein leuchtendes Märchenschloss Neuschwanstein. Die wahre politische Macht ist den Königen entglitten. Was bleibt, ist die totale Flucht in die Kunst, die Musik und die architektonische Traumwelt. Er ist der letzte Romantiker, der Schwanenkönig, der das Ende einer Epoche in melancholischer Schönheit besiegelt.
 
 Die Geschichte Mitteleuropas ist kein statisches Gemälde. Es ist eine fortwährende Metamorphose von der rohen Kraft des Schwertes hin zur Stille des Traumes. Wenn wir diesen mystischen Pfad beschreiten, erkennen wir, dass wir alle Teil dieses unendlichen Waldes sind.
-
-***
-
-### Lyrik: Echoes of the Crowns
-
-**English:**
-From roots of stone to silver shield,
-Where ancient kings were forced to yield.
-A red beard sleeps inside the earth,
-Until a golden seal finds birth.
-The cracking globe, the iron sword,
-A swan takes flight without a word.
-The crowns will fall, the forest stays,
-A silent path through endless days.
-
-**Deutsch (Übersetzung):**
-Von steinernen Wurzeln zum silbernen Schild,
-Wo alte Könige wichen, demütig und mild.
-Ein roter Bart schläft tief im Gestein,
-Bis ein goldenes Siegel erstrahlt so rein.
-Der brechende Globus, das Schwert aus Eisen,
-Ein Schwan, der flieht auf stillen Reisen.
-Die Kronen fallen, der Wald bleibt stehn,
-Ein stiller Pfad, um weiterzugehn.

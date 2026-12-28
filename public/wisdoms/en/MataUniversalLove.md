@@ -45,33 +45,3 @@ To complete this intellectual journey, the image of the *Lokamata* serves as an 
 * **The shared spark:** The people who turn to her reflect the process of receiving. Through her presence, they themselves are encouraged to carry the light further and become small "lamps" of truth in their own lives.
 
 **The core insight:** The matriarchal essence of Indian spirituality is revealed here in its fullest bloom. The syllable "Ma" is not simply a word; it is a constant reminder of one's own immeasurable potential. It is the subtle indication that the ultimate task is not merely to seek salvation or guidance, but to become a *Lokamata* —a loving, nurturing mother for this world.
-
----
-
-### Music & Poetry for Insight
-
-**English lyrics:**
-(Verse 1)
-From the sound of the void, a whisper is born,
-The syllable "Ma" in the light of the morning.
-Not just a plea from the shadows so deep,
-But a promise of love, a vigil to keep.
-
-(Chorus)
-I am a mother for this world,
-Holding the space as the truth is unfurled.
-From seeking the light to becoming the flame,
-Love is the essence, and "Ma" is the name.
-
-**German translation:**
-(Verse 1)
-From the sound of emptiness a whisper is born,
-The syllable "Ma" in the morning light.
-Not just a plea from the deepest shadows,
-But a promise of love, to keep watch.
-
-(Refrain)
-I am a mother to this world,
-The one that holds the space while the truth unfolds.
-From the search for light to the creation of the flame,
-Love is the essence, and "Ma" is the name.

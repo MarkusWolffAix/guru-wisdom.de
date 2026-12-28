@@ -53,35 +53,3 @@ The gunpowder smoke from Prussian cannons and the smoking chimneys of encroachin
 At the end of our path, high atop the craggy peaks of the Alps, Ludwig II of Bavaria (late 19th century) turns away in disgust from this modern, steel world. He travels in a carriage drawn by white swans up to his luminous fairytale castle, Neuschwanstein. True political power has slipped from the kings' grasp. What remains is a total escape into art, music, and the dream world of architecture. He is the last Romantic, the Swan King, who seals the end of an era in melancholic beauty.
 
 The history of Central Europe is not a static painting. It is a continuous metamorphosis from the raw power of the sword to the stillness of dreams. As we walk this mystical path, we realize that we are all part of this endless forest.
-
-***
-
-### Lyrics: Echoes of the Crowns
-
-**English:**
-From roots of stone to silver shield,
-Where ancient kings were forced to yield.
-
-A red beard sleeps inside the earth,
-Until a golden seal finds birth.
-
-The cracking globe, the iron sword,
-A swan takes flight without a word.
-
-The crowns will fall, the forest stays,
-A silent path through endless days.
-
-**German (Translation):**
-From stony roots to a silver shield,
-Where ancient kings yielded, humble and gentle.
-
-A red beard sleeps deep in the stone,
-Until a golden seal shines so pure.
-
-The shattering globe, the sword of iron,
-
-A swan fleeing on silent journeys.
-
-The crowns fall, the forest remains standing,
-
-A silent path to continue on.

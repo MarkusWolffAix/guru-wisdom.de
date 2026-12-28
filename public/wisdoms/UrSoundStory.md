@@ -35,19 +35,3 @@ Als der Mensch nun gelernt hatte, mit der Zeit, dem Wasser und der Liebe umzugeh
 Doch diese physische Form war nur ein Gefäß. Im Verborgenen dieses Fingers brannte der göttliche Funke, das reine Element des Feuers und des Willens – das **hebräische „Or“**. Durch dieses innere Feuer wurde der Daumen zum Werkzeug der Seele. Er ermöglichte es dem Menschen, die Welt buchstäblich zu begreifen und zu formen. Ohne dieses Werkzeug hätte er die Steine für die **sumerische „Ur“** (die Stadt) niemals aufeinanderlegen können. Er hätte die **albanische „urë“** (die Brücke) niemals bauen und das Rad der **schwedischen „Uhr“** niemals drehen können.
 
 So schloss sich der große Kreis in der Hand des Menschen selbst: Das physische Fleisch (*ur*) wurde durchdrungen vom göttlichen Licht (*or*), um den ursprünglichen Willen (*Urgrund*) in der Welt sichtbar zu machen. Der Mensch selbst war zum Werkzeug der Schöpfung geworden.
-***
-
-### Epilog: Das Ur des Seins (Liedtext)
-
-> Du bist das Ur, das unsre Welt erschafft,
-> Ein Urknall, der die Liebe neu entfacht.
-> Du bist das Ur, das tief im Herzen wohnt,
-> Ein helles Licht, das ewig in mir thront.
-> 
-> Du bist das Ur, das jede Brücke schlägt,
-> Ein starker Fluss, der alle Zweifel trägt.
-> Du bist das Ur, die reine, sanfte Kraft,
-> Die unsern Seelen neue Flügel schafft.
-> 
-> In dir find' ich den Ursprung, Ur und Sein,
-> Für immer und in Ewigkeit.

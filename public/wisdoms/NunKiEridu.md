@@ -40,31 +40,3 @@ Wenn das reine, unmanifestierte Potenzial des Himmels auf die Struktur der Erde 
 Eridu diente als erster irdischer Empfänger für die Herabkunft der Ordnung. Es war die Residenz von Enki, dem Gott der Weisheit, der die göttlichen Algorithmen (*ME*) an die Menschen weitergab. Hier trat das lebensspendende Wasser aus dem unterirdischen Ozean an die Oberfläche, um die materielle Welt zu befruchten. 
 
 Diese Symbiose besitzt universelle Gültigkeit. Überall in der Menschheitsgeschichte – ob im antiken Mesopotamien oder an den heißen Quellen von Aachen – zogen Orte, an denen tiefes Wasser die Erde berührt, Bewusstsein und Kultur an. Eridu ist das ewige Symbol für die Menschwerdung durch Weisheit und die Verwirklichung des Göttlichen im Raum. NUN.KI erinnert uns daran, dass jede stabile Schöpfung auf der harmonischen Verbindung von himmlischer Vision und geerdetem Fundament beruht.
-
----
-
-### Lyrik: Eridu's Wake (Waters of Eridu)
-
-**Englisch (Original):**
-Deep below the grounded earth,
-The cosmic ocean finds its birth.
-NUN and KI, the ancient seed,
-Writing order that we need.
-From the heavens, stars align,
-Bringing forth the grand design.
-Lowered softly from the sky,
-Where the myth and matter tie.
-Through the water, through the clay,
-Consciousness awakes today.
-
-**Deutsch (Übersetzung):**
-Tief unter der geerdeten Erde,
-Findet der kosmische Ozean seinen Ursprung.
-NUN und KI, der uralte Same,
-Schreiben die Ordnung, die wir brauchen.
-Vom Himmel herab richten sich die Sterne aus,
-Und bringen den großen Entwurf hervor.
-Sanft aus dem Himmel herabgelassen,
-Dort, wo sich Mythos und Materie verbinden.
-Durch das Wasser, durch den Lehm,
-Erwacht das Bewusstsein am heutigen Tag.

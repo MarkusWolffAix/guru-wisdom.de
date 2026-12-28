@@ -35,38 +35,3 @@ The starry sky of human languages reveals far more than just these major current
 A particularly poignant example of the deep kinship within the Indo-European family is the connection between Persian (Farsi) and Sanskrit. Both originate from the Indo-Iranian branch. The melodic, poetic quality of Farsi shares the same ancient source with the mantras of the Vedas. When we consider the words and sounds of both traditions, we discover not merely a linguistic shift, but a universal symbolism of sound. The phonetic architecture of these ancient languages reveals how breath and vibration were deliberately used to make spiritual truths tangible. Whether in Sufism or Vedic rites, the sound patterns reflect a collective, ancient understanding of being and transcendence.
 
 The world map of languages is therefore not just a directory of vocabulary, but an archive of the human mind – shaped by time, migrations, wind and the perpetual search for connection.
-
----
-
-### Poetry & Music
-
-**The Invisible Bond (The Yesterday in the Today)**
-
-*Verse 1*
-In the silence of bygone times
-I hear distant melodies,
-gliding through distant lands
-in the roots that draw us in.
-Each word a distant garden,
-Each breath a light,
-where our ancestors await us
-in the eternal countenance.
-
-*refrain*
-The mother's echo calls us back.
-Across the mountains in the blissful evening light.
-The vastness of the world in a single heart,
-Healing of joy, liberation from pain.
-We are the river that flows to the Orient,
-where yesterday merges into today.
-
-*Verse 2*
-From the steppes to the Rhine
-An invisible band stretches across the body.
-Nobody stays alone with themselves.
-in this holy, vast land.
-East and West in one fell swoop
-a crack that would otherwise never break.
-
-*Outro*
-The echo...

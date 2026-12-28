@@ -58,33 +58,3 @@ This radical empathy and deeply rooted mythology culminate in the ritual gatheri
 3. **Spiritually:** The rock is not inanimate matter. The spiritual energy of the ancestral beings lies dormant within the stone. The fire and the ritual act as a spark, calling upon this dormant energy and bringing it into the present. The "always-when" unfolds: The ancestors awaken and once again actively participate in the life of the community.
 
 **Uluru is therefore not a relic of the past, but living proof that man, nature and history are inextricably intertwined.**
-
----
-
-### Lyrics: "Fire Wakes the Stone"
-
-**Original (English)**
-
-The sand remembers the paw  
-The fire wakes the stone  
-Everywhen, the spirit stirs  
-Breathe in the dust, breathe in the bone  
-
-O-he-ya, O-he-ya  
-Everywhen, the spirit stirs  
-Breathe in the dust, breathe in the bone  
-O-he-ya, Mala, Mala...  
-O-he-ya, Mala, Mala...  
-
-**German translation**
-
-The sand remembers the paw.  
-The fire awakens the stone  
-In the “whenever” the spirit stirs  
-Breath in the dust, breath in the bone  
-
-O-he-ya, O-he-ya  
-In the “whenever” the spirit stirs  
-Breath in the dust, breath in the bone  
-O-he-ya, Mala, Mala...  
-O-he-ya, Mala, Mala...

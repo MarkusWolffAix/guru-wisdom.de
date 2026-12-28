@@ -43,25 +43,3 @@ Betrachtet man die Geschichte und die Etymologie des Katschhofs durch diese Bril
 Es offenbart sich eine existenzielle Brücke: Wer die *Achtung* (*ahta* – den Respekt vor den Mitmenschen, den universellen Gesetzen und der Würde des Anderen) verliert oder bewusst missachtet, der fällt unweigerlich in die *Ächtung* (*âhta* – in die existenzielle Bedrängnis des Prangers, in den schmerzhaften Ausschluss aus dem lebendigen Austausch).
 
 Eingespannt zwischen der geistlichen Erinnerung des Doms und der weltlichen Verantwortung des Rathauses, ruft uns der Katschhof eine universelle Wahrheit ins Gedächtnis: Eine menschliche Gemeinschaft kann nur dort dauerhaft florieren, wo die aufmerksame, respektvolle Zuwendung (*ahta*) den gemeinsamen Raum strukturiert. Nur durch diese gelebte Achtsamkeit lässt sich verhindern, dass das Chaos einbricht und der Einzelne in die zerstörerische Bedrängnis (*âhta*) der Isolation gestoßen wird. Der Raum zwischen Dom und Rathaus bleibt somit ein ewiges Mahnmal und gleichzeitig eine Einladung zur bewussten Zuwendung.
-
----
-
-### Musik & Lyrik / Music & Lyrics
-
-#### Originale Lyrik (Deutsch)
-*(Ooh, aah)*  
-Ein Schatten, am Prangerstein kalt.  
-Die âhta, die Bedrängnis, die Leere.  
-Doch drüben, im goldenen Licht der Arkaden,  
-beginnt die ahta, ein warmes Gewähren.  
-Von Angesicht zu Angesicht.  
-Im Chor der Wärme, ein neues Licht.  
-
-#### English Translation (Englische Übersetzung)
-*(Ooh, aah)*  
-A shadow, cold upon the pillory stone.  
-The âhta, the distress, the void.  
-Yet over there, in the golden light of the arcades,  
-begins the ahta, a warm granting.  
-Face to face.  
-In the choir of warmth, a new light.

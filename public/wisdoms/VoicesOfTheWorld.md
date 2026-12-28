@@ -38,38 +38,3 @@ Der Sternenhimmel der menschlichen Sprachen offenbart jedoch noch mehr als nur d
 Ein besonders berührendes Beispiel für die tiefe Verwandtschaft innerhalb der indogermanischen Familie ist die Verbindung zwischen dem Persischen (Farsi) und dem Sanskrit. Beide entstammen dem indo-iranischen Zweig. Die melodische, poetische Qualität des Farsi teilt sich dieselbe alte Quelle mit den Mantren der Veden. Wenn wir die Worte und Laute beider Traditionen betrachten, offenbart sich nicht nur eine bloße linguistische Verschiebung, sondern eine universelle Symbolik der Laute. Die phonetische Architektur dieser alten Sprachen zeigt, wie Atem und Schwingung gezielt genutzt wurden, um geistige Wahrheiten greifbar zu machen. Ob im Sufismus oder in vedischen Riten – die Klangmuster spiegeln ein kollektives, uraltes Verständnis von Sein und Transzendenz wider.
 
 Die Weltkarte der Sprachen ist somit nicht nur ein Verzeichnis von Vokabeln, sondern ein Archiv des menschlichen Geistes – geformt durch Zeit, Wanderungen, Wind und die immerwährende Suche nach Verbindung.
-
----
-
-### Lyrik & Musik
-
-**Das unsichtbare Band (Das Gestern im Heute)**
-
-*Strophe 1*
-In der Stille alter Zeiten
-hör ich ferne Melodien,
-die durch ferne Länder gleiten
-in den Wurzeln, die uns ziehn.
-Jedes Wort ein ferner Garten,
-jeder Atemzug ein Licht,
-wo die Ahnen auf uns warten
-in dem ewgen Angesicht.
-
-*Refrain*
-Das Echo der Mutter, es ruft uns zurück
-über die Berge im Abendglück.
-Die Weite der Welt in einem einzigen Herz,
-Heilung der Freude, Erlösung vom Schmerz.
-Wir sind der Fluss, der ins Morgenland fließt,
-wo sich das Gestern im Heute schließt.
-
-*Strophe 2*
-Von den Steppen bis zum Rhein
-spannt sich ein unsichtbar Band.
-Niemand bleibt mit sich allein
-in diesem heilgen, weiten Land.
-Ost und West in einem Schlag,
-ein Riss, der sonst niemals bricht.
-
-*Outro*
-Das Echo...

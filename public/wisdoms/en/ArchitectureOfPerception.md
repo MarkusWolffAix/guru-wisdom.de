@@ -47,24 +47,3 @@ If one applies this ancient spiritual model to the physiology of our brain, brea
 *   **The prefrontal cortex as Buddhi:** Neurologically, the charioteer resides in the prefrontal cortex – precisely where traditions locate the *Ajna Chakra* . It regulates impulse control and emotional reactions.
 
 Vedic philosophy, however, goes a crucial step further. It states that even this *Antahkarana* , along with its physiological counterpart in the brain, is still an "object" being observed. At the very end of this inward journey, at the center of all this architecture, sits the true seer – the **Atman** . He is the pure, silent observer, absolute consciousness, before whose watchful eye the entire inner and outer spectacle unfolds.
-
----
-### Music: Atman sees without eyes
-
-Five horses pull the wagon,
-Five goals face outwards,
-Through the eyes, the fire of the world,
-The ether resounds through the ears.
-
-Manas holds the reins tightly,
-Buddhi leads the way inwards,
-One after the other, the gate closes,
-The senses rest in their own light.
-
-Ohm...
-Ohm...
-
-Atman sees without eyes,
-Atman hears without ears,
-The observer is silence itself,
-The whole world lives inside.

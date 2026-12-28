@@ -17,21 +17,3 @@ tags: ["Ancient times", "Science", "Library", "Egypt", "Timeline"]
 * **1517–1801 AD – Ottoman Empire:** Alexandria remains an important strategic port, but experiences a long period of stagnation overall.
 * **1798–1801 AD – French & British Intervention:** Struggle for Egypt between European powers (Napoleon's campaign). This period also marks the beginning of modern Egyptology (discovery of the Rosetta Stone).
 * **1805–Today – Modernity & Independence:** Beginning with Muhammad Ali Pasha, the city underwent a massive reconstruction. It developed into the modern, cosmopolitan metropolis it is today in the Egyptian Republic.
-
----
-
-### Musical accompaniment: "Echoes on the Nile"
-
-**Original lyrics (English)**
-> Oh, Alexandria...
-> Your shores have known so many different dawns,
-> Greek whispers blend with Roman legions gone.
-> A tapestry of ages, rich and deep,
-> Secrets your timeless waters always keep.
-
-**German translation**
-> Oh, Alexandria...
-> Your shores have witnessed so many different sunrises,
-> Greek whispers merge with long-gone Roman legions.
-> A tapestry of eras, rich and deep,
-> Secrets that will preserve your timeless waters forever.

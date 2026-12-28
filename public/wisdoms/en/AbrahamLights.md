@@ -38,16 +38,3 @@ In later Jewish and Christian traditions, Abraham's faith is often described as 
 ---
 
 **Conclusion:** In Abraham's story, light is no longer an object to be worshipped (like the sun or fire for his ancestors), but a symbol of inner enlightenment, true faith, and the protection that God grants him.
-
-# Music 
-### Original lyrics (English)
-> Sky is bleedin' colors I ain't seen before
-> *(sigh)* all the noise just kinda fades along the shore
-> Yeah, this right here... this feelin' something real
-> Finally get a moment just to chill...
-
-### German translation
-> The sky is shining in colors I've never seen before.
-> *(sighs)* all the noise fades gently on the shore
-> Yes, exactly this... this feeling is so real
-> Finally, a moment to simply relax...

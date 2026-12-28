@@ -80,35 +80,3 @@ Beendet den mentalen Kampf und den Versuch, den Tag rückwirkend im Kopf umzusch
 Die Konzentration auf das körperliche Loslassen und ein verlängertes Ausatmen stimulieren den Vagusnerv, verlangsamen den Herzschlag und fördern das Einschlafen auf körperlicher Ebene.
 
 **Tipp für die Praxis:** Wähle jeden Abend intuitiv 1 bis 3 Affirmationen aus, die am besten zu dem passen, was du an diesem Tag erlebt hast oder loslassen möchtest.
-
----
-
-### Musik & Lyrik: Velvet Night Surrender
-
-**Englische Lyrics:**
-
-*(Verse)*
-The sun goes down, the shadows fall,
-I breathe out and release it all.
-The day is done, the mind is clear,
-I leave behind the doubt and fear.
-
-*(Chorus)*
-Breathe in the peace, let go of the light,
-Surrender to the velvet night.
-I am whole, and I am free,
-In the quiet, I let myself be.
-
-**Deutsche Übersetzung:**
-
-*(Strophe)*
-Die Sonne geht unter, die Schatten fallen,
-ich atme aus und lasse all dies los.
-Der Tag ist vollbracht, der Geist ist klar,
-ich lasse Zweifel und Angst hinter mir.
-
-*(Refrain)*
-Atme den Frieden ein, lass das Licht los,
-gib dich der samtigen Nacht hin.
-Ich bin ganz, und ich bin frei,
-in der Stille darf ich einfach sein.

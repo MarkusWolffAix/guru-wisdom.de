@@ -48,33 +48,3 @@ Um diese geistige Reise zu vervollständigen, dient das Bild der *Lokamata* als 
 * **Der geteilte Funke:** Die Menschen, die sich ihr zuwenden, spiegeln den Prozess des Empfangens wider. Sie werden durch ihre Nähe selbst dazu ermutigt, das Licht weiterzutragen und in ihrem eigenen Leben zu kleinen „Lampen“ der Wahrheit zu werden.
 
 **Der Kern der Erkenntnis:** Die matriarchale Essenz der indischen Spiritualität zeigt sich hier in ihrer vollsten Blüte. Die Silbe „Ma“ ist nicht einfach nur eine Vokabel; sie ist eine stetige Erinnerung an das eigene, unermessliche Potenzial. Sie ist der subtile Hinweis darauf, dass die ultimative Aufgabe nicht nur darin besteht, Erlösung oder Führung zu suchen, sondern selbst zur *Lokamata* – zu einer liebenden, raumhaltenden Mutter für diese Welt – zu werden.
-
----
-
-### Musik & Lyrik zur Erkenntnis
-
-**Englische Lyrics:**
-(Verse 1)
-From the sound of the void, a whisper is born,
-The syllable "Ma" in the light of the morn.
-Not just a plea from the shadows so deep,
-But a promise of love, a vigil to keep.
-
-(Chorus)
-I am a mother for this world,
-Holding the space as the truth is unfurled.
-From seeking the light to becoming the flame,
-Love is the essence, and "Ma" is the name.
-
-**Deutsche Übersetzung:**
-(Strophe 1)
-Aus dem Klang der Leere wird ein Flüstern geboren,
-Die Silbe „Ma“ im Licht des Morgens.
-Nicht nur eine Bitte aus den tiefsten Schatten,
-Sondern ein Versprechen der Liebe, eine Wache zu halten.
-
-(Refrain)
-Ich bin eine Mutter für diese Welt,
-Die den Raum hält, während sich die Wahrheit entfaltet.
-Vom Suchen des Lichts zum Werden der Flamme,
-Liebe ist die Essenz, und „Ma“ ist der Name.

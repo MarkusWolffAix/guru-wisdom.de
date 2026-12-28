@@ -45,29 +45,3 @@ The idea that a rabbit brings the Easter eggs is a mixture of natural observatio
 * **Fertility symbol:** Rabbits are the first animals to have abundant offspring in spring and were often seen close to people in the fields during this time of year.
 * **Protestant invention:** Since Protestants rejected the Catholic blessing of eggs in church, they invented the child-friendly story of the Easter Bunny in the 17th century to explain the sudden appearance of the eggs.
 * **Commercial breakthrough:** Originally, depending on the region, other animals were believed to bring eggs (such as the stork or fox). The rabbit finally became established worldwide in the 19th century due to the success of illustrated children's books and the emerging production of chocolate bunnies.
-
-### 7. The Song: The Light Breaks Through
-
-> Early morning, the world still asleep,
-> Two women at the grave, their grief so deep.
-> The rock is moved aside, the seal is gone,
-> Silence envelops this sacred place.
-> But then a light, so bright and so clear,
-> An angel appears, the truth becomes true.
-> 
-> He has risen, the tomb is now empty!
-> Life has been defeated, fear is no more!
-> As spring awakens and the flowers greet us!
-> May healing and joy dispel sorrow!
-> Victory has been achieved, the night is over!
-> Love is eternal, the world is now free!
-> 
-> Look at the rabbits, hopping in the grass,
-> The egg in the earth, a sign of that:
-> What dies becomes new, what slept now rises.
-> The eastern sun resumes its course.
-> 
-> Risen! Risen!
-> (Hallelujah!)
-> The light breaks through.
-> Forever.

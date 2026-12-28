@@ -33,19 +33,3 @@ Once humankind had learned to manage time, water, and love, they looked at their
 But this physical form was merely a vessel. Hidden within this finger burned the divine spark, the pure element of fire and will—the **Hebrew "Or."** Through this inner fire, the thumb became the instrument of the soul. It enabled humankind to literally grasp and shape the world. Without this tool, they could never have laid the stones for the **Sumerian "Ur"** (the city). They could never have built the **Albanian "urë"** (the bridge) or turned the wheel of the **Swedish "clock."**
 
 Thus, the great circle closed in the hands of man himself: the physical flesh ( *ur* ) was permeated by the divine light ( *or* ) in order to make the original will ( *Urgrund* ) visible in the world. Man himself had become the instrument of creation.
-***
-
-### Epilogue: The Origin of Being (Lyrics)
-
-> You are the origin that creates our world,
-> A Big Bang that reignites love.
-> You are the primal force that dwells deep within the heart,
-> A bright light that reigns eternally within me.
-> 
-> You are the primal force that builds every bridge,
-> A powerful river that carries away all doubt.
-> You are the primal, the pure, gentle power,
-> That gives our souls new wings.
-> 
-> In you I find the origin, the primal and the being,
-> Forever and ever.

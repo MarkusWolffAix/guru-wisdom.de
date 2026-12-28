@@ -43,20 +43,3 @@ We explored how cold facts can be transformed into heartwarming stories through 
 
 ## Conclusion
 We often don't have control over which facts life presents us with. But we always have the choice of which voice we use to tell them. By crafting a beautiful narrative, we invite empathy into our lives.
-
-# The Gilded Oak's Secret
-*A song about the science of the heart*
-
-## Original Lyrics (English)
-Underneath the old oak tree,
-Grandma reads a book to me.
-
-And the golden words she reads,
-Plant the courage in our deeds.
-
----
-
-# Making stories from the light,
-
-(Stories from the light.)
-

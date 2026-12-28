@@ -77,35 +77,3 @@ End the mental struggle and the attempt to rewrite the day in your mind. This sa
 Focusing on physical relaxation and prolonged exhalation stimulates the vagus nerve, slows the heartbeat and promotes falling asleep on a physical level.
 
 **Practical tip:** Every evening, intuitively choose 1 to 3 affirmations that best match what you experienced that day or what you want to let go of.
-
----
-
-### Music & Lyrics: Velvet Night Surrender
-
-**English lyrics:**
-
-*(Verse)*
-The sun goes down, the shadows fall,
-I breathe out and release it all.
-The day is done, the mind is clear,
-I leave behind the doubt and fear.
-
-*(Chorus)*
-Breathe in the peace, let go of the light,
-Surrender to the velvet night.
-I am whole, and I am free,
-In the quiet, I let myself be.
-
-**German translation:**
-
-*(Verse)*
-The sun sets, the shadows fall,
-I breathe out and let go of all this.
-The day is over, the mind is clear,
-I leave doubt and fear behind me.
-
-*(Refrain)*
-Breathe in peace, release the light,
-Surrender to the velvety night.
-I am whole, and I am free,
-In the silence I can simply be.

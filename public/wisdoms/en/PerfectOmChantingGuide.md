@@ -63,34 +63,3 @@ The concluding silence after chanting is not an empty void. It can be poetically
 ### The Perfect Silence
 To get a sense of the dimension and majestic depth of this formless silence, one can draw on a powerful image from Christian mysticism: In [Revelation 8:1](https://www.bibelkommentare.de/offenbarung/8-1/8-1.htm) it says: *“And there was silence in heaven for about half an hour.”*
 Even though the physical pause after chanting OM naturally only lasts a few peaceful seconds, this image beautifully illustrates the spiritual *feeling* of the Turiya state. If one transitions into purely mental meditation after the chants, this heavenly, inner perfect stillness can be wonderfully enjoyed for 30 minutes (or longer).
-
----
-
-## Musical accompaniment: The resonance of breaths
-
-Matching the smiley-bow visualization, there is an accompanying song lyric that poetically describes the journey of sound through the body and the gentle arrival in silence:
-
-> Aaaah... 
-> (Aaaah...)
-> The large arc at the bottom,
-> The depth pulls into the abdomen.
-> 
-> Uuuuh... 
-> (Uuuuh...)
-> The middle arc rises,
-> through the throat into the room.
-> 
-> Mmmm... 
-> (Mmmm...)
-> The uppermost arch closes,
-> It hums in the lips and in the mind.
-> 
-> Aaaaaauuuuummmmmm 
-> (Aaaaaauuuuummmmmm)
-> The three arches become one,
-> in the golden ratio of silence.
-> 
-> (Breath...)
-> (Breath...)
-> (Silence...)
-> (Silence... Turiya...)
