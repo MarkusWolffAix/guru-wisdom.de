@@ -86,11 +86,16 @@ final class WisdomFrontmatterTest extends TestCase
         [$year, $month, $day] = array_map('intval', explode('-', (string)$data['date']));
         $this->assertTrue(checkdate($month, $day, $year), "'date' of {$label} is not a valid date.");
 
-        $this->assertSame(
-            'Markus Wolff guru-wisdom.de',
-            $data['author'],
-            "The author of {$label} deviates from the standard."
-        );
+        // 'author' may be left out (default) or name someone else, but a different spelling of the default is a mistake
+        $this->assertIsString($data['author'], "'author' of {$label} must be a plain text.");
+        if (stripos($data['author'], 'Markus Wolff') !== false) {
+            // The second value is the former standard, still written in the older wisdoms
+            $this->assertContains(
+                $data['author'],
+                [GuruWisdomService::DEFAULT_AUTHOR, 'Markus Wolff guru-wisdom.de'],
+                "The author of {$label} deviates from the standard. Remove the 'author' line."
+            );
+        }
 
         foreach (['tags', 'categories'] as $listKey) {
             $this->assertIsArray($data[$listKey], "'{$listKey}' of {$label} must be a list, e.g. [\"A\", \"B\"].");

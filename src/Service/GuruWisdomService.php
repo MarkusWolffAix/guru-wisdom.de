@@ -22,6 +22,12 @@ final class GuruWisdomService
     private const string MEDIA_BASE_URL = 'https://media.guru-wisdom.de';
 
     /**
+     * Author of every wisdom whose front matter has no 'author'. An explicit value overrides it.
+     * The pages show only the first two words (the name), not the address.
+     */
+    public const string DEFAULT_AUTHOR = 'Markus Wolff <markus.wolff@guru-wisdom.com>';
+
+    /**
      * Front matter keys that are never inherited from the default-language file, because their
      * value is language specific. A locale file that lacks them falls back to its own H1 instead.
      */
@@ -610,6 +616,11 @@ final class GuruWisdomService
                     }
                 }
             }
+        }
+
+        // After the inheritance above, so an author set in the German file also counts for the translation.
+        if (empty($data['author'])) {
+            $data['author'] = self::DEFAULT_AUTHOR;
         }
 
         // The file name is the ID. A front matter 'id' is ignored.
