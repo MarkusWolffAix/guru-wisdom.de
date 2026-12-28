@@ -99,7 +99,7 @@ $this->beginPage();
 <footer id="footer" class="mt-auto py-3 bg-white">
     <div class="container text-center text-muted">
         <div>
-            <a href="https://www.instagram.com/guru2wisdom" class="me-3"><img src="/images/icons/instagram.png" alt="Instagram" width="20" height="20"></a>
+            <a href="https://www.instagram.com/guru.wisdom.de/" class="me-3"><img src="/images/icons/instagram.png" alt="Instagram" width="20" height="20"></a>
             <a href="https://www.facebook.com/profile.php?id=61577589013906" class="me-3"><img src="/images/icons/facebook.png" alt="Facebook" width="20" height="20"></a>
             <a href="https://www.youtube.com/@guru2wisdom" class="me-3"><img src="/images/icons/youtube.png" alt="Youtube" width="20" height="20"></a>
             <a href="https://www.linkedin.com/company/guru-wisdom" class="me-3"><img src="/images/icons/linkedin-30.png" alt="LinkedIn" width="20" height="20"></a>
