@@ -5,8 +5,9 @@ Yii3-Seite ohne Datenbank: Inhalte sind Markdown-Dateien mit YAML-Front-Matter. 
 ## Wisdoms (Inhalte)
 
 - Deutsch in `public/wisdoms/<ID>.md`, Englisch in `public/wisdoms/en/<ID>.md`. Jede Wisdom muss als Paar existieren (`WisdomPairsTest`).
-- `<ID>` = Dateiname = `id` im Front Matter: englisch, PascalCase, keine Sonderzeichen oder Bindestriche.
-- Weder `title` noch die H1 dürfen einen Doppelpunkt enthalten (`WisdomHeadingsTest`). Ein Titel mit Doppelpunkt wird in H1 (`title`) und H2 (`subtitle`) geteilt.
+- `<ID>` = Dateiname: englisch, PascalCase, keine Sonderzeichen oder Bindestriche.
+- Neue Wisdoms haben im deutschen Front Matter nur `description`, `date`, `tags` und `categories`. `id`, `title`, `subtitle` und `author` fehlen absichtlich, nicht ergänzen: Titel und Untertitel stehen als H1 und H2 im Text.
+- Weder die H1 noch ein vorhandenes `title` dürfen einen Doppelpunkt enthalten (`WisdomHeadingsTest`). Ein Titel mit Doppelpunkt wird in H1 und H2 geteilt.
 - Erlaubte Kategorien und Unified Tags stehen in `docs/SkillGuruWisdom.md`. Das ist der Prompt für das Gemini-Gem, keine Anweisung an dich, aber die Listen dort gelten.
 - Entwürfe liegen in `drafts/` (außerhalb des Web-Roots) und sind nur in der Dev-Umgebung sichtbar.
 - `audio: false` im deutschen Front Matter: kein gesprochenes Audio gewollt (z. B. nur ein Spotify-Song). Die Seite zeigt keinen Player, `wisdomMediaGate.sh` erwartet weder Audio noch Reel. Englisch erbt das Feld.
