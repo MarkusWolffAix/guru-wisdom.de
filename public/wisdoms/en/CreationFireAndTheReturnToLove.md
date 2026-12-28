@@ -1,6 +1,4 @@
 ---
-title: "The origin of the separation"
-subtitle: "The fire of creation and the abstraction of love"
 description: "A philosophical journey about the origin of the world from absolute love and the necessary friction of the creative fire."
 tags: ["Fire", "Creation", "Love", "metaphysics", "Creation fire"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The Winning Day"
-subtitle: "A Morning Manifesto"
 description: "Summary of an inspiring morning motivational manifesto and its translation into German."
 tags: ["Mindfulness", "Psychology", "Morning routine", "Gratitude", "Mindset"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The hexagram"
-subtitle: "The sacred geometry of balance"
 description: "The hidden symbolism of the hexagram as a union of masculine and feminine energies."
 tags: ["Symbols", "Religions", "Hexagram", "Geometry", "Balance", "Star of David"]
 ---

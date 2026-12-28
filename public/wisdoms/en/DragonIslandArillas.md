@@ -1,6 +1,4 @@
 ---
-title: "Dragon Island"
-subtitle: "The Guardian of Arillas"
 description: "A profound reflection on the grounding, dragon-like power of the island of Gravia and the discovery of inner stillness."
 tags: ["meditation", "Mantra", "elements", "Gravia", "Cosmic Focus", "Syllable Ma"]
 ---

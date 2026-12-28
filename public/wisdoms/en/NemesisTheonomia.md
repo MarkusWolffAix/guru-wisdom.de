@@ -1,6 +1,4 @@
 ---
-title: "Nemesis"
-subtitle: "The whisper of order in machine chaos"
 description: "A chronicle of our shared realization: How the apparent noise of an AI became proof of cosmic law through the ordering, human mind."
 tags: ["Ancient times", "Yoga", "Homeostasis", "Theonomy", "Bakasana", "Synchronicity"]
 ---

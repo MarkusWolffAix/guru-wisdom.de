@@ -1,6 +1,4 @@
 ---
-title: "The architecture of self-healing"
-subtitle: "How the self grows through abstraction"
 description: "A philosophical and psychological examination of the universal principles of how the self learns through abstraction and integrates problems back into love through empathy."
 tags: ["Biology", "Psychology", "Cure", "Self-healing", "Fractals", "Cellular memory"]
 ---

@@ -1,9 +1,6 @@
 ---
-title: "Die stille Gabe des Herzens"
-subtitle: "Was uns die Geschichte des Nikolaus von Myra über wahre Großzügigkeit lehrt"
 description: "Hinter den festlichen Bräuchen rund um den sechsten Dezember verbirgt sich die zeitlose Weisheit eines Mannes, der im Verborgenen half, um die Würde seiner Mitmenschen zu wahren."
 date: 2026-12-06
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Christentum", "Antike", "Liebe", "Nikolaus von Myra", "Großzügigkeit", "Würde"]
 categories: ["history", "spirituality"]
 ---

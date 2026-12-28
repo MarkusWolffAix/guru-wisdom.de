@@ -1,6 +1,4 @@
 ---
-title: "The secret of tone"
-subtitle: "From the vessel of the earth to the vibration of the spirit"
 description: "How a single word bridges the gap between the formed matter of creation, the nuance of light, and the finest resonance of sound."
 tags: ["Christianity", "Sound", "Creation", "Elements", "Earth", "Resonance", "Color"]
 ---

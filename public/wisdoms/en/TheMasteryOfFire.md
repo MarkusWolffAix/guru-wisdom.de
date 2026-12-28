@@ -1,6 +1,4 @@
 ---
-title: "The tamed light"
-subtitle: "From the Guardian of the Flame to the Omega of Creation"
 description: "A philosophical journey about the taming of fire, the harmony of opposites on the horizon, and perfect reconciliation in Omega."
 tags: ["Fire", "evolution", "philosophy", "moderation", "harmony", "horizon"]
 ---

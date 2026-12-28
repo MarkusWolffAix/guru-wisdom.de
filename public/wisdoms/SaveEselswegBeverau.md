@@ -1,9 +1,6 @@
 ---
-title: "Der Atem der Stadt"
-subtitle: "Warum der Schutz der Beverau und des Eselswegs über das Klima hinausweist"
 description: "Eine tiefgründige Betrachtung über den geplanten Kasernenausbau in der Aachener Beverau, die stille Lebensader des Eselswegs und die Frage, was wahre Sicherheit für eine Stadt und ihre Menschen bedeutet."
 date: 2026-11-28
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Aachen", "Elemente", "Achtsamkeit", "Beverau", "Eselsweg", "Stadtklima", "Heimat"]
 categories: ["home", "science"]
 ---

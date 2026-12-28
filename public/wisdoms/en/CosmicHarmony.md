@@ -1,6 +1,4 @@
 ---
-title: "The Symmetry of the Sky"
-subtitle: "Sun and Moon in the Dance of Rhythms"
 description: "A reflection on astronomical phenomena and the deeper mathematical order that touches upon our understanding of chance and creation."
 tags: ["Mathematics", "Creation", "Cosmic Rhythms", "Boundary Rotation"]
 ---

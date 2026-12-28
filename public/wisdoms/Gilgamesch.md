@@ -1,9 +1,6 @@
 ---
-title: "Das Gilgamesch-Epos"
-subtitle: "Die ewige Suche nach Unsterblichkeit"
 description: "Zeitlose Lektionen über Freundschaft, Verlust und den Sinn des Lebens aus der ältesten Geschichte."
 date: 2026-03-27
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Mesopotamien", "Antike", "Uruk", "Unsterblichkeit", "Sintflut"]
 categories: ["history", "symbols"]
 ---

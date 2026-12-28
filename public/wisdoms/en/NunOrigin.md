@@ -1,6 +1,4 @@
 ---
-title: "SO"
-subtitle: "Its absolute origin lies in Egypt and Mesopotamia."
 description: "A philosophical examination of the concept of NUN as an absolute origin, clarifying the linguistic independence between the Egyptian primordial waters and the Sumerian Nun.ki. And NUN 😀?"
 tags: ["Ancient times", "Mesopotamia", "Creation", "Well", "Eridu"]
 ---

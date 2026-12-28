@@ -1,6 +1,4 @@
 ---
-title: "Sound, color, and the seven chakras"
-subtitle: "A harmonious scale from dark earth to light"
 description: "How acoustic tones, color tones and the seven chakras can be combined across eight octaves to create a harmonious inner sound and color space."
 tags: ["Sound", "Elements", "Yoga", "Mindfulness", "Octaves", "Color scale", "Chakras", "Vocal range"]
 ---

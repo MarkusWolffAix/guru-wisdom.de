@@ -1,6 +1,4 @@
 ---
-title: "The Elder Futhark"
-subtitle: "Odin's self-sacrifice and the magic of the runes"
 description: "A profound journey into the world of the Germanic runic alphabet and Odin's mythical sacrifice at the world tree."
 tags: ["Ancient times", "Creation", "Yggdrasil", "Rune magic", "Runes"]
 ---

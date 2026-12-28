@@ -1,6 +1,4 @@
 ---
-title: "The story of the primal sound"
-subtitle: "How the Universe Learned to Sing"
 description: "A poetic look at the first sound of the universe and its journey to our hearts."
 tags: ["Sound", "Creation", "Myths", "Primordial sound", "Poetry"]
 ---

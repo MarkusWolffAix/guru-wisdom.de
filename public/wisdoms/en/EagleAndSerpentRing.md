@@ -1,6 +1,4 @@
 ---
-title: "The unity of opposites"
-subtitle: "The Eagle, the Serpent and the Ring of Eternity"
 description: "A profound exploration of the ancient symbol of the eagle and the serpent, their connection, and the overcoming of duality through the Ring of Eternal Return."
 tags: ["Ancient times", "Yoga", "Infinity", "Zarathustra", "Ouroboros", "Mexico", "Prana", "Nietzsche", "Eagle", "Snake"]
 ---

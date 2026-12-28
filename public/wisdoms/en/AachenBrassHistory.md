@@ -1,6 +1,4 @@
 ---
-title: "The pulse under the plaster"
-subtitle: "Aachen: From steaming springs to the center of power"
 description: "A journey through the centuries of Aachen's city history – from the ancient thermal springs to Charlemagne and the city's unwavering soul."
 tags: ["Aachen", "Charlemagne", "Octagon", "thermal springs", "Story", "Imperial City"]
 ---

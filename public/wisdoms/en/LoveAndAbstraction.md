@@ -1,6 +1,4 @@
 ---
-title: "Love and abstraction"
-subtitle: "The mind as servant of the heart"
 description: "A philosophical journey exploring the dynamics of love, abstraction, empathy, and changing perspectives."
 tags: ["Love", "Philosophy", "Psychology", "Empathy", "Change of perspective"]
 ---

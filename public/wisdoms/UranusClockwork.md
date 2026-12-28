@@ -1,9 +1,6 @@
 ---
-title: "Das verborgene Uhrwerk am Rand des Sonnensystems"
-subtitle: "Wie der Epsilon-Ring des Uranus als schwingende Unruh für die Sonne tickt"
 description: "Tief im äußeren Sonnensystem bildet der exzentrische Epsilon-Ring des Uranus zusammen mit zwei Schäfermonden ein feinmechanisches Uhrwerk, dessen Zifferblatt sich alle 84 Jahre frontal zur Sonne öffnet."
 date: 2026-11-25
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Unendlichkeit", "Schöpfung", "Mathematik", "Uranus", "Epsilon-Ring", "Himmelsmechanik", "Schäfermonde"]
 categories: ["science", "symbols"]
 ---

@@ -1,9 +1,6 @@
 ---
-title: "Jenseits des Problems"
-subtitle: "Wenn Achtsamkeit zur Brücke zwischen dem Weiblichen und dem Männlichen wird"
 description: "Über das Zusammenspiel von männlichem Erkenntnisdrang und weiblicher Liebe – und wie wahres Interesse in der Stille eine reifere Verbindung schafft."
 date: 2026-12-13
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Liebe", "Achtsamkeit", "Psychologie", "Weibliches Prinzip", "Männliches Prinzip", "Erkenntnis", "Präsenz"]
 categories: ["love", "philosophy"]
 ---

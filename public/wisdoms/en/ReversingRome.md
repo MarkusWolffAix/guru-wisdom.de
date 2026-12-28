@@ -1,6 +1,4 @@
 ---
-title: "Rome in the mirror"
-subtitle: "The inner return to love and peace"
 description: "How the reversal of Rome's names in ancient languages reveals a deep spiritual path from outer power to inner peace, love, and light."
 tags: ["Love", "Ancient times", "Creation", "Cupid", "Emor", "Mysticism of language"]
 ---

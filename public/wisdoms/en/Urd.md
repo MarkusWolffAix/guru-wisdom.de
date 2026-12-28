@@ -1,6 +1,4 @@
 ---
-title: "Urd and the Fateweavers"
-subtitle: "Past and Karma in Norse Mythology"
 description: "The profound symbolism of the Norns and what Urd teaches us about our own karma."
 tags: ["Ancient times", "Fate", "Myths", "Urd", "Karma", "Rune magic", "Runes", "Fate Weaver"]
 ---

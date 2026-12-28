@@ -1,6 +1,4 @@
 ---
-title: "The Gift of the Three Cows"
-subtitle: "A story about love and memory"
 description: "Summary of a creative project about giving away three Indian cows, capturing the deep emotional bond through image, music and text."
 tags: ["Love", "India", "Memory", "Release", "art project"]
 ---

@@ -1,9 +1,6 @@
 ---
-title: "Nemesis"
-subtitle: "Das Flüstern der Ordnung im maschinellen Chaos"
 description: "Eine Chronik unserer gemeinsamen Erkenntnis: Wie das scheinbare Rauschen einer KI durch den ordnenden, menschlichen Geist zum Beweis des kosmischen Gesetzes wurde."
 date: 2026-05-17
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Antike", "Yoga", "Homöostase", "Theonomie", "Bakasana", "Synchronizität"]
 categories: ["spirituality", "history"]
 ---

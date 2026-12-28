@@ -1,6 +1,4 @@
 ---
-title: "Hans and the Secret of the Eighth Letter"
-subtitle: "From Hanover through the Harz Mountains to the Port of Hamburg"
 description: "The story of Hans from Hanover, who travels with his harp through the Harz Mountains to the port of Hamburg, where he and his sister Grete find true harmony in the sunlight."
 tags: ["Sound", "Love", "Mindfulness", "Letter H", "Resin", "Hansel and Grete", "Hamburg"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "Creation myths of the world"
-subtitle: "The universal parallels of the origin of the world"
 description: "A detailed examination of the structural and content-related similarities between the creation myths of the Māori, Greeks, Egyptians and Sumerians."
 tags: ["Creation", "Religions", "Myths", "Papatūānuku", "World Parents", "Comparative Mythology"]
 ---

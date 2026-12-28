@@ -1,9 +1,6 @@
 ---
-title: "Das Licht in der Geschichte Abrahams (Ibrahim)"
-subtitle: "Erleuchtung auf dem spirituellen Pfad"
 description: "Ein tiefer Einblick in die mystischen Aspekte und die innere Erleuchtung in der Tradition von Abraham."
 date: 2026-03-27
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Abraham", "Licht", "Schöpfung", "Mystik", "Erleuchtung", "Offenbarung"]
 categories: ["history", "spirituality"]
 ---

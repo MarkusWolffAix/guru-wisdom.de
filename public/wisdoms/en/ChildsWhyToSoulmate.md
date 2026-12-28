@@ -1,6 +1,4 @@
 ---
-title: "The secret of why"
-subtitle: "From childlike wonder to the glue of connection"
 description: "A reflection on the deeper meaning of children's questions, shared experiences as anchors of knowledge, and the magic of like-minded souls."
 tags: ["Love", "Psychology", "Childlike curiosity", "Soulmate"]
 ---

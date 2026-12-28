@@ -1,9 +1,6 @@
 ---
-title: "Die Legende von Sankt Martin"
-subtitle: "Ein Leben für Nächstenliebe und Mitgefühl"
 description: "Die historische und legendäre Erzählung von Martin von Tours, der seinen Mantel mit einem frierenden Bettler teilte."
 date: 2026-11-11
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Christentum", "Liebe", "Sankt Martin", "Mantelteilung"]
 categories: ["history", "love"]
 ---

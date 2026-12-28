@@ -1,6 +1,4 @@
 ---
-title: "The mnemonic device"
-subtitle: "From a detour to self-discovery"
 description: "A reflection on the origin of the mnemonic device and how the reflection of our fear can lead to the deepest insight."
 tags: ["Psychology", "Mindfulness", "Donkey bridge", "Reflection", "Pun"]
 ---

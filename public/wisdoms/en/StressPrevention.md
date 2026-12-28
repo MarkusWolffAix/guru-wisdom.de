@@ -1,6 +1,4 @@
 ---
-title: "Stress prevention"
-subtitle: "Ancient wisdom for the modern world"
 description: "Holistic techniques from yoga and Ayurveda to tackle stress at its root."
 tags: ["Psychology", "Mindfulness", "Cure", "Stress prevention", "Quiet", "Resilience"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "✨The Kiss of Oblivion"
-subtitle: "The gift of not knowing"
 description: "A reflection on the ancient legend of the angel who takes cosmic knowledge from newborns so that they can experience earthly life."
 tags: ["Ancient times", "Love", "psychology", "Philtrum", "Angel Laila", "Soul knowledge"]
 ---

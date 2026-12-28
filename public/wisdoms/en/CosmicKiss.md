@@ -1,6 +1,4 @@
 ---
-title: "The cosmic kiss"
-subtitle: "The art of beautifying love and life, and the humility of the flame"
 description: "A poetic reflection on the eternal play of the elements, the fading memory of fire, and our task of continually beautifying this play."
 tags: ["Love", "elements", "Creation", "Fire", "Water", "devotion", "transience", "Cosmic Kiss"]
 ---

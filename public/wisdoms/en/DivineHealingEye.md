@@ -1,6 +1,4 @@
 ---
-title: "The Healing of the Divine"
-subtitle: "From the illusion of suffering to joyful realization"
 description: "How the divine overcame the virus of problem-creation and how sincere joy in nature and one's neighbor became the true source of science and knowledge."
 tags: ["Love", "Creation", "Science", "Cosmic Flu", "The eye", "Joy of knowledge"]
 ---

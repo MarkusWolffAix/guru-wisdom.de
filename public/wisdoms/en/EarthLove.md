@@ -1,6 +1,4 @@
 ---
-title: "The Chronicle of Warmth"
-subtitle: "The Earth as a living organism of love"
 description: "A reflection on the Earth as a living being, the universal cycle of love, and the healing power of sincere interest and stories."
 tags: ["Love", "Gaia", "Mindfulness", "interest", "Stories"]
 ---

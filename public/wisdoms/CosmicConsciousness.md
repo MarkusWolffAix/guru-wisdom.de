@@ -1,9 +1,6 @@
 ---
-title: "Die Geburt aus der Liebe"
-subtitle: "Bewusstsein und der Wille des fühlenden Wesens"
 description: "Eine Reflexion über das universelle Bewusstsein, göttliche Empathie und die Frage nach dem wirklich bewussten Handeln."
 date: 2026-11-16
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Liebe", "Schöpfung", "Empathie", "Sonnenkreis"]
 categories: ["spirituality", "love"]
 ---

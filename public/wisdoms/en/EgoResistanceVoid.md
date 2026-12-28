@@ -1,6 +1,4 @@
 ---
-title: "The ego in conversation"
-subtitle: "The lightning rod leads nowhere."
 description: "A reflection on the role of the ego in discussions, the mechanics of inner resistance, and the liberating power of letting emotional energy dissipate."
 tags: ["psychology", "Mindfulness", "Lightning rod", "Emptiness"]
 ---

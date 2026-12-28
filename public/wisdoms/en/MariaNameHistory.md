@@ -1,6 +1,4 @@
 ---
-title: "The name Maria"
-subtitle: "A journey from silent protest to worldwide love"
 description: "How a name from ancient Judea became a worldwide symbol of protection, devotion, and bridge-building."
 tags: ["Mary", "Christianity", "Miriam", "Name history", "Hope"]
 ---

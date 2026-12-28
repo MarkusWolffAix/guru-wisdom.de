@@ -1,6 +1,4 @@
 ---
-title: "The Alchemy of Forgiveness"
-subtitle: "Stopping the absurd cycle"
 description: "A philosophical and practical reflection on forgiveness, conscious questioning, and the power of acceptance as ways out of inner constriction."
 tags: ["Mindfulness", "Love", "Christianity", "Circulatory system", "Transformation", "Acceptance"]
 ---

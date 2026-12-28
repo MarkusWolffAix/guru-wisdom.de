@@ -1,6 +1,4 @@
 ---
-title: "Fair Milk"
-subtitle: "Conscious nutrition for body and mind"
 description: "Why the quality and origin of milk are essential for a pure, sattvic lifestyle in Ayurveda."
 tags: ["Biology", "Earth", "Sattva", "Milk", "Sustainability", "Pasture farming"]
 ---

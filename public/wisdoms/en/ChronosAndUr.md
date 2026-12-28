@@ -1,6 +1,4 @@
 ---
-title: "Time and clock"
-subtitle: "The duality of time and eternal origin"
 description: "A reflection on the mythological and linguistic connection between measurable time and the timeless state of being."
 tags: ["Ancient times", "infinity", "Mindfulness", "Kronos", "Chronos", "Uranus"]
 ---

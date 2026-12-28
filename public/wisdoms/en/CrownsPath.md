@@ -1,6 +1,4 @@
 ---
-title: "The Path of the Crowns"
-subtitle: "A mnemonic journey through European history"
 description: "An essayistic stroll through the forest of history to understand the rise and fall of Central European power from Charlemagne to Ludwig II."
 tags: ["Aachen", "Christianity", "Memorial Palace", "Mnemonics"]
 ---

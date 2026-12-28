@@ -1,9 +1,6 @@
 ---
-title: "Das erste Wort am Ende des Raumes"
-subtitle: "Wenn der Ausklang von Raum und Room den Ursprung berührt"
 description: "Eine tiefgründige Reflexion darüber, wie das Ende der Wörter Raum und Room in AUM und OM zugleich das erste Wort der Schöpfung offenbart und so den Kreis von Anfang und Ende schließt."
 date: 2026-11-27
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Yoga", "Mantra", "AUM", "OM", "Klang", "Schöpfung", "Nada Brahma", "Akasha"]
 categories: ["spirituality", "philosophy"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The illusion of separation"
-subtitle: "Feelings as a reflection of all-encompassing love"
 description: "A reflection on how our emotions act as a direct compass, showing us our inseparable connection with universal love."
 tags: ["Love", "psychology", "Separation", "Connection", "Resistance"]
 ---

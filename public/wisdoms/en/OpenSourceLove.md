@@ -1,6 +1,4 @@
 ---
-title: "The Architecture of Compassion"
-subtitle: "When the ego serves love"
 description: "A reflection on how the ego functions as a servant of love, the importance of active appreciation, and how constructive criticism helps to recognize and build upon beauty."
 tags: ["Love", "psychology", "yoga", "OpenSource", "ego", "Appreciation", "Ability to accept criticism"]
 ---

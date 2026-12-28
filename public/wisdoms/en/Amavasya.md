@@ -1,6 +1,5 @@
 ---
 title: "Amavasya - New Moon"
-subtitle: "The abundance of darkness"
 description: "A reflection on the Hindu new moon night and the transformative power of darkness, in which everything new begins."
 tags: ["Hinduism", "new moon", "Release", "silence", "renewal"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The Philosophy of Er-i-du"
-subtitle: "From separation to unity"
 description: "A reflection on the mystical connection between language, origin, and the overcoming of the ego towards divine unity."
 tags: ["Mesopotamia", "Ancient times", "Philosophy", "Eridu", "Mysticism", "Unit"]
 ---

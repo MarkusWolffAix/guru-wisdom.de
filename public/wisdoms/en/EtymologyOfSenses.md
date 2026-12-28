@@ -1,6 +1,4 @@
 ---
-title: "The body's memory"
-subtitle: "How the etymology of our five senses reveals a forgotten worldview"
 description: "A linguistic-historical journey to the roots of our sensory organs, showing how our ancestors understood perception as an active interplay with the elements."
 tags: ["Mindfulness", "Fire", "Biology", "Elements", "Etymology", "Sensory organs", "Breath of life", "Perception"]
 ---

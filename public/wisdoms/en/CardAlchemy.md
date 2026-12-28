@@ -1,6 +1,4 @@
 ---
-title: "The Alchemy of Playing Cards"
-subtitle: "From Italian status symbols to a universal language"
 description: "A journey through the cultural history of playing cards – how tangible medieval social classes were transformed through printing technology into the universal elements of human consciousness."
 tags: ["Elements", "Love", "Playing cards", "Tarot", "Fig leaf", "Mass pressure"]
 ---

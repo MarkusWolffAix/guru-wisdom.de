@@ -1,6 +1,4 @@
 ---
-title: "The perfect Om chanting guide"
-subtitle: "Instructions for the ultimate sound meditation"
 description: "A comprehensive and well-founded guide to chanting the perfect OM (AUM), supplemented by the intuitive smiley-bow visualization and factual background information from anatomy, linguistics and philosophy."
 tags: ["OM", "AUM", "Mantra", "Yoga", "Mindfulness", "Chanting", "Sandhi", "Practice"]
 ---

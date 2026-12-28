@@ -1,6 +1,4 @@
 ---
-title: "The balance of love"
-subtitle: "Foundation and river"
 description: "A philosophical reflection on the tension between creating a secure foundation and experiencing carefree ease in relationships."
 tags: ["Love", "yoga", "Keeping space", "Responsible Fun", "cynicism"]
 ---

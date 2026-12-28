@@ -1,6 +1,4 @@
 ---
-title: "The story of the stone Kalle Kiesel"
-subtitle: "From fiery hothead to round world explorer"
 description: "A metaphorical journey into the consciousness of a stone and lessons in patience."
 tags: ["Earth", "Time", "Philosophy", "Patience", "Metaphor", "Weathering"]
 ---

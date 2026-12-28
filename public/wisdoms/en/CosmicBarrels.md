@@ -1,6 +1,4 @@
 ---
-title: "Cosmic Barrels"
-subtitle: "From ancient craftsmanship to string theory"
 description: "A philosophical reflection on how old sayings of the cooper's craft reflect the fundamental principles of quantum physics and our inner transformation."
 tags: ["Quantum physics", "Creation", "String theory", "Cooperage", "Phase transition", "transformation"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "Ur and His Chronic Vocal Tics"
-subtitle: "The Unruhe as the Heart of Measured Time and the Way Out of Repetition"
 description: "An understandable, playful-philosophical consideration of Ur as time itself given form, the ambiguity of Chronos, Tic and Unruh, and the healing of unconscious repetitions through attractive counter-offers."
 tags: ["Ancient times", "Zero", "Sound", "Mindfulness", "Unrest", "Chronos", "Chronic tics", "Counter-offer"]
 ---

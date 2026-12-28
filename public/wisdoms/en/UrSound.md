@@ -1,6 +1,4 @@
 ---
-title: "The global linguistic meaning of \"Ur\""
-subtitle: "The resonance of creation"
 description: "Connection with the frequency of origin through singing bowls and mantras."
 tags: ["Sound", "Creation", "Primordial sound", "Frequency"]
 ---

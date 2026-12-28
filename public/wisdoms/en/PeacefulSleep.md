@@ -1,6 +1,4 @@
 ---
-title: "Evening affirmations"
-subtitle: "For a peaceful sleep"
 description: "Eleven powerful phrases to help you consciously end the day, calm your nervous system, and focus your mind on recovery."
 tags: ["Mindfulness", "Cure", "Psychology", "Evening rituals", "Sleep", "Release"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The sound of Om"
-subtitle: "The primordial frequency of the universe"
 description: "Explore the physical and spiritual significance of Om and its cosmic connection."
 tags: ["OM", "AUM", "Mantra", "sound", "meditation", "vibration", "Five elements", "White light"]
 ---

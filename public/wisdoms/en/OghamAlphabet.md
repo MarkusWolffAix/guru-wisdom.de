@@ -1,6 +1,4 @@
 ---
-title: "Ogham"
-subtitle: "The magical language of trees"
 description: "A journey into the fascinating world of the Celtic Ogham alphabet, its tree-specific meanings and the origin myth of Ogma."
 tags: ["Ancient times", "elements", "Ogham", "Ogma", "Tree alphabet", "Runes"]
 ---

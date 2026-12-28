@@ -1,6 +1,4 @@
 ---
-title: "The Dance of the Elements"
-subtitle: "The Evolution of Divine Fire and the Breath of the Spirit"
 description: "A mystical reflection on creation, in which the earth, as a sentient being, nourishes the divine light, the primordial fire ignites the cycle of life, and the air, as an invisible spirit, connects everything."
 tags: ["Creation", "elements", "Love", "Fire", "sentient being", "Habitable Zone"]
 ---

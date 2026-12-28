@@ -1,6 +1,4 @@
 ---
-title: "The universe of Leonardo da Vinci"
-subtitle: "Art, myths, and the geometry of love"
 description: "A consideration of the life's work of Leonardo da Vinci: From the linguistic illusion of the Mona Lisa to the invisible theology in the Last Supper."
 tags: ["Christianity", "Love", "Leonardo da Vinci", "Mona Lisa", "Lord's Supper", "Saper Vedere"]
 ---

@@ -1,9 +1,6 @@
 ---
-title: "Das Echo des Verrats"
-subtitle: "Die Verbindung zwischen Abendmahl und Kreuzigung"
 description: "Eine tiefgründige Betrachtung der räumlichen, psychologischen und theologischen Symbiose in Leonardo da Vincis Meisterwerken und ihrer Einbettung in den Speisesaal von Santa Maria delle Grazie."
 date: 2026-11-28
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Christentum", "Liebe", "Leonardo da Vinci", "Mona Lisa", "Judas"]
 categories: ["history", "symbols"]
 ---

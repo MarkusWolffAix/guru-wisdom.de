@@ -1,6 +1,4 @@
 ---
-title: "The fascia"
-subtitle: "The hidden network of our consciousness"
 description: "Discover how our fascial network supports the body and stores emotions and energy."
 tags: ["Biology", "Cure", "Mindfulness", "Fascia", "Connective tissue", "Body awareness"]
 ---

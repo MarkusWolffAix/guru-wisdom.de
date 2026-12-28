@@ -1,6 +1,4 @@
 ---
-title: "Birth from Love"
-subtitle: "Consciousness and the Will of the Sentient Being"
 description: "A reflection on universal consciousness, divine empathy, and the question of truly conscious action."
 tags: ["Love", "Creation", "Empathy", "Solar circle"]
 ---

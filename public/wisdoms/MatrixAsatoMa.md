@@ -1,9 +1,6 @@
 ---
-title: "Die Matrix und Asato Ma"
-subtitle: "Der Weg von der Illusion zur Wahrheit"
 description: "Parallelen zwischen dem modernen Matrix-Konzept und dem alten vedischen Mantra Asato Ma."
 date: 2026-03-27
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Mantra", "Hinduismus", "Psychologie", "Asato Ma", "Illusion", "Wahrheit"]
 categories: ["spirituality", "symbols"]
 ---

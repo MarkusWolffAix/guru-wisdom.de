@@ -1,6 +1,4 @@
 ---
-title: "The Echo of Betrayal"
-subtitle: "The connection between the Last Supper and the Crucifixion"
 description: "A profound examination of the spatial, psychological and theological symbiosis in Leonardo da Vinci's masterpieces and their integration into the dining hall of Santa Maria delle Grazie."
 tags: ["Christianity", "Love", "Leonardo da Vinci", "Mona Lisa", "Judas"]
 ---

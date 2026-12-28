@@ -1,9 +1,6 @@
 ---
-title: "Ist Urfa das biblische Ur?"
-subtitle: "Der erste Tempel der Menschheit"
 description: "Eine Reise zum ältesten Tempel der Welt in Urfa und zu unseren uralten spirituellen Wurzeln."
 date: 2026-03-27
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Orte", "Religionen", "Historie", "Urfa", "Archäologie"]
 categories: ["history", "spirituality"]
 ---

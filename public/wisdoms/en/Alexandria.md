@@ -1,6 +1,4 @@
 ---
-title: "Historical timeline"
-subtitle: "Occupiers & Influences of Alexandria"
 description: "A detailed summary of the historical periods, occupiers and cultural influences of the city of Alexandria, complemented by poetic song lyrics."
 tags: ["Ancient times", "Science", "Library", "Egypt", "Timeline"]
 ---

@@ -1,9 +1,6 @@
 ---
-title: "Weiche Strukturen der Liebe"
-subtitle: "Warum echte Stärke aus Empathie und Achtsamkeit wächst"
 description: "Über das Paradoxon harter Mauern in Zeiten gesellschaftlicher Abgrenzung und die stille Kraft von Empathie, fließender Liebe und gelebter Achtsamkeit."
 date: 2026-12-11
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Liebe", "Achtsamkeit", "Weiche Strukturen", "Empathie", "Resonanz", "Abgrenzung"]
 categories: ["love", "healing"]
 ---

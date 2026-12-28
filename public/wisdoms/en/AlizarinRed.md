@@ -1,6 +1,4 @@
 ---
-title: "The Alchemy of Red"
-subtitle: "From the laborious harvesting of roots to the industrial revolution of color"
 description: "An essayistic examination of the historical development of red – from the laborious madder plants in Provence and Zeeland to chemical synthesis."
 tags: ["Ancient times", "Europe", "Science", "Madder", "alizarin", "Industrial Revolution"]
 ---

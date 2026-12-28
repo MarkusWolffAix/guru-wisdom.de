@@ -1,6 +1,4 @@
 ---
-title: "The Discovery of Zero"
-subtitle: "The Origin of Nothingness"
 description: "Explore the fascinating history of zero and how it revolutionized mathematics and philosophy."
 tags: ["Mathematics", "Zero", "India", "Shunyata", "Emptiness", "Number system"]
 ---

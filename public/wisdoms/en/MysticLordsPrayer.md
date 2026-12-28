@@ -1,6 +1,4 @@
 ---
-title: "The Lord's Prayer"
-subtitle: "The cosmic architecture of an ancient mantra"
 description: "A synthesis of Semitic-Greek linguistic roots, Kabbalistic creation theology, mathematical-structural vector geometry, and non-dual architecture of consciousness."
 tags: ["Christianity", "Meditation", "Mantra", "Creation", "Love", "Zimtzum", "Tikkun Olam", "Epiousios", "Gethsemane", "Divine Passive"]
 ---

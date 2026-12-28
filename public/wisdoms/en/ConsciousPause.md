@@ -1,6 +1,4 @@
 ---
-title: "The art of conscious lingering"
-subtitle: "Practical guide to actively enjoying yourself at your desk"
 description: "A concrete handout for integrating micro-breaks, asanas, pranayama and targeted musical accompaniment into the solution-oriented workday."
 tags: ["Mindfulness", "Yoga", "Pranayama", "Ujjayi", "Classical music", "Focus"]
 ---

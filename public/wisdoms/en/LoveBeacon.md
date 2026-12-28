@@ -1,6 +1,4 @@
 ---
-title: "Birth from the Divine"
-subtitle: "The Lighthouse of Love"
 description: "A profound reflection on how pure love, as a cosmic magnet, guides divine consciousness into physical form."
 tags: ["yoga", "Love", "Rebirth", "lighthouse"]
 ---

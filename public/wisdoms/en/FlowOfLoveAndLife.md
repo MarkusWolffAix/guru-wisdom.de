@@ -1,6 +1,4 @@
 ---
-title: "Man is love"
-subtitle: "The Art of Free Flow"
 description: "A reflection on the fundamental principle of life: Why love must circulate and how the resolution of inner and outer blockages reveals our true nature."
 ---
 

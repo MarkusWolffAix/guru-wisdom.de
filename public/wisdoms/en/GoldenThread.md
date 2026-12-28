@@ -1,6 +1,4 @@
 ---
-title: "The golden roots"
-subtitle: "Preserving original knowledge in the age of automation"
 description: "A profound reflection on the preservation of traditional and natural knowledge in a highly technological world."
 tags: ["Earth", "psychology", "automation", "Craftsmanship", "Origin knowledge"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "Beyond the problem"
-subtitle: "When mindfulness becomes the bridge between the feminine and the masculine"
 description: "On the interplay between male curiosity and female love – and how true interest in silence creates a more mature connection."
 tags: ["Love", "Mindfulness", "Psychology", "Feminine principle", "Masculine principle", "Knowledge", "Presence"]
 ---

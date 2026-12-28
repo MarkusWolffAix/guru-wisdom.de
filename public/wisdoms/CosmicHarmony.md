@@ -1,9 +1,6 @@
 ---
-title: "Die Symmetrie des Himmels"
-subtitle: "Sonne und Mond im Tanz der Rhythmen"
 description: "Eine Reflexion über astronomische Phänomene und die tiefere mathematische Ordnung, die unsere Vorstellung von Zufall und Schöpfung berührt."
 date: 2026-11-14
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Mathematik", "Schöpfung", "KosmischeRhythmen", "GebundeneRotation"]
 categories: ["spirituality", "science"]
 ---

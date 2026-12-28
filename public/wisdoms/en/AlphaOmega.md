@@ -1,6 +1,4 @@
 ---
-title: "Alpha and Omega"
-subtitle: "The eternal cycle of beginning and end"
 description: "Understanding the concept of infinity and how Alpha and Omega shape our view of eternity."
 tags: ["Christianity", "Infinity", "Alpha", "Omega", "Cosmos", "Beginning and end"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "Ancient Mesopotamia"
-subtitle: "The story of Ur, Uruk and Eridu"
 description: "A comprehensive summary of the origins of civilization, the pioneering role of Eridu and Uruk, the water-dependent prosperity of Ur, and the connection to the biblical Garden of Eden."
 tags: ["Mesopotamia", "Ancient times", "Ur", "Uruk", "Eridu", "Sumerians", "Civilization"]
 ---

@@ -1,9 +1,6 @@
 ---
-title: "Hans und das Geheimnis des achten Buchstabens"
-subtitle: "Von Hannover durch den Harz bis an den Hamburger Hafen"
 description: "Die Geschichte von Hans aus Hannover, der mit seiner Harfe durch den Harz bis an den Hamburger Hafen reist, wo er gemeinsam mit seiner Schwester Grete im Licht der Sonne den wahren Einklang findet."
 date: 2026-12-16
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Klang", "Liebe", "Achtsamkeit", "Buchstabe H", "Harz", "Hans und Grete", "Hamburg"]
 categories: ["symbols", "love"]
 ---

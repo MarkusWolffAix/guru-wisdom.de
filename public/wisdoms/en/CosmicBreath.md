@@ -1,6 +1,4 @@
 ---
-title: "The Cosmic Eye"
-subtitle: "The breathing of creation through love and stardust"
 description: "A mystical-scientific exploration of black holes, spacetime curvature, and the universal power of love."
 tags: ["Love", "Creation", "Quantum physics", "Black hole", "Spatial curvature", "Stardust"]
 ---

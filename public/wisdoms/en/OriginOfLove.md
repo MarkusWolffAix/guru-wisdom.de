@@ -1,6 +1,4 @@
 ---
-title: "Origin of Being"
-subtitle: "The essence of love, Gaia, and abstraction"
 description: "A reflection on love as the universal ground of being, the earth (Gaia) as the womb of the spirit, and abstraction as a tool in dealing with life."
 tags: ["Love", "Gaia", "Creation", "abstraction", "Fractals"]
 ---

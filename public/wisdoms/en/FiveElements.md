@@ -1,6 +1,4 @@
 ---
-title: "The Philosophy of the Five Elements"
-subtitle: "From the breath to the universe"
 description: "Earth, water, fire, air and ether: How elements shape our health and consciousness."
 tags: ["OM", "Elements", "Nature", "Hinduism", "Panchamahabhuta", "Tattvas", "Ether"]
 ---

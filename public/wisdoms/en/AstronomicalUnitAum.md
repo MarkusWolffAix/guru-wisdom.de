@@ -1,6 +1,4 @@
 ---
-title: "The breadth of the scale"
-subtitle: "Between astronomical distance and the primal sound of silence"
 description: "A reflection on how the astronomical unit orders our cosmic measure of space, while the sound AUM touches the inner vastness of consciousness."
 tags: ["AUM", "OM", "Sound", "Creation", "Astronomical Unit", "Celestial mechanics", "Room dimensions", "Resonance"]
 ---

@@ -1,9 +1,6 @@
 ---
-title: "Das Göttliche als Uhr der Natur"
-subtitle: "Wenn der Logarithmus das lebendige Werden spiegelt"
 description: "Eine Reflexion über die Zahl e als natürliches Wachstum und Vergehen und den natürlichen Logarithmus als Spiegel der Natur, der aus ihr erwächst."
 date: 2026-12-02
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Mathematik", "Biologie", "Gaia", "Unendlichkeit", "Spiegelachse", "Wachstumsuhr", "Kohlenstoff14", "NatürlicherLogarithmus"]
 categories: ["philosophy", "science"]
 ---

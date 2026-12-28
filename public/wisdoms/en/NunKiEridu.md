@@ -1,6 +1,4 @@
 ---
-title: "NUN.KI"
-subtitle: "The descent of the divine order and the awakening of Eridu"
 description: "A metaphysical and conceptual analysis of the Sumerian archetypes, the city of Eridu, and the descent of consciousness."
 tags: ["Ancient times", "Mesopotamia", "Creation", "NUN.KI", "Descent", "Enki"]
 ---

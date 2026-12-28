@@ -1,9 +1,6 @@
 ---
-title: "Unsere kosmische Heimat"
-subtitle: "Eine Reise von der Erde bis in die Unendlichkeit des galaktischen Netzes"
 description: "Eine tiefe Reflexion über unseren Platz im Universum, vom winzigen Sonnensystem im Orionarm bis zur unvorstellbaren Weite des kosmischen Netzes."
 date: 2026-11-15
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Unendlichkeit", "Schöpfung", "Milchstraße", "Laniakea"]
 categories: ["home", "science"]
 ---

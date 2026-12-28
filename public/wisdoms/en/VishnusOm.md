@@ -1,6 +1,4 @@
 ---
-title: "🕉️ Vishnu and the Song of the Worlds"
-subtitle: "From alpha to eternal struggle"
 description: "How the sacred sound Om is associated with Vishnu for inner stability and meditation."
 tags: ["OM", "AUM", "Vishnu", "Mantra", "Sound", "Preserver", "Sound vibration"]
 ---

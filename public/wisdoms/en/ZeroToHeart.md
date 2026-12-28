@@ -1,6 +1,4 @@
 ---
-title: "Geometry of Love"
-subtitle: "From zero to heart"
 description: "A philosophical, mathematical and geometric consideration of how the universal symbol of the heart arises from a cut out of the void of zero."
 tags: ["Zero", "Love", "Mathematics", "Creation", "Empty quantity", "Change of perspective"]
 ---

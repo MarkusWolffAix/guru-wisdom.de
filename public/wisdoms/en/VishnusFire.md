@@ -1,6 +1,4 @@
 ---
-title: "🕉️ Vishnu and the Spark of Enlightenment"
-subtitle: "From ticking time to liberating breath"
 description: "Discover Vishnu's role as preserver and how his spiritual fire protects us."
 tags: ["Vishnu", "Fire", "Hinduism", "Protection", "Conservation"]
 ---

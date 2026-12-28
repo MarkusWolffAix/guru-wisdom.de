@@ -1,6 +1,4 @@
 ---
-title: "The divine as the clock of nature"
-subtitle: "When the logarithm reflects the living process of becoming"
 description: "A reflection on the number e as natural growth and decay, and the natural logarithm as a mirror of nature that grows out of it."
 tags: ["Mathematics", "Biology", "Gaia", "Infinity", "Mirror axis", "Growth clock", "Carbon14", "Natural logarithm"]
 ---

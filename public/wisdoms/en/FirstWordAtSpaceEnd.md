@@ -1,6 +1,4 @@
 ---
-title: "The first word at the end of the room"
-subtitle: "When the ending of space and room touches the origin"
 description: "A profound reflection on how the end of the words Raum and Room in AUM and OM simultaneously reveals the first word of creation, thus closing the circle of beginning and end."
 tags: ["Yoga", "Mantra", "AUM", "OM", "Sound", "Creation", "Nada Brahma", "Akash"]
 ---

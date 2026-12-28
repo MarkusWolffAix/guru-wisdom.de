@@ -1,9 +1,6 @@
 ---
-title: "Wasser und Widerstand"
-subtitle: "Die Metamorphose der Lebensenergie"
 description: "Wie formlose Energie durch Struktur und Widerstand zu ihrer wahren Kraft findet."
 date: 2026-07-25
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Elemente", "Psychologie", "Hingabe", "Transformation", "Ozeanwelle"]
 categories: ["spirituality", "science"]
 ---

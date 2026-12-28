@@ -1,9 +1,6 @@
 ---
-title: "Die kleine Sonne und ihre große Himmelsuhr"
-subtitle: "Wie der gekippte Uranus zum Zifferblatt des Kosmos wurde"
 description: "Eine poetische Kindergeschichte über die junge Sonne, die sich der Zeit bewusst wird und den siebten Planeten Uranus sanft zur Seite kippt, um dessen schwingenden Epsilon-Ring als kosmisches Zifferblatt zu lesen."
 date: 2026-11-26
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Schöpfung", "Unendlichkeit", "Uranus", "Epsilon-Ring", "Kindergeschichte", "Schäfermonde"]
 categories: ["spirituality", "science"]
 ---

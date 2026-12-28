@@ -1,9 +1,6 @@
 ---
-title: "Uluru Ayers Rock"
-subtitle: "Ein Monument der radikalen Empathie"
 description: "Eine umfassende Erkenntnissammlung, die geologische Fakten mit der radikalen Empathie der Anangu-Kultur und der spirituellen Verbundenheit verknüpft."
 date: 2026-04-16
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Erde", "Orte", "Mythen", "Uluru", "Tjukurpa", "Mala", "Traumzeit"]
 categories: ["science", "history"]
 ---

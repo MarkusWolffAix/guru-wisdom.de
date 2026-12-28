@@ -1,6 +1,4 @@
 ---
-title: "The Matrix and Asato Ma"
-subtitle: "The path from illusion to truth"
 description: "Parallels between the modern matrix concept and the ancient Vedic mantra Asato Ma."
 tags: ["Mantra", "Hinduism", "Psychology", "Asato Ma", "Illusion", "Truth"]
 ---

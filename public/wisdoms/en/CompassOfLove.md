@@ -1,6 +1,4 @@
 ---
-title: "The Gate of Consciousness"
-subtitle: "The energetic compass of birth"
 description: "A profound examination of the child's fontanelles as a biological miracle and energetic portal for the incarnation of consciousness through parental love."
 tags: ["Love", "biology", "infinity", "fontanelle", "Mandorla", "Energy flow"]
 ---

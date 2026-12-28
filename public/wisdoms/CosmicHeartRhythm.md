@@ -1,9 +1,6 @@
 ---
-title: "Der Rhythmus des Herzens"
-subtitle: "Wie wir die Zeit der Erde empathisch wahrnehmen"
 description: "Eine Reflexion darüber, wie unser Herzschlag als innere Uhr dient und uns in empathischer Resonanz mit den natürlichen Zyklen der Welt verbindet."
 date: 2026-11-13
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Gaia", "Biologie", "Liebe", "Achtsamkeit", "Taktgeber", "Innere Uhr", "Erdzeit"]
 categories: ["body-mind", "spirituality"]
 ---

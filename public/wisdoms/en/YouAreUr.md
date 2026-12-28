@@ -1,6 +1,5 @@
 ---
 title: "You Are or Short UR"
-subtitle: "The bridge between silence and sound"
 description: "Considering the chat abbreviation UR as a symbol of modern simplicity and spiritual presence."
 tags: ["Language", "philosophy", "Mindfulness", "Language change", "identity"]
 ---

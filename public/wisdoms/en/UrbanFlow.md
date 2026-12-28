@@ -1,6 +1,4 @@
 ---
-title: "The city river"
-subtitle: "Downpipes as vessels of transition"
 description: "A practical and in-depth plan to improve the urban water ecosystem through unsealing and the transformation of downpipe elements into lifelines."
 tags: ["Elements", "Biology", "Downpipe", "Sponge city", "Rain garden"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The Alchemy of Bluestones"
-subtitle: "Between fire and water"
 description: "A philosophical journey from the cosmic rings at Stonehenge to the primeval seas of Aachen – and what they teach us about transformation and rootedness."
 tags: ["Aachen", "Water", "Fire", "elements", "Stonehenge", "Bluestone", "duality"]
 ---

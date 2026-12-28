@@ -1,9 +1,6 @@
 ---
-title: "Ur und seine chronischen vokalen Tics"
-subtitle: "Die Unruh als Herz der gemessenen Zeit und der Weg aus der Wiederholung"
 description: "Eine verständliche, spielerisch-philosophische Betrachtung über Ur als die in Form gebrachte Zeit selbst, die Doppeldeutigkeit von Chronos, Tic und Unruh sowie die Heilung unbewusster Wiederholungen durch attraktive Gegenangebote."
 date: 2026-11-26
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Antike", "Null", "Klang", "Achtsamkeit", "Unruh", "Chronos", "Chronische Tics", "Gegenangebot"]
 categories: ["philosophy", "healing"]
 ---

@@ -1,9 +1,6 @@
 ---
-title: "Die Thomasnacht"
-subtitle: "Orakelnacht, Wintersonnenwende und das stille Wissen der Liebe"
 description: "In der längsten Nacht des Jahres verbinden sich alte Alpen-Orakel, der ungläubige Apostel Thomas und die zeitlose Liebesbotschaft des Thomasevangeliums zu einer tiefen Schwellenerfahrung."
 date: 2026-12-20
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Christentum", "Liebe", "Thomasnacht", "Wintersonnenwende", "Thomasevangelium", "Rauhnächte"]
 categories: ["history", "spirituality"]
 ---

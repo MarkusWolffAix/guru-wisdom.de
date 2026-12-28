@@ -1,6 +1,4 @@
 ---
-title: "The Om symbol"
-subtitle: "A journey through consciousness"
 description: "Deciphering the curves and points of the sacred Om symbol and its Turiya meaning."
 tags: ["Symbols", "Hinduism", "yoga", "symbolism", "Sacred Geometry"]
 ---

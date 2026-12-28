@@ -1,6 +1,4 @@
 ---
-title: "Our Cosmic Home"
-subtitle: "A Journey from Earth to the Infinity of the Galactic Web"
 description: "A profound reflection on our place in the universe, from the tiny solar system in the Orion Arm to the unimaginable vastness of the cosmic web."
 tags: ["Infinity", "Creation", "Milky Way", "Laniakea"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "Pentecost and the primal fear"
-subtitle: "Humanity as the mother of the world"
 description: "A profound exploration of the Pentecostal mystery as a path out of inner isolation towards a universal, fearless empathy."
 tags: ["Christianity", "Fire", "Pneuma", "empathy", "primal fear", "isolation"]
 ---

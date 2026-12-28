@@ -1,6 +1,4 @@
 ---
-title: "The inner gallery of our lives"
-subtitle: "From curator to gardener of consciousness"
 description: "A comprehensive collection of insights into the cultivation of inner images, the art of acceptance and letting go, and the vision of a collective gallery."
 tags: ["Psychology", "Mindfulness", "Curator", "Inner Garden", "Acceptance"]
 ---

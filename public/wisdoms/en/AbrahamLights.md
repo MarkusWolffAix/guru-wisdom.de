@@ -1,6 +1,4 @@
 ---
-title: "The light in the story of Abraham (Ibrahim)"
-subtitle: "Enlightenment on the spiritual path"
 description: "A deep insight into the mystical aspects and inner enlightenment in the tradition of Abraham."
 tags: ["Abraham", "Light", "Creation", "Mysticism", "Enlightenment", "Revelation"]
 ---

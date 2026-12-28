@@ -1,6 +1,4 @@
 ---
-title: "The art of speaking"
-subtitle: "From silent suffering to healing vulnerability"
 description: "A reflection on the courage to transform unspoken conflicts into gentle invitations to connection and to approach the world softly."
 tags: ["Love", "Environment", "resonance", "Micro-boundaries", "Relationship space"]
 ---

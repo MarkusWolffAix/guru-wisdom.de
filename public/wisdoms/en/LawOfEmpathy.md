@@ -1,6 +1,4 @@
 ---
-title: "The highest intelligence"
-subtitle: "Empathy as a universal law"
 description: "A reflection on empathy as the foundation of the universe, overcoming the ego, and returning to intuition as the highest guide."
 tags: ["Love", "Science", "intuition", "Albert Einstein", "devotion"]
 ---

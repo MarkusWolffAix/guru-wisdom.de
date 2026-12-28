@@ -1,9 +1,6 @@
 ---
-title: "Rückzug der Gezeiten"
-subtitle: "Mesopotamiens Weg vom Meer ins Binnenland"
 description: "Die historische, mythologische und geografische Entwicklung der mesopotamischen Metropolen von den Küstenstädten bis zur Binnenmetropole Babylon."
 date: 2026-04-07
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Mesopotamien", "Erde", "Verlandung", "Geografie"]
 categories: ["history", "science"]
 ---

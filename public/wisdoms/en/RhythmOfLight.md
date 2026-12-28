@@ -1,6 +1,4 @@
 ---
-title: "The Rhythm of Light"
-subtitle: "A Journey Through the Day and Our Energy Centers"
 description: "An essayistic consideration of the physical Rayleigh scattering at sunrise and sunset and its harmonic parallels to the chakra system."
 tags: ["Light", "Physics", "Spirituality", "Rayleigh scattering", "Daily rhythm", "Color spectrum"]
 ---

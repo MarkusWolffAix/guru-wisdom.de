@@ -1,6 +1,4 @@
 ---
-title: "The Hidden Clockwork at the Edge of the Solar System"
-subtitle: "How Uranus' Epsilon Ring Ticks as a Balance Wheel for the Sun"
 description: "Deep in the outer solar system, Uranus' eccentric Epsilon ring, together with two shepherd moons, forms a precision-engineered clockwork mechanism whose dial opens frontally to the sun every 84 years."
 tags: ["Infinity", "Creation", "Mathematics", "Uranus", "Epsilon ring", "Celestial mechanics", "Shepherd Moons"]
 ---

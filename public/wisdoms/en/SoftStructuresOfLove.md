@@ -1,6 +1,4 @@
 ---
-title: "Soft structures of love"
-subtitle: "Why true strength grows from empathy and mindfulness"
 description: "On the paradox of hard walls in times of social exclusion and the quiet power of empathy, flowing love and lived mindfulness."
 tags: ["Love", "Mindfulness", "Soft structures", "Empathy", "Resonance", "Demarcation"]
 ---

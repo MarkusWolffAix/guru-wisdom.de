@@ -1,6 +1,4 @@
 ---
-title: "The leap into the unknown"
-subtitle: "Courage to be vulnerable in love"
 description: "A reflection on the risk of love, relinquishing control, and the courage to let go."
 tags: ["Love", "psychology", "courage", "vulnerability", "Comfort zone"]
 ---

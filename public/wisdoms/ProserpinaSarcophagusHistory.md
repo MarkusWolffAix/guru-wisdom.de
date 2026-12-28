@@ -1,9 +1,6 @@
 ---
-title: "Proserpina-Sarkophag"
-subtitle: "Mythos, christliche Umdeutung und Karl der Große"
 description: "Eine ausführliche Betrachtung des antiken Proserpina-Mythos, seiner biblischen Analogien und der historischen Wiederverwendung des römischen Sarkophags im Aachener Dom."
 date: 2026-04-09
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Aachen", "Antike", "Historie", "Proserpina", "Sarkophag", "Spolien"]
 categories: ["history", "home"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The Legend of Saint Martin"
-subtitle: "A Life of Charity and Compassion"
 description: "The historical and legendary tale of Martin of Tours, who shared his cloak with a freezing beggar."
 tags: ["Christianity", "Love", "Saint Martin", "Mantle division"]
 ---

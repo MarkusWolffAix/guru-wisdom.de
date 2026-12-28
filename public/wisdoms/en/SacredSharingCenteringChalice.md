@@ -1,6 +1,4 @@
 ---
-title: "The common chalice"
-subtitle: "On the end of division and the power of the center"
 description: "A philosophical and cultural-historical examination of the transformation of communal rituals, the myth of the Grail, stone vessels of antiquity, and the healing return to the shared center."
 tags: ["Love", "Christianity", "Ancient times", "Holy Grail", "Maternal creative power", "Halacha"]
 ---

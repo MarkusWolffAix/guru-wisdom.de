@@ -1,6 +1,4 @@
 ---
-title: "The Nature of Zero"
-subtitle: "Emptiness as the source of all creation"
 description: "Why nothingness is not empty, but as a sentient being carries within it the unmanifested potential for all possibilities."
 tags: ["Mathematics", "Zero", "Creation", "Ohm", "Potentiality", "Manifestation"]
 ---

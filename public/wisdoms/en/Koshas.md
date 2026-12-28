@@ -1,6 +1,4 @@
 ---
-title: "The five Koshas and the three bodies"
-subtitle: "A journey to the inner light"
 description: "A profound exploration of the Pancha Kosha philosophy, the three Shariras (bodies), and the journey through the five sheaths to the true self."
 tags: ["Hinduism", "Yoga", "Meditation", "Atman", "Onion skin principle", "Self-knowledge", "Sharira"]
 ---

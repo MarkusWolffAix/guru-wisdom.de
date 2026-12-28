@@ -1,6 +1,4 @@
 ---
-title: "Fractal worlds"
-subtitle: "Recognizing the great in the small"
 description: "How fractal geometry reflects the patterns of nature and teaches us universal connection."
 tags: ["Mathematics", "Fractals", "Infinity", "Recursion", "Self-similarity"]
 ---

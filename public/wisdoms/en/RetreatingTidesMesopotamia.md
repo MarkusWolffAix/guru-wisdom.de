@@ -1,6 +1,4 @@
 ---
-title: "Receding tides"
-subtitle: "Mesopotamia's path from the sea to the inland"
 description: "The historical, mythological and geographical development of the Mesopotamian metropolises from the coastal cities to the inland metropolis of Babylon."
 tags: ["Mesopotamia", "Earth", "Siltation", "Geography"]
 ---

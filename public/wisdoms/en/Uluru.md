@@ -1,6 +1,4 @@
 ---
-title: "Uluru Ayers Rock"
-subtitle: "A monument to radical empathy"
 description: "A comprehensive collection of knowledge that links geological facts with the radical empathy of the Anangu culture and spiritual connection."
 tags: ["Earth", "Places", "Myths", "Uluru", "Tjukurpa", "Mala", "Dreamtime"]
 ---

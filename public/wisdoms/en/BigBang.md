@@ -1,6 +1,4 @@
 ---
-title: "Cosmic Creation"
-subtitle: "The myth of the golden Big Bang and the ether"
 description: "A comprehensive summary of the spiritual creation story surrounding the golden Big Bang, the ether, the divine family, and the ensoulment of man."
 tags: ["OM", "Quantum physics", "Creation", "Big Bang", "Prana", "ether", "cosmology"]
 ---

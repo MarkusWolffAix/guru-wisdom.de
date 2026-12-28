@@ -1,6 +1,4 @@
 ---
-title: "Piazza San Giovanni"
-subtitle: "Through the echoes of time to an inner new beginning"
 description: "A reflection on the Piazza San Giovanni in Oneglia, where the historical echo of an old mural meets the spiritual call of John and the rough sounds of Paolo Nutini."
 tags: ["Christianity", "Aachen", "Elements", "Oneglia", "Mural", "Paolo Nutini", "Revelation"]
 ---

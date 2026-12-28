@@ -1,5 +1,4 @@
 ---
-title: "Soil care and regeneration"
 subtitle: "An analysis"
 description: "Summary of the best methods for topsoil management and regenerative agriculture to combat desertification."
 tags: ["Earth", "Biology", "Topsoil", "Desertification", "Agroforestry"]

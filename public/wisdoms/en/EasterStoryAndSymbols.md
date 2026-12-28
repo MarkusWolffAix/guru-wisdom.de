@@ -1,6 +1,4 @@
 ---
-title: "Easter"
-subtitle: "History, origin and symbols"
 description: "A comprehensive summary of the biblical Easter story, the origin of the word Easter, and the meaning of gravestone, Easter egg, and Easter bunny."
 tags: ["Christianity", "Symbols", "Easter", "Gravestone", "Easter egg", "Easter Bunny"]
 ---

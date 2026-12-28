@@ -1,6 +1,4 @@
 ---
-title: "Ave Maria"
-subtitle: "The healing power of kind words"
 description: "An essayistic reflection on the Ave Maria, the comforting power of childhood memories, and the profound human meaning of the word 'blessed'."
 tags: ["Mary", "Christianity", "Sound", "Ave Maria", "Blessedness", "Art history"]
 ---

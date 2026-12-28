@@ -1,9 +1,6 @@
 ---
-title: "Venus und der Morgenstern"
-subtitle: "Wenn die Göttin der Liebe auf das Licht von Bethlehem trifft"
 description: "Eine Reise durch Astronomie, römische Mythologie und die Weihnachtsgeschichte, in der Venus und Jesus dasselbe strahlende Symbol teilen."
 date: 2026-12-24
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Christentum", "Antike", "Liebe", "Venus", "Morgenstern", "Stern von Bethlehem", "Heilige Drei Könige"]
 categories: ["symbols", "spirituality"]
 ---

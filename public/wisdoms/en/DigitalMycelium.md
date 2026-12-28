@@ -1,6 +1,4 @@
 ---
-title: "Architecture by guru-wisdom.de"
-subtitle: "The image of the natural mycelia"
 description: "A reflection on the universal nature of networks, from fungal mycelia in the forest to highly available server infrastructure as a digital fall net."
 tags: ["biology", "Creation", "Network architecture", "Mycelium", "Statelessness"]
 ---

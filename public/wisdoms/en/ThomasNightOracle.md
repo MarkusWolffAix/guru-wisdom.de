@@ -1,6 +1,4 @@
 ---
-title: "The St. Thomas Night"
-subtitle: "Oracle Night, Winter Solstice, and the Silent Knowledge of Love"
 description: "On the longest night of the year, ancient Alpine oracles, the doubting Apostle Thomas, and the timeless message of love in the Gospel of Thomas combine to create a profound threshold experience."
 tags: ["Christianity", "Love", "Thomas Night", "Winter solstice", "Gospel of Thomas", "The Twelve Days of Christmas"]
 ---

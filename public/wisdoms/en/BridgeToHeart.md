@@ -1,6 +1,4 @@
 ---
-title: "The bridge to the heart"
-subtitle: "How we can reconcile mind and emotion"
 description: "Practical ways to bridge the gap between rational thinking and deep wisdom of the heart."
 tags: ["Love", "psychology", "Heart-mind coherence", "Emotions"]
 ---

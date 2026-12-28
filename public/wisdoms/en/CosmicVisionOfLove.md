@@ -1,6 +1,4 @@
 ---
-title: "The cosmic vision"
-subtitle: "Everything originates from love."
 description: "A profound reflection on the interconnectedness of all things, divine collectives, and the principle of cosmic empathy."
 tags: ["Love", "infinity", "Cosmic Vision", "empathy"]
 ---

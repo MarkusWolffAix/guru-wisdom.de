@@ -1,6 +1,4 @@
 ---
-title: "The Wave of Life"
-subtitle: "The complete yogic breathing and vital capacity"
 description: "A profound journey through the three breathing spaces of yoga, the precise physiology of vital capacity, and the unfolding of our full life energy."
 tags: ["yoga", "Mindfulness", "biology", "Vital capacity", "clavicular breathing", "Breathing spaces", "Diaphragmatic breathing"]
 ---

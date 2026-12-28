@@ -1,9 +1,6 @@
 ---
-title: "Der Vata-Pitta Masterplan"
-subtitle: "Doshas im Gleichgewicht halten"
 description: "Ein vollumfängliches, ungekürztes Ayurveda-Dossier zur Harmonisierung der Doshas Vata und Pitta durch verifizierte Ernährung, tägliche Routinen und energetische Werkzeuge."
 date: 2026-03-27
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Ayurveda", "Biologie", "Heilung", "Vata", "Pitta", "Doshas"]
 categories: ["healing", "science"]
 ---

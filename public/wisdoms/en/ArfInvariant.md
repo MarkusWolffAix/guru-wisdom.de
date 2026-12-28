@@ -1,6 +1,4 @@
 ---
-title: "The Arf invariant"
-subtitle: "Mathematics as a reflection of cosmic order"
 description: "How complex mathematical topology helps us understand the deeper structures of the universe."
 tags: ["Mathematics", "Topology", "Invariant", "Order"]
 ---

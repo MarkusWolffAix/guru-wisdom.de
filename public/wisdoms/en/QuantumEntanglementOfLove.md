@@ -1,6 +1,4 @@
 ---
-title: "Spooky action at a distance or the bond of love"
-subtitle: "What quantum entanglement teaches us about our deepest connection"
 description: "A philosophical, physical and mathematical examination of quantum entanglement: Why Einstein's 'spooky action at a distance' is not an uncanny mechanism, but the echo of a fundamental unity in which we are string and resonator for each other."
 tags: ["Connection", "Love", "Consciousness", "Quantum physics", "Quantum entanglement", "Albert Einstein", "Panpsychism", "Advaita", "Resonance"]
 ---

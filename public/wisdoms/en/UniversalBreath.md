@@ -1,6 +1,4 @@
 ---
-title: "Universal breathing"
-subtitle: "A master plan to heal the Earth"
 description: "An essayistic synthesis of ecological regeneration, the wisdom of ancient civilizations, and the formative consciousness space of Ma."
 tags: ["Biology", "Love", "Mesopotamia", "Principle Ma", "Tree Time", "Biotic pump"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The Cosmic Order"
-subtitle: "The interplay of Brahma and Shakti"
 description: "A profound philosophical reflection on the universal law of consciousness and energy, structure and flow, personified by Brahma and Shakti."
 tags: ["Hinduism", "Creation", "Deities", "Vedanta", "Tantra", "consciousness", "energy"]
 ---

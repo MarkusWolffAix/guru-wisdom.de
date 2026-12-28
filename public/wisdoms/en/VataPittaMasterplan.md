@@ -1,6 +1,4 @@
 ---
-title: "The Vata-Pitta Masterplan"
-subtitle: "Keeping the doshas in balance"
 description: "A comprehensive, unabridged Ayurveda dossier on harmonizing the doshas Vata and Pitta through verified nutrition, daily routines and energetic tools."
 tags: ["Ayurveda", "Biology", "Cure", "Vata", "Pitta", "Doshas"]
 ---

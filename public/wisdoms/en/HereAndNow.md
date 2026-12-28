@@ -1,6 +1,4 @@
 ---
-title: "The here and now"
-subtitle: "The transformative power of the present"
 description: "Why staying in the present moment is the only key to true inner peace."
 tags: ["Mindfulness", "Meditation", "Present", "Flow of Time", "Grounding"]
 ---

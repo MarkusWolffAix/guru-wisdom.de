@@ -1,6 +1,4 @@
 ---
-title: "Proserpina sarcophagus"
-subtitle: "Myth, Christian reinterpretation, and Charlemagne"
 description: "A detailed examination of the ancient Proserpina myth, its biblical analogies and the historical reuse of the Roman sarcophagus in Aachen Cathedral."
 tags: ["Aachen", "Ancient times", "History", "Proserpina", "Sarcophagus", "Spolia"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The Cosmic Web of Love"
-subtitle: "Emotion and Reason in Harmonious Harmony"
 description: "The universe can be understood as a breathing web in which fleeting information flows through sentient beings. Logic serves as a protective anchor to share these felt insights without distortion."
 tags: ["Love", "Mathematics", "Information flow", "Sense of quantity"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The breath of OM"
-subtitle: "On harmony, leadership, and the network of trust"
 description: "A reflection on the interplay of empathetic listening and formative leadership, which weaves an organic network of trust."
 tags: ["OM", "yoga", "Love", "guide", "Trust network", "Inhale", "Exhale"]
 ---

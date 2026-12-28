@@ -1,6 +1,4 @@
 ---
-title: "Venus and the Morning Star"
-subtitle: "When the goddess of love meets the light of Bethlehem"
 description: "A journey through astronomy, Roman mythology, and the Christmas story, in which Venus and Jesus share the same radiant symbol."
 tags: ["Christianity", "Ancient times", "Love", "Venus", "Morning Star", "Star of Bethlehem", "Holy Three Kings"]
 ---

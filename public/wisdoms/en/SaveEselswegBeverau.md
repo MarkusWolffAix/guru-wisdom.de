@@ -1,6 +1,4 @@
 ---
-title: "The breath of the city"
-subtitle: "Why the protection of the Beverau and the Donkey Trail goes beyond climate."
 description: "A profound examination of the planned barracks expansion in Aachen's Beverau district, the quiet lifeline of the Eselsweg (Donkey Path), and the question of what true security means for a city and its people."
 tags: ["Aachen", "Elements", "Mindfulness", "Beverau", "Donkey Trail", "Urban climate", "Hometown"]
 ---

@@ -1,9 +1,6 @@
 ---
-title: "Das kosmische Netz der Liebe"
-subtitle: "Gefühl und Verstand im harmonischen Einklang"
 description: "Das Universum lässt sich als ein atmendes Netz begreifen, in dem flüchtige Informationen durch fühlende Wesen fließen. Um diese gefühlten Einsichten unverfälscht zu teilen, dient die Logik als schützender Anker."
 date: 2026-11-17
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Liebe", "Mathematik", "Informationsfluss", "Mengengefühl"]
 categories: ["love", "philosophy"]
 ---

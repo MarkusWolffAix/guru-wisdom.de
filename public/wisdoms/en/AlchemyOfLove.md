@@ -1,6 +1,4 @@
 ---
-title: "The Architecture of Consciousness"
-subtitle: "Atman, Ego and the Alchemy of Love"
 description: "An essayistic reflection on the Atman as pure consciousness, the ego as its abstraction, and love as the universal source of all being."
 tags: ["Love", "Psychology", "Mindfulness", "Atman", "Ego", "Empathy", "Merger"]
 ---

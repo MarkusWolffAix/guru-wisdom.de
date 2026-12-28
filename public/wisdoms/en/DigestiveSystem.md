@@ -1,6 +1,4 @@
 ---
-title: "Our digestive system"
-subtitle: "Agni and the Fire of Life"
 description: "Ayurvedic insights into digestion and how a strong digestive fire transforms your health."
 tags: ["Biology", "Cure", "Ayurveda", "Digestion", "Agni", "Metabolism"]
 ---

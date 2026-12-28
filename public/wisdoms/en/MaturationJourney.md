@@ -1,6 +1,4 @@
 ---
-title: "The path to adulthood"
-subtitle: "Responsibility, inner reconciliation, and care for oneself and others"
 description: "An essayistic reflection on growing up as an inner maturation process that includes accepting one's own childhood, taking responsibility, and caring for oneself and others."
 tags: ["psychology", "Mindfulness", "Responsibility", "Self-care"]
 ---

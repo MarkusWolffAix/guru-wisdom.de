@@ -1,6 +1,4 @@
 ---
-title: "The Tuba Tree"
-subtitle: "A reflection on paradise in Islam"
 description: "A consideration of the Islamic paradise (Jannah) beyond material concepts, leading to a deep spiritual level of cosmic peace and inner unity."
 tags: ["Sufism", "Jannah", "Tuba tree", "Salam", "mysticism", "Peace"]
 ---

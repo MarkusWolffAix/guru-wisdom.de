@@ -1,6 +1,4 @@
 ---
-title: "The Little Sun and Her Big Celestial Clock"
-subtitle: "How Tilted Uranus Became the Clock Face of the Cosmos"
 description: "A poetic children's story about the young sun becoming aware of time and gently tilting the seventh planet Uranus to the side in order to read its oscillating epsilon ring as a cosmic clock face."
 tags: ["Creation", "Infinity", "Uranus", "Epsilon ring", "Children's story", "Shepherd Moons"]
 ---

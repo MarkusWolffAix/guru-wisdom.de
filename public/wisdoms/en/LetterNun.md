@@ -1,6 +1,4 @@
 ---
-title: "The Echo of Nun"
-subtitle: "From ocean and princes to pure lineage"
 description: "How our everyday letter was forged from the mythological concept of the infinite primordial waters and the Sumerian cuneiform script."
 tags: ["Ancient times", "Mesopotamia", "Proto-Sinaitic", "Hieroglyphs"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The universal language of numbers"
-subtitle: "A colorful alphabet of love"
 description: "A reflection on the transformation of rigid, burdensome everyday numbers into a colorful, singable alphabet of love, interwoven with historical traditions."
 tags: ["Love", "Mathematics", "Sound", "Synesthesia", "Problem numbers", "Solresol"]
 ---

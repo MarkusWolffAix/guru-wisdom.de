@@ -1,6 +1,4 @@
 ---
-title: "The blue heart"
-subtitle: "The Alchemy of Fire and Water"
 description: "A profound reflection on the candle flame as a mirror of human transformation and the secret kinship of opposites."
 tags: ["Fire", "Elements", "Science", "Chemiluminescence", "Compression theory", "Resolution"]
 ---

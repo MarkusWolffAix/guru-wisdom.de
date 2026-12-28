@@ -1,6 +1,4 @@
 ---
-title: "Ayia Napa"
-subtitle: "History and legends of a holiday paradise"
 description: "A story based on Venetian and Byzantine legends of Ayia Napa in Cyprus."
 tags: ["Ancient times", "Places", "Cyprus", "Ayia Napa", "Sea myths"]
 ---

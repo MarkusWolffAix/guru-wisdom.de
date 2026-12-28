@@ -1,6 +1,4 @@
 ---
-title: "The Art of Understanding"
-subtitle: "Bridges across the ocean of abstraction"
 description: "How we can make complex thoughts tangible through concrete examples, permissive language and systematic breaking down, and dissolve mental blocks."
 tags: ["psychology", "Mindfulness", "abstraction", "Divide and Conquer", "Mental blocks"]
 ---

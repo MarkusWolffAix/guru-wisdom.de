@@ -1,6 +1,4 @@
 ---
-title: "From invisible seed to deep blue"
-subtitle: "The Transformation of Indigo"
 description: "A consideration of the botany, chemistry and history of indigo as a metaphor for transformation, healing and social change."
 tags: ["India", "Biology", "Indigo", "Satyagraha", "Alchemy"]
 ---

@@ -1,6 +1,4 @@
 ---
-title: "The breathing day"
-subtitle: "From awakening to beauty and returning to oneness"
 description: "A reflection on the daily routine as a conscious act of creation, the loving transformation of impressions, and the peaceful return to Earth."
 tags: ["Mindfulness", "Love", "Creation", "transformation", "Connection to nature", "Internal Care"]
 ---

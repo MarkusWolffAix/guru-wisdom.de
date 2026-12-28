@@ -1,9 +1,6 @@
 ---
-title: "Klang, Farbe und die sieben Chakren"
-subtitle: "Eine harmonische Tonleiter von dunkler Erde bis ins Licht"
 description: "Wie sich akustische Töne, Farbtöne und die sieben Chakren über acht Oktaven hinweg zu einem stimmigen inneren Klang- und Farbraum verbinden lassen."
 date: 2026-12-16
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Klang", "Elemente", "Yoga", "Achtsamkeit", "Oktaven", "Farbtonleiter", "Chakren", "Stimmumfang"]
 categories: ["spirituality", "body-mind"]
 ---

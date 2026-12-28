@@ -1,6 +1,4 @@
 ---
-title: "The Rhythm of the Heart"
-subtitle: "How We Empathically Perceive Earth's Time"
 description: "A reflection on how our heartbeat serves as an internal clock, connecting us in empathic resonance with the natural cycles of the world."
 tags: ["Gaia", "Biology", "Love", "Mindfulness", "Clock generator", "Internal clock", "Earth's history"]
 ---

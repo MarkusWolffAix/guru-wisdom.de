@@ -1,6 +1,4 @@
 ---
-title: "The Epic of Gilgamesh"
-subtitle: "The eternal quest for immortality"
 description: "Timeless lessons about friendship, loss, and the meaning of life from the oldest history."
 tags: ["Mesopotamia", "Ancient times", "Uruk", "Immortality", "Flood"]
 ---

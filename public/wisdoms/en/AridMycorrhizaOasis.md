@@ -1,6 +1,4 @@
 ---
-title: "The Wood Wide Web of the desert"
-subtitle: "The art of ecological mycorrhizal cultivation"
 description: "A journey into the Earth's hidden networks: How we can transform the driest soils into vibrant oases through patience and natural barriers."
 tags: ["Biology", "Elements", "Trap culture", "Ollas", "Permaculture"]
 ---

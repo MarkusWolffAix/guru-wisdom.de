@@ -1,6 +1,4 @@
 ---
-title: "The origin of being"
-subtitle: "How the child experiences the world before abstraction"
 description: "A reflection on the original, undivided state of being, before the human mind begins to divide the world into quantities and abstract concepts."
 tags: ["Love", "origin", "Mother Earth", "abstraction"]
 ---

@@ -1,9 +1,6 @@
 ---
-title: "Der Mensch ist Liebe"
-subtitle: "Die Kunst des freien Flusses"
 description: "Eine Reflexion über das Grundprinzip des Lebens: Warum Liebe zirkulieren muss und wie die Auflösung von Blockaden im Innen und Außen unsere eigentliche Natur offenbart."
 date: 2026-11-10
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Liebe", "Biologie", "Achtsamkeit", "Fluss", "Blockaden", "Lebensenergie"]
 categories: ["love", "body-mind"]
 ---

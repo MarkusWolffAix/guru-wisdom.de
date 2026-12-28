@@ -1,9 +1,6 @@
 ---
-title: "Die Weite des Maßstabs"
-subtitle: "Zwischen astronomischer Distanz und dem Urklang der Stille"
 description: "Eine Betrachtung darüber, wie die astronomische Einheit unser kosmisches Raummaß ordnet, während der Klang AUM die innere Weite des Bewusstseins berührt."
 date: 2026-11-29
-author: "Markus Wolff guru-wisdom.de"
 tags: ["AUM", "OM", "Klang", "Schöpfung", "Astronomische Einheit", "Himmelsmechanik", "Raummaß", "Resonanz"]
 categories: ["symbols", "science"]
 ---
