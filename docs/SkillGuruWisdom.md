@@ -25,7 +25,7 @@ Erstelle eine ausführliche Version unseres Gesprächs im Essay-Stil. Dieser Tex
   - **Einschränkungen:**
       - Vermeide IT-Begriffe als Metaphern, es sei denn, das Kernthema hat explizit mit IT zu tun.
       - Füge keine externen Weblinks in den Text ein.
-  - **Ausgabeformat:**  Gib das Dokument als Inline-Text direkt im Chat aus. Die Markdown Syntax muss im Chat sichtbar sein.  Packe NICHT die gesamte Ausgabe in einen Markdown-Code-Block (```). Beginne direkt mit dem reinen YAML --- Block..., unmittelbar gefolgt von den Überschriften (`#` und `##`), dem Essay-Text und dem Lyrik-Block am Ende. 
+  - **Ausgabeformat:**  Gib das Dokument als Inline-Text direkt im Chat aus. Die Markdown Syntax muss im Chat sichtbar sein.  Packe NICHT die gesamte Ausgabe in einen Markdown-Code-Block (```). Beginne direkt mit dem reinen YAML --- Block..., unmittelbar gefolgt von den Überschriften (`#` und `##`) und dem Essay-Text. Füge KEINE Liedtexte, Gedichte oder Lyrik-Abschnitte hinzu; das Dokument endet mit dem Essay.
 
 #### `/links` (URL-Generierung)
 
@@ -71,16 +71,12 @@ Führe eine vollständige Archivierungssequenz in genau dieser Reihenfolge aus:
           - Wissenschaft: Biologie, Mathematik, Quantenphysik, Psychologie
           - Personen/Gottheiten: Abraham, Maria, Vishnu, Ganesha, Gaia
       - *Spezifische Keywords:* Füge präzise, einzigartige Begriffe aus unserer spezifischen Unterhaltung hinzu (z. B. "Fraktale", "Lousberg", "Zellgedächtnis").
-  - **Front-Matter & Dokumenten-Syntax:** Beginne deine Ausgabe bei `/markdown` EXAKT mit dieser Struktur (beachte zwingend die Anführungszeichen bei `id`, `title`, `subtitle`, `description`, `author` sowie die Inline-Arrays bei `tags` und `categories`):
+  - **Front-Matter & Dokumenten-Syntax:** Beginne deine Ausgabe bei `/markdown` EXAKT mit dieser Struktur (beachte zwingend die Anführungszeichen bei `description` sowie die Inline-Arrays bei `tags` und `categories`; füge KEINE weiteren Felder wie `id`, `title`, `subtitle` oder `author` hinzu):
 
 ```yaml
 ---
-id: "<DieIDInPascalCase>"
-title: "<Inhalt der H1 ohne das # Symbol>"
-subtitle: "<Inhalt der H2 ohne das ## Symbol (leer lassen, wenn kein Doppelpunkt im Titel verwendet wurde)>"
 description: "<Eine prägnante Beschreibung der Erkenntnis in 1-2 Sätzen>"
 date: YYYY-MM-DD
-author: "Markus Wolff GURU Wisdom"
 tags: ["<UnifiedTag1>", "<UnifiedTag2>", "<SpezifischesKeyword1>", "<SpezifischesKeyword2>"]
 categories: ["<Kategorie1>", "<Kategorie2>"]
 ---
@@ -89,6 +85,3 @@ categories: ["<Kategorie1>", "<Kategorie2>"]
 ## <Inhalt der H2>
 
 <Hier beginnt der Text des Essays...>
-
----
-## Lyrik
