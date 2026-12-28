@@ -17,7 +17,7 @@ To make these inner rhythms tangible, here is the archive of our inner pacemaker
 * **The Experience:** Blood pulses, focus narrows to the immediate threat, and the brain operates at full throttle. Everything feels fast, urgent, and impulsive. There is no room for lengthy deliberation, only the burning urge for immediate action.
 
 
-# ### Nervousness and Rushing: Time Shrinking
+### Nervousness and Rushing: Time Shrinking
 * **Perceived Speed:** Fluttering, oppressive, relentlessly slipping away
 * **The Experience:** The panicky feeling of having no time. The internal clock is relentlessly outpacing the external one. The mind jumps erratically between to-dos, consequences, and anxieties about the future. One feels chased by hands that are always ticking too fast, while the present slips through one's fingers.
 
@@ -26,7 +26,7 @@ To make these inner rhythms tangible, here is the archive of our inner pacemaker
 * **The Experience:** An emotion of withdrawal. Because we often passively endure grief instead of taking action, energy drains from the body. Days feel like endless epochs, and every hour stretches on inexorably.
 
 
-### Grief ### Anxiety and Panic: The Slow-Motion Effect
+### Anxiety and Panic: The Slow-Motion Effect
 * **Perceived Speed:** Internal racing with external slow motion
 * **The Experience:** A paradoxical state. Internally, everything is happening at top speed in an attempt to find a way out. However, the sheer volume of details being processed at breakneck speed makes the brief external moment seem like an eternity.
 
