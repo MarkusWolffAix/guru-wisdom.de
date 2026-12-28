@@ -1,9 +1,6 @@
 ---
-title: "Der Atem der Zeit"
-subtitle: "Vom Warten am Bahnhof bis zur Bahn des Uranus"
 description: "Zeit ist kein starres Maßband, sondern ein lebendiger Atem. Zwischen kindlichem Spiel, gedehnten Warteminuten und den 84 Jahren eines Uranus-Jahres offenbart sich die wahre Weite unserer Wahrnehmung."
 date: 2026-12-13
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Achtsamkeit", "Unendlichkeit", "Psychologie", "Zeitwahrnehmung", "Uranus", "Warten", "Kindheit"]
 categories: ["philosophy", "science"]
 ---

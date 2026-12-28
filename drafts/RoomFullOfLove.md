@@ -1,9 +1,6 @@
 ---
-title: "Der unsichtbare Raum der Liebe"
-subtitle: "In Harmonie und Vertrauen gemeinschaftlich leben"
 description: "Eine persönliche Reflexion darüber, wie wir durch Achtsamkeit, klare Absicht und Resonanz im Miteinander einen sicheren physischen und unsichtbaren Raum voller Liebe für uns selbst und andere erschaffen."
 date: 2026-12-07
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Liebe", "Achtsamkeit", "Resonanz", "Vertrauen", "Ego", "Harmonie"]
 categories: ["love", "healing"]
 ---

@@ -1,10 +1,7 @@
 ---
 id: "BeingToStone"
-title: "Die Manifestation des Seins"
-subtitle: "Vom formlosen Raum der Möglichkeiten zur steinernen Realität"
 description: "Eine philosophische und linguistische Betrachtung darüber, wie das Einfügen eines 't' das reine Sein in den manifesten Stein verwandelt – der Weg vom unbestimmten Potenzial zur klaren, unerschütterlichen Wahrheit."
 date: 2026-05-20
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Schöpfung", "Unendlichkeit", "Manifestation", "Tautologie"]
 categories: ["Spiritualität & Mystik", "Symbole & Muster"]
 ---

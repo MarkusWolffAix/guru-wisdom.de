@@ -1,6 +1,4 @@
 ---
-title: "The Centaur Trail"
-subtitle: "The transformation of a company and its founder"
 description: "A profound examination of Rossmann's corporate history, which is reflected in the mythical symbol of the healing centaur Chiron and the life path of its founder."
 tags: ["Ancient times", "psychology", "Mindfulness", "centaur", "Chiron", "Dirk Rossmann"]
 ---

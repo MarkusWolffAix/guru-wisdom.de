@@ -1,9 +1,6 @@
 ---
-title: "Der Zentaurenweg"
-subtitle: "Die Transformation eines Unternehmens und seines Gründers"
 description: "Eine tiefgründige Betrachtung der Unternehmensgeschichte von Rossmann, die sich im mythischen Symbol des heilenden Zentauren Chiron und dem Lebensweg ihres Gründers widerspiegelt."
 date: 2026-10-08
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Antike", "Psychologie", "Achtsamkeit", "Zentaur", "Chiron", "Dirk Roßmann"]
 categories: ["symbols", "healing"]
 ---

@@ -1,10 +1,7 @@
 ---
 id: "AlchemyOfColors"
-title: "Die Alchemie der Farben"
-subtitle: "Der Triumph des Geistes über die Natur"
 description: "Eine historische Betrachtung über den tiefgreifenden Wandel von erdverbundener Farbgewinnung hin zur industriellen Synthese – mit Fokus auf den anglo-deutschen Wettbewerb und die vergessenen Felder der Provence und Zeelands."
 date: 2026-07-31
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Wissenschaft", "Schöpfung", "Elemente", "Krappwurzel", "Provence", "Zeeland", "Indigo"]
 categories: ["Geschichte & Mythen", "Wissenschaft & Natur"]
 ---

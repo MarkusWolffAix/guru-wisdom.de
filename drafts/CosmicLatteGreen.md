@@ -1,9 +1,6 @@
 ---
-title: "Die Farbe des Universums"
-subtitle: "Vom widerspenstigen Grün zum milchigen Kosmos"
 description: "Wie die Menschheit jahrhundertelang an einem stabilen Grün scheiterte und warum ein Rechenfehler aus dem Kosmos erst ein Grün und schließlich Cosmic Latte machte."
 date: 2026-12-21
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Schöpfung", "Elemente", "Cosmic Latte", "Cappuccino Cosmico", "Grün", "Arsen", "Milchstraße", "Beige #FFF8E7"]
 categories: ["science", "history"]
 ---

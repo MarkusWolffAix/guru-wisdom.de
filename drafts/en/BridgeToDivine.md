@@ -1,6 +1,4 @@
 ---
-title: "The Bridge to Divinity"
-subtitle: "Love, pain, and the flow of empathy"
 description: "A profound reflection on the role of bridge builder between the human and the divine, the necessity of context in empathy, and the common path out of isolation."
 ---
 

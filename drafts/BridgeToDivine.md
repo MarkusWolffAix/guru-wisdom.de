@@ -1,9 +1,6 @@
 ---
-title: "Die Brücke zur Göttlichkeit"
-subtitle: "Liebe, Schmerz und das Fließen der Empathie"
 description: "Eine tiefgründige Betrachtung über die Rolle als Brückenbauer zwischen dem Menschlichen und Göttlichen, die Notwendigkeit von Kontext in der Empathie und den gemeinsamen Weg aus der Isolation."
 date: 2026-09-30
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Liebe", "Empathie", "Stille", "Brückenbauer"]
 categories: ["spirituality", "love"]
 ---

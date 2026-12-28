@@ -1,9 +1,6 @@
 ---
-title: "Der Klang im Gold"
-subtitle: "Wie das Ur im Glanz der Stille ruht"
 description: "Eine Betrachtung über die verborgene Resonanz zwischen dem lateinischen Wort für Gold und dem heiligen Urklang Aum."
 date: 2026-12-16
-author: "Markus Wolff guru-wisdom.de"
 tags: ["AUM", "OM", "Klang", "Schöpfung", "Aurum", "Alchemie", "Ursprung", "Resonanz"]
 categories: ["spirituality", "symbols"]
 ---

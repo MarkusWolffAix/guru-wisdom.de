@@ -1,9 +1,6 @@
 ---
-title: "Die Geografie der Notwendigkeit"
-subtitle: "Wie uralte Pfade unser Wirken formen"
 description: "Eine essayistische Reise zu der tiefen Verbundenheit unserer modernen Lebensadern mit jahrtausendealten Handelsrouten bis zurück in die Bronzezeit."
 date: 2026-10-08
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Antike", "Aachen", "Handelsrouten", "Wirtschaftsgeschichte", "Bronzezeit", "Erdverbundenheit"]
 categories: ["history", "home"]
 ---

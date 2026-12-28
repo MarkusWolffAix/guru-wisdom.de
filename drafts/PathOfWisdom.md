@@ -1,10 +1,7 @@
 ---
 id: "PathOfWisdom"
-title: "Der Weg der Weisheit"
-subtitle: "Vom stillen Erkennen zur freudigen Tat"
 description: "Wie die Straßen des Frankenberger Viertels den Übergang von innerer Weisheit zu äußerer Schöpfungskraft abbilden."
 date: 2026-09-21
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Aachen", "Traditionen", "Sophienstraße", "Luisenstraße", "Spielplatz"]
 categories: ["Geschichte & Mythen", "Symbole & Muster"]
 ---

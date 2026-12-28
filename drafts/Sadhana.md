@@ -1,10 +1,7 @@
 ---
 id: "SadhanaPraxis"
-title: "Sadhana"
-subtitle: "Der Weg zur inneren Stille"
 description: "Ein tiefgründiger Einblick in die Bedeutung, Geschichte und konkrete Umsetzung von Sadhana als tägliches Ritual für innere Klarheit und Verbundenheit."
 date: 2026-04-15
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Yoga", "Praxis", "Meditation", "Sadhana", "Innere Einkehr", "Disziplin"]
 categories: ["Spiritualität & Mystik", "Heilung & Achtsamkeit"]
 ---

@@ -1,9 +1,6 @@
 ---
-title: "Die Resonanz des Herzens"
-subtitle: "Wie Gefühle den Raum überwinden und uns durch innere Bilder verbinden"
 description: "Eine Betrachtung darüber, wie Empathie durch das Zusammenspiel von Sinneswahrnehmung, Herzschlag und jahrelanger Verbundenheit wirkt – im selben Raum, über weite Entfernungen hinweg und zwischen äußerer Nähe und innerer Stille."
 date: 2026-11-20
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Liebe", "Achtsamkeit", "Biologie", "Psychologie", "Interozeption", "Empathie", "Herzgedächtnis", "Verbundenheit"]
 categories: ["love", "body-mind"]
 ---

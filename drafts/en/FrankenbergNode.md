@@ -1,6 +1,4 @@
 ---
-title: "The Frankenberger network"
-subtitle: "A geographical map of the soul"
 description: "An overview of the mystical connections between biography, urban geography and spiritual development in Aachen."
 tags: ["Aachen", "Creation", "Pastorplatz", "Anne Frank", "Knechtsteden"]
 ---

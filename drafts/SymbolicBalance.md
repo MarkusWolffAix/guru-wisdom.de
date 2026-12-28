@@ -1,10 +1,7 @@
 ---
 id: "SymbolicBalance"
-title: "Das T-Symbol"
-subtitle: "Eine kosmische Balance aus Erde, Himmel und lebendiger Wahrheit"
 description: "Eine archäologische, historische und spirituelle Betrachtung des T-Symbols, von den Steinpfeilern in Göbekli Tepe bis hin zur wahren Natur des Archivierens."
 date: 2026-06-23
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Antike", "Liebe", "Göbekli Tepe", "Etymologie", "Wissensbewahrung", "Taw"]
 categories: ["Symbole & Muster", "Spiritualität & Mystik"]
 ---

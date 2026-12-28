@@ -1,6 +1,4 @@
 ---
-title: "The Breath of Time"
-subtitle: "From waiting at the train station to the orbit of Uranus"
 description: "Time is not a rigid measuring tape, but a living breath. Between childlike play, drawn-out waiting minutes, and the 84 years of a Uranus year, the true breadth of our perception is revealed."
 tags: ["Mindfulness", "Infinity", "Psychology", "Time perception", "Uranus", "Wait", "Childhood"]
 ---

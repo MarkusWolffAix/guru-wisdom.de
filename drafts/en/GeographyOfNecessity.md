@@ -1,6 +1,4 @@
 ---
-title: "The Geography of Necessity"
-subtitle: "How ancient paths shape our actions"
 description: "An essayistic journey into the deep connection between our modern lifelines and millennia-old trade routes dating back to the Bronze Age."
 tags: ["Ancient times", "Aachen", "trade routes", "Economic history", "Bronze Age", "Earth connection"]
 ---

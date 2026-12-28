@@ -1,10 +1,7 @@
 ---
 id: "PathOfWisdom"
-title: "The path of wisdom"
-subtitle: "From silent recognition to joyful action"
 description: "How the streets of the Frankenberger district reflect the transition from inner wisdom to outer creative power."
 date: 2026-09-21
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Aachen", "Traditionen", "Sophienstraße", "Luisenstraße", "Spielplatz"]
 categories: ["Geschichte & Mythen", "Symbole & Muster"]
 ---

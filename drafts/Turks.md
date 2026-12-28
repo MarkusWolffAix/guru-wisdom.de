@@ -1,10 +1,7 @@
 ---
 id: "Turks"
-title: "Die Geschichte der Türkei"
-subtitle: " Von Zentralasien bis zur Moderne und die Metapher Ur"
 description: "Eine umfassende Zusammenfassung der türkischen Geschichte im Weltkontext, die historischen Wanderungen der Turkvölker, die Bedeutung der Metapher 'ur' und musikalische Reflexionen."
 date: 2026-04-07
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Historie", "Orte", "Turkvölker", "Türkei"]
 categories: ["Geschichte & Mythen", "Heimat & Herkunft"]
 ---

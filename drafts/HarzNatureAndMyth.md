@@ -1,9 +1,6 @@
 ---
-title: "Zwischen Nebel, Wasser und wilder Natur"
-subtitle: "Was uns der Harz über Geschichte, Wahrnehmung und Rückkehr erzählt"
 description: "Eine Reise durch die geologische, kulturelle und ökologische Geschichte des Harzes zeigt, wie Landschaften menschliche Mythen formen und sich die Natur ihre Räume zurückerobert."
 date: 2026-12-16
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Elemente", "Schöpfung", "Harz", "Brockengespenst", "Oberharzer Wasserregal", "Wolfswarte"]
 categories: ["history", "science"]
 ---

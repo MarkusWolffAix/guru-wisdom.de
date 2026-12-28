@@ -1,10 +1,7 @@
 ---
 id: "FrankenbergNode"
-title: "Das Frankenberger Netz"
-subtitle: "Eine geografische Landkarte der Seele"
 description: "Ein Überblick über die mystischen Verbindungen zwischen Biografie, Stadtgeografie und spiritueller Entwicklung in Aachen."
 date: 2026-10-07
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Aachen", "Schöpfung", "Pastorplatz", "Anne Frank", "Knechtsteden"]
 categories: ["Heimat & Herkunft", "Symbole & Muster"]
 ---

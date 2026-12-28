@@ -1,9 +1,6 @@
 ---
-title: "Die Gnade des unvollendeten Weges"
-subtitle: "Warum das ewige Streben mehr wiegt als die fertige Antwort"
 description: "Eine Betrachtung über die heilende Kraft des beharrlichen Suchens – von Goethes Faust über Lessings Wahrheitstrieb bis zu Rilkes gelebten Fragen."
 date: 2026-12-16
-author: "Markus Wolff guru-wisdom.de"
 tags: ["Philosophie", "Achtsamkeit", "Streben", "Erkenntnis", "Wahrheit", "Lebensweg"]
 categories: ["philosophy", "spirituality"]
 ---
