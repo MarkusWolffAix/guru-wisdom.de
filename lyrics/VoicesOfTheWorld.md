@@ -1,11 +1,12 @@
-
+---
+original: de
 ---
 
-### Lyrik & Musik
+## Lyrik
+### Das unsichtbare Band (Das Gestern im Heute)
 
-**Das unsichtbare Band (Das Gestern im Heute)**
+[Verse 1]
 
-*Strophe 1*
 In der Stille alter Zeiten
 hör ich ferne Melodien,
 die durch ferne Länder gleiten
@@ -15,7 +16,8 @@ jeder Atemzug ein Licht,
 wo die Ahnen auf uns warten
 in dem ewgen Angesicht.
 
-*Refrain*
+[Chorus]
+
 Das Echo der Mutter, es ruft uns zurück
 über die Berge im Abendglück.
 Die Weite der Welt in einem einzigen Herz,
@@ -23,7 +25,8 @@ Heilung der Freude, Erlösung vom Schmerz.
 Wir sind der Fluss, der ins Morgenland fließt,
 wo sich das Gestern im Heute schließt.
 
-*Strophe 2*
+[Verse 2]
+
 Von den Steppen bis zum Rhein
 spannt sich ein unsichtbar Band.
 Niemand bleibt mit sich allein
@@ -31,5 +34,6 @@ in diesem heilgen, weiten Land.
 Ost und West in einem Schlag,
 ein Riss, der sonst niemals bricht.
 
-*Outro*
+[Outro]
+
 Das Echo...

@@ -1,8 +1,9 @@
-
-
 ---
+original: de
+---
+
 ## Lyrics
-### Stone Witness 
+### Stone Witness
 
 Beneath the pavement beats a hot pulse,
 Springs from the depths, ancient as the stone.

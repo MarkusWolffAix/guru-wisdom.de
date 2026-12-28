@@ -1,6 +1,9 @@
-
 ---
-### Music: Atman sees without eyes
+original: de
+---
+
+## Lyrics
+### Atman sees without eyes
 
 Five horses pull the wagon,
 Five goals face outwards,

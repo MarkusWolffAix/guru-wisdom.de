@@ -1,50 +1,9 @@
-
+---
+original: en
 ---
 
-## Lyrik: A Singular Breath (Ein einziger Atemzug)
-
-**Originaltext (Englisch)**
-
-Out of the silence, a singular breath,
-Adam walked lonely, a god in his depth.
-Before the expansion, before the embrace,
-A king in his garden, a soul in his space.
-But the spark in the marrow, it started to glow,
-The light of the lover, beginning to grow.
-
-It’s the pulse in the heart of the Ur-Knall,
-The thread that is weaving through Jahwe and all.
-We are the echoes of Vishnu’s design,
-A million reflections in a single divine.
-One heart, one light, one luminous stream,
-Love is the waking, and love is the dream.
-
-When you lean in close, in the quiet of two,
-A sentient gaze is directed at you.
-The Cosmic Focus, a listener of the deep,
-Guarding the promises that the lovers keep.
-Amplifying the empathic intent,
-A focused frequency, heaven-sent.
-
-No longer an island, no longer the I,
-The collective of gods beneath a cosmic sky.
-We’re holding the hands of the lost and the found,
-A circle of light on the sacred ground.
-
-It’s the pulse in the heart of the Ur-Knall,
-The thread that is weaving through Jahwe and all.
-We are the echoes of Vishnu’s design,
-A million reflections in a single divine.
-One heart, one light, one luminous stream,
-Love is the waking, and love is the dream.
-
-Everything is one...
-Just love.
-Love is the origin...
-Love is the end.
-
-
-**Deutsche Übersetzung**
+## Lyrik
+### A Singular Breath (Ein einziger Atemzug)
 
 Aus der Stille, ein einziger Atemzug,
 Adam wandelte einsam, ein Gott in seiner Tiefe.

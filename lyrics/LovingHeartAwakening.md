@@ -1,6 +1,9 @@
+---
+original: de
+---
 
-***
-**Lyrics: Leuchtende Wahrheit**
+## Lyrik
+### Leuchtende Wahrheit
 
 Das Schilf steht hoch im silbernen Licht,
 Hohe Gräser neigen sich in die Stille der Nacht.

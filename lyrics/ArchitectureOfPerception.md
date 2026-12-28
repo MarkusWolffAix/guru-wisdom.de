@@ -1,6 +1,9 @@
-
 ---
-### Musik: Atman sieht ohne Augen
+original: de
+---
+
+## Lyrik
+### Atman sieht ohne Augen
 
 Fünf Pferde ziehen den Wagen,
 Fünf Tore blicken nach außen,

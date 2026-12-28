@@ -1,9 +1,9 @@
-
+---
+original: de
 ---
 
-### Die musikalische Essenz: Stille an der Schwelle
-
-*(Songtext basierend auf der Metapher)*
+## Lyrik
+### Stille an der Schwelle
 
 Stille weitet sich aus
 zwischen dem Grollen und dem Licht

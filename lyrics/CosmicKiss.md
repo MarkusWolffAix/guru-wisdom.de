@@ -1,6 +1,9 @@
-### Musik: Der erste Kuss
+---
+original: de
+---
 
-**Lyrics:**
+## Lyrik
+### Der erste Kuss
 
 Der Atem haucht die Luft wird dicht.
 Ein Funke springt das Feuer bricht.
@@ -27,4 +30,3 @@ Feuer und Wasser, tanzend im Licht,
 Die Erde wächst aus diesem Kuss
 Kein starres Rezept, kein Ziel, kein Gewicht,
 Nur der Tanz, der ewig beginnt.
-

@@ -1,18 +1,16 @@
-### Music: The First Kiss
+---
+original: de
+---
 
-**Lyrics:**
+## Lyrics
+### The First Kiss
 
 A breath is exhaled, the air thickens.
-
 A spark leaps, the fire breaks.
-
 But in the embers so bright and pure
-
 Sleeps a longing for being.
 
-
 The first kiss, so cold and hot
-
 A cosmic, secret game
 Fire and water, dancing in the light,
 The earth grows from this kiss
@@ -32,4 +30,3 @@ Fire and water, dancing in the light,
 The earth grows from this kiss
 No rigid recipe, no goal, no weight,
 Only the dance that begins eternally.
-

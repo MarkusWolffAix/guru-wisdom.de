@@ -1,93 +1,39 @@
-
+---
+original: en
 ---
 
-**Music & Lyrics: Return to the Spark (In the Womb of the Earth)**
-
-*English Lyrics:*
+## Lyrics
+### Return to the Spark (In the Womb of the Earth)
 
 Formless ocean, silent light,
 Waiting for the breath of night.
-
 To see its face, to feel the spark,
 Love steps out into the dark.
 
-Everything is love,
+Alles ist Liebe,
 Oh, Gaia's womb, where spirit wakes,
 Through every bond that forms and breaks.
-
 We build our maps to ease the pain,
 But must return to feel again.
-
 Mmm, to feel again.
 
-We abstract when it burns,
-When the heart recognizes fear.
+Wir abstrahieren, wenn es brennt,
+Wenn das Herz die Angst erkennt.
+Doch im Schoß der grünen Erde,
+Spüre ich, wer ich einst werde.
 
-But in the womb of the green earth,
-I feel who I will one day become.
-
-Everything is born from love,
-
-(Born from love)
-Everything returns to love.
-
-(Returning to love)
-Why the question?
-
-Why the pain?
+Alles ist aus der Liebe geboren,
+(Aus der Liebe geboren)
+Alles geht in die Liebe zurück.
+(In die Liebe zurück)
+Warum die Frage?
+Warum der Schmerz?
 
 Oh, Gaia's womb, where spirit wakes,
 Through every bond that forms and breaks.
-
 We build our maps to ease the pain,
 But must return to feel again.
-
 Must return to feel again!
 
 (Humming...)
-Back to pure feeling.
-
-*German translation:*
-
-Formless ocean, silent light,
-Waiting for the breath of the night.
-
-To see its face, to feel the spark,
-Love steps out into the darkness.
-
-All is love,
-Oh, Gaia's womb, where the spirit awakens,
-Through every bond that forms and breaks.
-
-We build our maps to ease the pain,
-But must return to feel again.
-
-Mmm, to feel again.
-
-We abstract when it burns,
-When the heart recognizes fear.
-
-But in the womb of the green earth,
-I sense who I will one day become.
-
-All is born from love,
-
-(Born from love)
-All returns to love.
-
-(Back to Love)
-
-Why the question?
-
-Why the pain?
-
-Oh, Gaia's womb, where the spirit awakens,
-Through every bond that forms and breaks.
-
-We build our cards to ease the pain,
-But must return to feel again.
-
-Must return to feel again!
-
-(Humming...)
-Back to pure feeling.
+Zurück zum reinen Spüren.

@@ -1,5 +1,12 @@
+---
+original: de
+---
+
+## Lyrik
+### Bernstein und Salz
 
 [Verse 1]
+
 Ein alter Weg durch West und Ost,
 Salz in Säcken, Brot im Tuch.
 Was den Winter überdauert,
@@ -10,12 +17,14 @@ und aus Wegen, Schritt für Schritt,
 wächst ein Haus, wächst Land um Land.
 
 [Pre-Chorus]
+
 Doch von Norden kommt ein Feuer,
 still im Harz der Bäume eingeschlossen.
 Wer es hebt, sieht etwas Leuchten,
 als wär Licht in Stein gegossen.
 
 [Chorus]
+
 Salz gibt dem Feuer eine Burg,
 Halt für das, was wandern will.
 Unten fest und oben offen,
@@ -26,6 +35,7 @@ Und das Licht darf weiterziehen,
 findet Schutz und Raum in mir.
 
 [Verse 2]
+
 Bernstein zog die alten Wege
 von der Küste südwärts fort.
 Eine Spur aus tausend Händen,
@@ -36,12 +46,14 @@ Was uns hält, muss nichts verschließen;
 Schutz kann heißen: Raum für Zeit.
 
 [Pre-Chorus]
+
 Denn ein Dach ist keine Grenze,
 wenn darunter Fragen wachsen.
 Und ein Fundament kann tragen,
 während innre Kräfte wachsen.
 
 [Chorus]
+
 Salz gibt dem Feuer eine Burg,
 Halt für das, was wandern will.
 Unten fest und oben offen,
@@ -52,6 +64,7 @@ Und das Licht darf weiterziehen,
 findet Schutz und Raum in mir.
 
 [Bridge]
+
 Eine Hand hält fest den Schlüssel,
 eine Hand zeigt in die Ferne.
 Zwischen Pflicht und Sehnsucht lernen
@@ -62,6 +75,7 @@ Was wir liebevoll bewahren,
 gibt dem Wandel einen Grund.
 
 [Final Chorus]
+
 Salz gibt dem Feuer eine Burg,
 Halt für das, was wandern will.
 Unten fest und oben offen,
@@ -72,6 +86,7 @@ Und das Licht darf weiterziehen,
 findet Schutz und Raum in mir.
 
 [Outro]
+
 Salz im Stein.
 Feuer im Harz.
 Ein sicherer Ort

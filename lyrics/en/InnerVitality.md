@@ -1,9 +1,12 @@
-
 ---
+original: de
+---
+
 ## Lyrics
 ### Right Here, Right Now
 
-[Spoken Word]
+[Spoken]
+
 Welcome to your journey
 into the living presence
 Tantra is often reduced to the physical

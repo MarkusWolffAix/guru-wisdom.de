@@ -1,65 +1,94 @@
+---
+original: de
+---
 
-***
+## Lyrics
+### The Highest Intelligence
 
-### Musical Echo / Musical Echo
+[Verse 1]
 
-**English Lyrics:**
-(Verse 1)
-Beyond the numbers, beyond the mind
-There is a fabric that leaves the ego behind
-Two forces merging, the water and the flame
-Nothing is separate, nothing stays the same.
+Empathy is more than a feeling
+It holds the space where all things live
+When I surrender, it grows still
+And something greater speaks and weaves
 
-(chorus)
-Does it serve love? Is it breathing light?
-Let the sacred gift guide us through the night
-Not a written rule, but a feeling deep and true
-The universe is waking up inside of you.
+The ego, always wanting to reign
+Builds walls around the clearest sight
+Take a step back, become still
+Then the world returns to you
 
-(Verse 2)
-The servant is honored, the master is forgotten
-We built a world of cages from the fears we caught
-But in the quiet silence, the expert knows the way
-A simple intuition brings the dawn of day.
+[Pre-Chorus]
 
-(chorus)
-Does it serve love? Is it breathing light?
+Not: Who holds the right in this place?
+Not: Who will win this fight?
+The question that can carry us:
+Does this path serve humanity?
 
-Let the sacred gift guide us through the night.
+[Chorus]
 
-Not a written rule, but a feeling deep and true.
+I am love, I care
+I serve what binds us together
+No cold word, no rigid self
+The heart knows before it judges
+I am love, I care
+Until every boundary grows quiet
+And what divides us dissolves within
+So that one feels the other
 
-The universe is waking up inside of you.
+[Verse 2]
 
-**German Translation:**
+No law knows every little pain
+No paragraph the whole day through
+Sometimes only an open heart can see
+What no form can ever capture
 
-(Verse 1)
-Beyond numbers, beyond the mind,
-Is there a fabric that leaves the ego behind?
-Two forces merge, water and flame.
-Nothing is separate, nothing remains the same.
+Let us train our hands as well
+Not just the head that counts the numbers
+For order grows from deep within
+That feels when humanity is missing
 
-(Chorus)
-Does it serve love? Does it breathe light?
+[Pre-Chorus]
 
-Let the sacred gift guide us through the night.
+Not blindly following the letter
+When it overlooks the human soul
+The deepest order is the question
+Whether our actions serve love
 
-Not a written rule, but a feeling, deep and true.
+[Chorus]
 
-The universe awakens within you.
+I am love, I care
+I serve what binds us together
+No cold word, no rigid self
+The heart knows before it judges
+I am love, I care
+Until every boundary grows quiet
+And what divides us dissolves within
+So that one feels the other
 
-(Verse 2)
-The servant is honored, the master is forgotten.
-We built a world of cages out of our fears.
+[Bridge]
 
-But in the quiet stillness, the expert knows the way.
+The mind may come later
+When inner wisdom speaks
+It examines what we have perceived
+But it does not replace the feeling
+A gift lies in the intuition
+A service in a steady hand
+When the heart opens the way
+The mind gives it its reason
 
-A simple intuition brings the morning light.
+[Final Chorus]
 
-(Chorus)
-Does it serve love? Does it breathe light?
+I am love, I care
+I serve what binds us together
+No cold word, no rigid self
+The heart knows before it judges
+We are love, we care
+Until every boundary grows quiet
+And what divides us dissolves within
+So that one feels the other
 
+[Outro]
 
-``` Let the sacred gift guide us through the night
-Not a written rule, but a feeling, deep and true
-The universe awakens within you.
+Does it serve love?
+Does it serve love?
+Then it leads us home

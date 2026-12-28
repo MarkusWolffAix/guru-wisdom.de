@@ -1,7 +1,9 @@
-
 ---
+original: de
+---
+
 ## Lyrik
-### Steinerner Zeuge - Orginal
+### Steinerner Zeuge
 
 Unter dem Pflaster schlägt ein heißer Puls,
 Quellen aus der Tiefe, alt wie der Stein.

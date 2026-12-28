@@ -1,8 +1,12 @@
-
 ---
+original: de
+---
+
 ## Lyrik
 ### Genau Hier, Genau Jetzt
-[Spoken Word]
+
+[Spoken]
+
 Willkommen zu deiner Reise
 in die lebendige Präsenz
 Tantra wird heute oft auf das Körperliche

@@ -1,55 +1,9 @@
+---
+original: en
+---
 
-***
-
+## Lyrik
 ### The Currency of Grace (Die Währung der Anmut)
-
-**Lyrics (Englisch):**
-
-Before the roots were strong enough to hold the clay,
-A pact was signed in shadows, four hundred million years away.
-The lichen and the moss, just dreaming of the shore,
-Found a silent partner at the core.
-A hyphen in the dark, a bridge of golden thread,
-Where the hunger of the soil is fed.
-
-It's a conversation in the deep,
-A promise that the forest chooses to keep.
-My-korrhiza, the wisdom of the blend,
-Where the giving and the growth have no end.
-Trading sunshine for the stones below,
-Learning how to let the darkness grow.
-
-Consider the forest, the wood wide web they weave,
-Giving up the ghost before they choose to leave.
-Phosphorus and sugar, a currency of grace,
-Held in the embrace of this subterranean space.
-It's not a war of kings, it's a mutual breath,
-Finding the life inside the cycle of death.
-
-It's a conversation in the deep,
-A promise that the forest chooses to keep.
-My-korrhiza, the wisdom of the blend,
-Where the giving and the growth have no end.
-Trading sunshine for the stones below,
-Learning how to let the darkness grow.
-
-They call it competition, but the trees know better.
-Bound by the spirit, not a golden letter.
-Dissolving the minerals, dissolving the self,
-Wisdom that you can't put on a shelf.
-
-It's a conversation in the deep!
-A promise that the forest chooses to keep!
-My-korrhiza, the wisdom of the blend!
-Where the giving and the growth have no end!
-Trading sunshine for the stones below!
-Learning how to let the darkness grow!
-
-The network holds.
-In the dark, the gold.
-My-korrhiza.
-
-**Übersetzung (Deutsch):**
 
 Bevor die Wurzeln stark genug waren, den Lehm zu halten,
 Wurde im Schatten ein Pakt geschlossen, vor vierhundert Millionen Jahren.

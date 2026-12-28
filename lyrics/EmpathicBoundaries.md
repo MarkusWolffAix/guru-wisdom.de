@@ -1,5 +1,7 @@
-
 ---
+original: de
+---
+
 ## Lyrik
 ### Ausgleich und Anker
 

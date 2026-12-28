@@ -1,32 +1,10 @@
-
+---
+original: en
 ---
 
-### Musikalische Begleitung zur Erkenntnis
+## Lyrik
+### Der universelle Klang der Geborgenheit
 
-**Englische Lyrics:**
-The throat opens to the infinite round,
-(to the infinite round)
-Closing the circuit where the silence is found.
-A hum in the bone, a deep, nested chord,
-(a deep, nested chord)
-The first respiration the senses record.
-We map the vibration, the pulse in the chest,
-(the pulse in the chest)
-A scientific cradle, a physiological rest.
-From the Om in the star-dust to Ma on the skin,
-The orbit of love is where we begin.
-A cycle of atoms, a breath in the womb,
-Singing the way from the dark to the bloom.
-Universal resonance, the language of light,
-Calling the heart to the edge of the night,
-Calling the heart to the edge of the night.
-(Mmmmmm-ahhh)
-Into the silence...
-The first word returns...
-To the womb of the infinite.
-(the infinite)
-
-**Deutsche Übersetzung:**
 Der Hals öffnet sich für den unendlichen Kreis,
 (für den unendlichen Kreis)
 Schließt den Stromkreis, wo die Stille zu finden ist.

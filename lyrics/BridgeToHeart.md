@@ -1,18 +1,12 @@
-
-# The Gilded Oak's Secret – Das Geheimnis der goldenen Eiche
-*Ein Lied über die Wissenschaft des Herzens*
-
-## Original Lyrics (Englisch)
-Underneath the old oak tree,
-Grandma reads a book to me.
-And the golden words she reads,
-Plant the courage in our deeds.
-Making stories from the light,
-(Stories from the light.)
-
+---
+original: en
 ---
 
-## Deutsche Übersetzung
+## Lyrik
+### Das Geheimnis der goldenen Eiche
+
+Ein Lied über die Wissenschaft des Herzens
+
 Unter der alten Eiche im weiten Raum,
 liest Großmutter mir vor, wie in einem Traum.
 Und die goldenen Worte, die sie wählt,

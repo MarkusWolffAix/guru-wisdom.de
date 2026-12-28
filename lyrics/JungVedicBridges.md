@@ -1,22 +1,10 @@
-
+---
+original: en
 ---
 
-### Lyrik / Lyrics
+## Lyrik
+### The Deepest Mirror
 
-**The Deepest Mirror**
-
-*(English)*
-Deep in the water, where the shadows sleep,
-Ancient memories, secrets we keep.
-A thousand faces in the dark of night,
-Waiting softly to reach the light.
-
-We are the roots, we are the tree,
-The waking self, forever free.
-From the silent ego to the starry sky,
-In the deepest mirror, you and I.
-
-*(Deutsch)*
 Tief im Wasser, wo die Schatten schlafen,
 Uralte Erinnerungen, Geheimnisse, die wir wahren.
 Tausend Gesichter im Dunkel der Nacht,

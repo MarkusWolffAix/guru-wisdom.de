@@ -1,9 +1,12 @@
+---
+original: de
+---
 
-***
 ## Lyrik
-### Ein weiter Kreis - Original
+### Ein weiter Kreis
 
-[Strophe 1]
+[Verse 1]
+
 Die tiefste Sehnsucht trägt uns heim
 kein Zufall ruft uns in den Kreis
 Ein leises Wir im Atemraum
@@ -14,7 +17,8 @@ nicht weil ein Fremder draußen bleibt
 Wir finden Kraft, wenn wir verstehn
 dass jede Grenze Trennung schreibt
 
-[Refrain]
+[Chorus]
+
 Wir sind einander anvertraut
 kein Name macht den Himmel klein
 Was Liebe in die Erde baut
@@ -24,7 +28,8 @@ und lösen Angst aus ihrem Bann
 Ein echtes Wir kennt kein Verbannt
 weil jeder Mensch dazugehören kann
 
-[Strophe 2]
+[Verse 2]
+
 Das kollektive Ich verspricht
 uns Schutz durch Mauern, hart und kalt
 Es braucht ein Gegenüberlicht
@@ -35,7 +40,8 @@ die eigene Stimme ständig hebt
 verliert die Kraft zur Wirklichkeit
 mit der man Neues wirklich webt
 
-[Refrain]
+[Chorus]
+
 Wir sind einander anvertraut
 kein Name macht den Himmel klein
 Was Liebe in die Erde baut
@@ -46,6 +52,7 @@ Ein echtes Wir kennt kein Verbannt
 weil jeder Mensch dazugehören kann
 
 [Bridge]
+
 Getrenntsein ist ein Bild im Blick
 das sich im wachen Herzen löst
 Verbundenheit geht Schritt für Schritt
@@ -56,7 +63,8 @@ beginnt die Zukunft unverstellt
 Nicht durch den Sieg über den Rand
 sondern indem man Brücken hält
 
-[Letzter Refrain]
+[Final Chorus]
+
 Wir sind einander anvertraut
 kein Name macht den Himmel klein
 Was Liebe in die Erde baut
@@ -67,6 +75,7 @@ Ein echtes Wir umarmt das Land
 und lässt die Welt gemeinsam gehn
 
 [Outro]
+
 Ein Atemzug, ein weiter Kreis
 kein Mensch ist außerhalb von uns
 Was Liebe still im Innern weiß

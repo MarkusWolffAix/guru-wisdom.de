@@ -1,30 +1,13 @@
-
+---
+original: en
 ---
 
-### Musik & Lyrik
+## Lyrik
+### Wasser und Widerstand
 
-**Stil:** Acoustic Folk / Ambient
-**Tempo:** Ruhig, rhythmisch aufbauend, getragen von erdigen Gitarrenklängen und warmem, resonierendem Gesang.
+Stil: Acoustic Folk / Ambient
+Tempo: Ruhig, rhythmisch aufbauend, getragen von erdigen Gitarrenklängen und warmem, resonierendem Gesang.
 
-**Lyrics (Acoustic Folk / Ambient)**
-
-(English)
-A single drop without a spine
-Waiting for the vessel's line
-Deep below the silent sea
-A feeling being, wild and free
-
-Oh, the perfect wave requires the wind
-A gentle force where we begin
-Against the rock, the water breaks
-A sudden shift, the soul awakes
-
-We gather strength miles out of sight
-In the darkness, seeking light
-Through the resistance and the foam
-The shifting current finds its home
-
-(Deutsche Übersetzung)
 Ein einzelner Tropfen ohne Rückgrat
 Wartend auf die Kontur des Gefäßes
 Tief unten in der stillen See

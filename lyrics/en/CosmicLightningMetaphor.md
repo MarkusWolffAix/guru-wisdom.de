@@ -1,9 +1,9 @@
-
+---
+original: de
 ---
 
-### The Musical Essence: Silence at the Threshold
-
-*(Lyrics based on the metaphor)*
+## Lyrics
+### Silence at the Threshold
 
 Silence expands
 between the rumble and the light
@@ -27,7 +27,6 @@ here yesterday dissolves
 in the knowledge that the storm only cleanses
 what was hardened within us.
 
-
 Look up
 where the light parts the clouds
 it is not destruction
@@ -39,5 +38,4 @@ that we are.
 
 In the stillness of the space...
 that we are.
-
 (Silence)

@@ -1,11 +1,9 @@
-
+---
+original: en
 ---
 
-### Music & Lyrics: The Uncarved Stone
-
-The following piece of music was created in response to this profound insight. Its soundscape combines the majestic stillness of structure with the flowing power of creation.
-
-**Lyrics:**
+## Lyrics
+### The Uncarved Stone
 
 Four faces watching the turning leaf,
 In the silent chamber of the first belief.
@@ -31,26 +29,18 @@ A story unwritten, a song untold.
 
 The bridge is glowing, a silver thread,
 From the lotus root to the star-spun bed.
-
-Where thought and tempo finally meet,
+Where the thought and the tempo finally meet,
 In the cosmic dust beneath the dancing feet.
-
 I am the wave that the ocean forgot,
 The knot untying, the fire in the pot.
-
 The fire in the pot.
 
 Stillness is movement, and movement is grace,
-
 (And movement is grace)
 I see the map written on your face.
-
 (Written on your face)
 From the lotus seat to the galactic sea.
-
 (The galactic sea)
 
 Shava... shakti... shanti.
-
 (Mmm, mmm)
-
