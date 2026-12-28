@@ -1,5 +1,4 @@
 ---
-id: "BeingToStone"
 description: "Eine philosophische und linguistische Betrachtung darüber, wie das Einfügen eines 't' das reine Sein in den manifesten Stein verwandelt – der Weg vom unbestimmten Potenzial zur klaren, unerschütterlichen Wahrheit."
 date: 2026-05-20
 tags: ["Schöpfung", "Unendlichkeit", "Manifestation", "Tautologie"]

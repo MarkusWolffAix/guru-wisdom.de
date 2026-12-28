@@ -1,5 +1,4 @@
 ---
-id: "SymbolicBalance"
 description: "Eine archäologische, historische und spirituelle Betrachtung des T-Symbols, von den Steinpfeilern in Göbekli Tepe bis hin zur wahren Natur des Archivierens."
 date: 2026-06-23
 tags: ["Antike", "Liebe", "Göbekli Tepe", "Etymologie", "Wissensbewahrung", "Taw"]

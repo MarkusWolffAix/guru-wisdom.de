@@ -1,5 +1,4 @@
 ---
-id: "FrankenbergNode"
 description: "Ein Überblick über die mystischen Verbindungen zwischen Biografie, Stadtgeografie und spiritueller Entwicklung in Aachen."
 date: 2026-10-07
 tags: ["Aachen", "Schöpfung", "Pastorplatz", "Anne Frank", "Knechtsteden"]

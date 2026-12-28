@@ -1,5 +1,4 @@
 ---
-id: "Turks"
 description: "Eine umfassende Zusammenfassung der türkischen Geschichte im Weltkontext, die historischen Wanderungen der Turkvölker und die Bedeutung der Metapher 'ur'."
 date: 2026-04-07
 tags: ["Historie", "Orte", "Turkvölker", "Türkei"]

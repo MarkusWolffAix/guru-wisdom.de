@@ -1,5 +1,4 @@
 ---
-id: "PathOfWisdom"
 description: "Wie die Straßen des Frankenberger Viertels den Übergang von innerer Weisheit zu äußerer Schöpfungskraft abbilden."
 date: 2026-09-21
 tags: ["Aachen", "Traditionen", "Sophienstraße", "Luisenstraße", "Spielplatz"]

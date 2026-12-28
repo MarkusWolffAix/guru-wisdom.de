@@ -1,5 +1,4 @@
 ---
-id: "AlchemyOfColors"
 description: "Eine historische Betrachtung über den tiefgreifenden Wandel von erdverbundener Farbgewinnung hin zur industriellen Synthese – mit Fokus auf den anglo-deutschen Wettbewerb und die vergessenen Felder der Provence und Zeelands."
 date: 2026-07-31
 tags: ["Wissenschaft", "Schöpfung", "Elemente", "Krappwurzel", "Provence", "Zeeland", "Indigo"]

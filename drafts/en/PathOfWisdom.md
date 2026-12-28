@@ -1,5 +1,4 @@
 ---
-id: "PathOfWisdom"
 description: "How the streets of the Frankenberger district reflect the transition from inner wisdom to outer creative power."
 date: 2026-09-21
 tags: ["Aachen", "Traditionen", "Sophienstraße", "Luisenstraße", "Spielplatz"]
