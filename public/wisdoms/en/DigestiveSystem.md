@@ -1,5 +1,5 @@
 ---
-description: "Ayurvedic insights into digestion and how a strong digestive fire transforms your health."
+description: "The path of food through the body, the microbiome, and Agni, the digestive fire in Ayurveda."
 tags: ["Biology", "Cure", "Ayurveda", "Digestion", "Agni", "Metabolism"]
 ---
 
@@ -14,7 +14,7 @@ The digestive system is one of the most complex and resource-intensive networks 
 The first major transformation phase of food takes place in the oral cavity – both mechanically and chemically.
 * **Glands and saliva production:** The three major pairs of salivary glands (parotid, submandibular, and sublingual glands) produce up to 1.5 liters of saliva daily. This protein-rich saliva lubricates food (for bite formation) and simultaneously protects the teeth and oral mucosa.
 * **Enzymatic predigestion:** Chemical carbohydrate digestion begins immediately through the enzyme *alpha-amylase* (ptyalin). It breaks down complex, long-chain carbohydrates (such as starch from bread or potatoes) into shorter sugar compounds. This is why bread tastes sweet after prolonged chewing.
-* **The systemic significance of chewing (mastication):** Extensive chewing is far more than just grinding. It is an active mechanism for stress reduction: The rhythmic jaw movement stimulates brain regions that lead to a measurable reduction in the stress hormone cortisol in the blood. Furthermore, blood flow to the brain increases, noticeably improving cognitive attention and alertness. On an anatomical level, intensive chewing stimulates the entire jaw and facial musculature. This promotes optimal jaw development, especially during growth phases, prevents misaligned teeth, and, through a wide jaw structure, ensures permanently open, unobstructed airways.
+* **The systemic significance of chewing (mastication):** Extensive chewing is far more than just grinding. Chewing can help to reduce stress and support attention. It exercises the entire jaw and facial musculature and can support the development of the jaw during growth.
 
 **Esophagus and stomach: Transport and disinfection**
 The swallowing reflex is a highly complex process that closes the airways and directs food into the esophagus.
@@ -50,7 +50,7 @@ An estimated 38 trillion microorganisms (bacteria, fungi, viruses, archaea) live
 
 **Saturation, immune system and disease defense**
 * **Hormonal satiety regulation:** Stretch receptors and peptide messengers in the gastrointestinal tract regulate the feeling of hunger to the brain. The microbiome actively intervenes in this process: Certain strains of bacteria produce proteins that mimic our satiety hormones. Some strains can signal that one is still mistakenly feeling hungry. Other bacteria, such as specific E. coli strains, can specifically reduce cravings for sweets because they themselves use sugar building blocks for their cell walls and signal to the body that its needs have been met.
-* **Immune defense and allergies (e.g., asthma):** The microbiome trains our immune system. When certain types of bacteria ferment (break down) indigestible dietary fiber, short-chain fatty acids (such as butyrate and propionate) are produced. These valuable fatty acids reach the bone marrow via the bloodstream, among other places, where they influence the production of specific immune cells (macrophages). These newly formed immune cells migrate via the bloodstream to the lungs. There, they have a strong anti-inflammatory effect and can significantly suppress excessive immune responses—such as those that occur in asthma, allergies, or autoimmune diseases. In general, a diverse gut flora strengthens the overall defense against viral infections like colds and flu.
+* **Immune defense:** The microbiome trains our immune system. When certain types of bacteria ferment (break down) indigestible dietary fiber, short-chain fatty acids (such as butyrate and propionate) are produced. Research is investigating how these fatty acids influence the formation of immune cells and inflammatory processes. Much of this has not yet been clarified in humans. A diverse gut flora is considered important for a well-functioning immune system.
 * **Dietary influence on diversity:** The composition of bacteria is highly malleable. A Western diet high in fat and sugar, as well as highly processed foods, causes important bacterial strains to die off and severely restricts the diversity of the microbiome. A fiber-rich plant-based diet, on the other hand, acts as "fertilizer" (prebiotics) and promotes a resilient microbiome.
 
 **Control of emotions, motivation and psyche (The gut-brain axis)**

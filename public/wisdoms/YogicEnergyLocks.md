@@ -18,21 +18,23 @@ Die Tradition kennt drei primäre Bandhas, die jeweils spezifische energetische 
 #### 1. Mula Bandha – Der Wurzelverschluss
 Mula Bandha wirkt am untersten Pol des menschlichen Energiesystems, im Bereich des Beckenbodens. 
 * **Die Praxis:** Durch ein feines, nach innen und oben gerichtetes Anheben des Damms (Perineum) wird die physische Basis stabilisiert. Es ist kein grobes Pressen, sondern eine subtile Ausrichtung des Bewusstseins auf die Wurzel.
-* **Wirkung und Potenzial:** Energetisch kehrt dieser Verschluss den natürlichen Abwärtsstrom der Energie (**Apana Vayu**) um und leitet ihn nach oben. Es schenkt dem Übenden eine unerschütterliche Erdung, schützt den unteren Rücken und bildet das Fundament für die Erweckung tieferer Bewusstseinsschichten.
+* **Wirkung und Potenzial:** Energetisch kehrt dieser Verschluss den natürlichen Abwärtsstrom der Energie (**Apana Vayu**) um und leitet ihn nach oben. Es gilt als erdend und stabilisierend und bildet in der Tradition das Fundament für die Erweckung tieferer Bewusstseinsschichten.
 
 #### 2. Uddiyana Bandha – Das Emporsteigen des inneren Feuers
 „Uddiyana“ lässt sich als „aufwärtsfliegen“ übersetzen und markiert den Übergang von der physischen zur energetischen Alchemie.
 * **Die Praxis:** Dieser Verschluss wird ausschließlich nach einer vollständigen Ausatmung, in der Phase der Leere (**Bahya Kumbhaka**), vollzogen. Die Bauchdecke wird dabei unter den Rippenbogen gezogen, wodurch ein energetisches Vakuum entsteht.
-* **Wirkung und Potenzial:** Es massiert die inneren Organe und entfacht das Verdauungsfeuer (**Agni**). Auf feinstofflicher Ebene fungiert es als Pumpe, die das Prana aus den unteren Zentren in das Herzchakra hebt. Es löst energetische Blockaden im Solarplexus und fördert eine tiefe Vitalität.
+* **Wirkung und Potenzial:** Nach der Tradition massiert es die inneren Organe und entfacht das Verdauungsfeuer (**Agni**). Auf feinstofflicher Ebene fungiert es als Pumpe, die das Prana aus den unteren Zentren in das Herzchakra hebt. Es soll energetische Blockaden im Solarplexus lösen und kann belebend wirken.
 
 #### 3. Jalandhara Bandha – Der Verschluss der Stille
 Der Kehlverschluss dient als Regulator zwischen dem Körper und dem Bewusstsein im Kopfraum.
 * **Die Praxis:** Das Brustbein wird angehoben, während das Kinn sanft in die Grube zwischen den Schlüsselbeinen sinkt. Der Nacken bleibt dabei lang und frei von Spannung.
-* **Wirkung und Potenzial:** Jalandhara Bandha kontrolliert den Fluss von Prana zum Gehirn und reguliert den Blutdruck während intensiver Atemübungen. Es schützt die feinen Gefäße des Schädels und ermöglicht eine meditative Versenkung, indem es den Fokus von der Außenwelt abzieht und in die innere Stille führt.
+* **Wirkung und Potenzial:** Jalandhara Bandha lenkt nach der Tradition den Fluss von Prana zum Kopf und kann eine meditative Versenkung unterstützen, indem es den Fokus von der Außenwelt abzieht und in die innere Stille führt.
 
 ---
 
 ### Maha Bandha – Die Einheit der Drei
-Wenn alle drei Verschlüsse gleichzeitig gesetzt werden, entsteht das **Maha Bandha**, das „Große Siegel“. In diesem Zustand wird die Energie im gesamten Torso verdichtet und die spirituelle Kraft fokussiert. Es gilt in der Tradition als eine der wirkungsvollsten Techniken zur Harmonisierung des endokrinen Systems und zur Vorbereitung auf die Erweckung der Kundalini.
+Wenn alle drei Verschlüsse gleichzeitig gesetzt werden, entsteht das **Maha Bandha**, das „Große Siegel“. In diesem Zustand wird die Energie im gesamten Torso verdichtet und die spirituelle Kraft fokussiert. Es gilt in der Tradition als eine der kraftvollsten Techniken, um Körper und Geist zu sammeln und sich auf die Erweckung der Kundalini vorzubereiten.
+
+Übe die Bandhas und das Anhalten des Atems am besten unter Anleitung.
 
 > **Hinweis:** Dieser Text dient der Information und ersetzt keinen ärztlichen Rat. Bei Beschwerden wende dich bitte an eine Ärztin oder einen Arzt.
