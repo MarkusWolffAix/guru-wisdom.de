@@ -2,7 +2,7 @@
 description: "Im Wort Verantwortung steckt die Antwort. Eine Betrachtung über das Dableiben, wenn es schwierig wird, und über die Grenzen des Tragens."
 date: 2026-10-10
 tags: ["Liebe", "Achtsamkeit", "Verantwortung", "Antwort", "Verlässlichkeit"]
-categories: ["Liebe & Verbundenheit", "Heilung & Achtsamkeit"]
+categories: ["love", "healing"]
 source: mwolff77 - https://gemini.google.com/app/bfed899531735221
 ---
 
