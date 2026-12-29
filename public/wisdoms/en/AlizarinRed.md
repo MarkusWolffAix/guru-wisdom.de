@@ -24,6 +24,21 @@ This centuries-old agricultural practice and the arduous harvesting in southern 
 
 Synthetic alizarin was purer, cheaper, and could be produced in virtually unlimited quantities—a triumph for modern chemistry that, however, destroyed the entire traditional madder farming industry in Provence and Zeeland overnight. Nature was overtaken by the factory, and an ancient symbiosis of earth, roots, and handiwork gave way to the unstoppable progress of industrial modernity.
 
+### A Short Chronicle of Synthetic Colors
+
+Red did not stand alone. Within a few decades, a whole rainbow emerged from the laboratory:
+
+| Year | Color | Chemist | Natural model |
+|---|---|---|---|
+| 1856 | Mauveine (violet) | William Henry Perkin | Murex snail |
+| from 1858 | Azo dyes (yellow, orange) | Peter Griess | Weld, saffron, turmeric |
+| 1868/69 | Alizarin (red) | Carl Graebe, Carl Liebermann, Heinrich Caro, William Henry Perkin | Madder |
+| 1877 | Malachite green | Otto Fischer | Leaf green |
+| 1880 | Indigo (first synthesis) | Adolf von Baeyer | Indigo plant |
+| 1897 | Indigo (industrial) | BASF | Indigo plant |
+
+The story of blue is told in [the wisdom about indigo](/IndigoAlchemy).
+
 [image:AlizarinRed2]
 
 ### Provence and Zeeland Today

@@ -27,6 +27,21 @@ Diese jahrhundertealte Landwirtschaft und das mühsame Ernten in Südfrankreich 
 
 Das synthetische Alizarin war reiner, billiger und in unendlichen Mengen herstellbar – ein Triumph für die moderne Chemie, der jedoch über Nacht die gesamte traditionelle Krapp-Landwirtschaft in der Provence und in Zeeland vernichtete. Die Natur wurde von der Fabrik eingeholt, und eine uralte Symbiose aus Erde, Wurzel und Handarbeit wich dem unaufhaltsamen Fortschritt der industriellen Moderne.
 
+### Eine kleine Chronik der künstlichen Farben
+
+Das Rot stand nicht allein. Innerhalb weniger Jahrzehnte entstand im Labor ein ganzer Regenbogen:
+
+| Jahr | Farbe | Chemiker | Natürliches Vorbild |
+|---|---|---|---|
+| 1856 | Mauvein (Violett) | William Henry Perkin | Purpurschnecke |
+| ab 1858 | Azofarbstoffe (Gelb, Orange) | Peter Grieß | Wau, Safran, Kurkuma |
+| 1868/69 | Alizarin (Rot) | Carl Graebe, Carl Liebermann, Heinrich Caro, William Henry Perkin | Färberkrapp |
+| 1877 | Malachitgrün | Otto Fischer | Blattgrün |
+| 1880 | Indigo (erste Synthese) | Adolf von Baeyer | Indigopflanze |
+| 1897 | Indigo (industriell) | BASF | Indigopflanze |
+
+Die Geschichte des Blaus erzählt [Vom unsichtbaren Keim zum tiefen Blau](/IndigoAlchemy).
+
 [image:AlizarinRed2]
 ### Die Provence und Zeeland heute 
 Während die Provence im sonnigen Süden für ihre weltberühmten, leuchtend violetten Lavendelfelder steht, blickt das maritime Zeeland auf eine ganz andere, geschichtsträchtige Kulturlandschaft zurück: Historisch war es das harte Kernland des Krappanbaus für den roten Farbstoff, während seine heutigen Frühlingsfelder – ganz im Einklang mit dem niederländischen Erbe – vor allem durch die strahlenden, bunten Prachtteppiche der Tulpen- und Blumenfelder.
