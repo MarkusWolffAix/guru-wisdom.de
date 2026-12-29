@@ -6,7 +6,7 @@ tags: ["Yoga", "Prana", "Mindfulness", "Blockages", "Energy flow"]
 # The five Vayus
 ## The subtle winds of life force
 
-In the wisdom of yoga and Ayurveda, life is not sustained solely by physical, biological processes, but primarily by the flow of Prana – the universal life energy. According to this teaching, Prana is not a rigid concept but moves through our body-mind system in five different directions. These subtle currents are called the five Vayus (winds).
+In the wisdom of yoga and Ayurveda, life is not sustained solely by physical, biological processes, but primarily by the flow of Prana – the universal life energy. According to this teaching, Prana is not a rigid concept but moves through our body-mind system in five different directions. These subtle currents are called the five Vayus (winds). "Vayu" is Sanskrit and means "wind" or "air". It is also the name of the Vedic god of the wind.
 
 Our existence is a ceaseless dance of receiving, digesting, letting go, growing, and integrating. When these energies flow harmoniously within us, tradition says, we feel alive, clear and connected to our soul. An imbalance in our modern, often hectic lives is said to be reflected in the stagnation of one of these inner winds.
 

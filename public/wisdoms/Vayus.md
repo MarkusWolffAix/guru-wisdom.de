@@ -9,7 +9,7 @@ source: mwolff77 - https://gemini.google.com/app/b985fd56ca1db6a8
 # Die fünf Vayus
 ## Die subtilen Winde der Lebenskraft
 
-In der Weisheit des Yoga und Ayurveda wird das Leben nicht allein durch physische, biologische Prozesse getragen, sondern vor allem durch den Fluss von Prana – der universellen Lebensenergie. Dieses Prana ist nach dieser Lehre kein starres Konzept, sondern bewegt sich in fünf unterschiedlichen Richtungen durch unser Körper-Geist-System. Diese feinstofflichen Ströme heißen die fünf Vayus (Winde). 
+In der Weisheit des Yoga und Ayurveda wird das Leben nicht allein durch physische, biologische Prozesse getragen, sondern vor allem durch den Fluss von Prana – der universellen Lebensenergie. Dieses Prana ist nach dieser Lehre kein starres Konzept, sondern bewegt sich in fünf unterschiedlichen Richtungen durch unser Körper-Geist-System. Diese feinstofflichen Ströme heißen die fünf Vayus (Winde). „Vayu“ ist Sanskrit und bedeutet „Wind“ oder „Luft“. So heißt auch der vedische Gott des Windes.
 
 Unser Dasein ist ein unaufhörlicher Tanz aus Empfangen, Verdauen, Loslassen, Wachsen und Integrieren. Wehen diese Energien harmonisch in uns, so beschreibt es die Tradition, fühlen wir uns lebendig, klar und mit unserer Seele verbunden. Ein Ungleichgewicht in unserem modernen, oft hektischen Leben soll sich im Stocken eines dieser inneren Winde spiegeln.
 
