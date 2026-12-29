@@ -51,22 +51,40 @@ return [
 
     // --- 301 SEO-Redirects old Path ---
     // --- 301 Permanent SEO Redirects (Legacy German URLs -> New Canonical English URLs) ---
-    // Added: 2026-11-02
-    // SEO Best Practice: Retain for at least 12 months (until November 2027 minimum)
-    // to allow Googlebot to consolidate index signals and transfer full link equity.
-    // Recommended: Keep indefinitely to preserve external backlinks and user bookmarks.
+    // Redirects added: 2026-11-02. Retain for at least 12 months, removable from 2027-11-02.
+    // This gives Googlebot time to consolidate index signals and transfer full link equity.
+    // Each entry names the date and the commit of the rename.
 
     // ✉️ Contact (alt -> neu)
+    // Renamed: 2026-11-02, commit c001137
     Route::get('/kontakt')
         ->action(static fn (ResponseFactoryInterface $rf): ResponseInterface => $rf->createResponse(301)->withHeader('Location', '/contact')),
 
     // ⚖️ Legal Notice (alt -> neu)
+    // Renamed: 2026-11-02, commit c001137
     Route::get('/impressum')
         ->action(static fn (ResponseFactoryInterface $rf): ResponseInterface => $rf->createResponse(301)->withHeader('Location', '/imprint')),
 
     // 🛡️ Privacy Policy (alt -> neu)
+    // Renamed: 2026-11-02, commit c001137
     Route::get('/datenschutz')
         ->action(static fn (ResponseFactoryInterface $rf): ResponseInterface => $rf->createResponse(301)->withHeader('Location', '/privacy')),
+
+    // 📜 Renamed wisdoms (old ID -> new ID)
+    // Redirects added: 2026-12-29. Retain for at least 12 months, removable from 2027-12-29.
+    // Each entry names the date and the commit of the rename.
+
+    // Renamed: 2026-05-15, commit d6b875e
+    Route::get('/Ascension')
+        ->action(static fn (ResponseFactoryInterface $rf): ResponseInterface => $rf->createResponse(301)->withHeader('Location', '/AscensionDay')),
+
+    // Renamed: 2026-05-17, commit f2fac7e
+    Route::get('/Nun')
+        ->action(static fn (ResponseFactoryInterface $rf): ResponseInterface => $rf->createResponse(301)->withHeader('Location', '/NunOrigin')),
+
+    // Renamed: 2026-12-29, commit: see git log --follow public/wisdoms/VataPittaBalance.md
+    Route::get('/VataPittaMasterplan')
+        ->action(static fn (ResponseFactoryInterface $rf): ResponseInterface => $rf->createResponse(301)->withHeader('Location', '/VataPittaBalance')),
 
     // 🔍 Detailed view of ONE specific word of wisdom (Muss ganz unten bleiben!)
     Route::get('/{id:[\w-]+}')

@@ -32,4 +32,4 @@ The throat sphincter acts as a regulator between the body and consciousness in t
 ### Maha Bandha – The Unity of the Three
 When all three locks are engaged simultaneously, the **Maha Bandha** , the "Great Seal," is created. In this state, energy is concentrated throughout the torso, and spiritual power is focused. Tradition considers it one of the most effective techniques for harmonizing the endocrine system and preparing for the awakening of Kundalini.
 
-> **Note:** The effects described come from the yoga tradition and do not replace medical advice. Avoid breath retention and Uddiyana Bandha during pregnancy and if you have high blood pressure, cardiovascular disease, glaucoma, epilepsy, an inguinal or hiatal hernia, stomach ulcers, or have had abdominal surgery. If in doubt, ask a doctor first. Learn bandhas with an experienced teacher, practice on an empty stomach, and stop immediately if you feel dizziness, pressure or pain.
+> **Note:** This text is for information only and does not replace medical advice. If you have any health concerns, please consult a doctor.

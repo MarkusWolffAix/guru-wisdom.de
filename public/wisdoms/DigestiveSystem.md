@@ -81,4 +81,4 @@ Bleibt etwas unverdaut, spricht der Ayurveda von **Ama**, dem Unverarbeiteten. G
 
 Hier berühren sich beide Sichtweisen: Auch die Physiologie weiß, dass Kauen, Ruhe und die Vorfreude auf das Essen die Verdauung einleiten. Wer sein Feuer achtsam hütet, hört auf den eigenen Bauch.
 
-> **Hinweis:** Dieser Text dient der Information und ersetzt keinen ärztlichen Rat. Bei anhaltenden Beschwerden, Blut im Stuhl oder ungewolltem Gewichtsverlust bitte ärztlich abklären lassen.
+> **Hinweis:** Dieser Text dient der Information und ersetzt keinen ärztlichen Rat. Bei Beschwerden wende dich bitte an eine Ärztin oder einen Arzt.

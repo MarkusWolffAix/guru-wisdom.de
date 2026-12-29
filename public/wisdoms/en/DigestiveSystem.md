@@ -79,4 +79,4 @@ When something remains undigested, Ayurveda speaks of **Ama**, the unprocessed. 
 
 Here the two perspectives meet: physiology, too, knows that chewing, calm and the anticipation of food set digestion in motion. Those who tend their fire mindfully listen to their own belly.
 
-> **Note:** This text is for information only and does not replace medical advice. Please see a doctor about persistent symptoms, blood in the stool or unintended weight loss.
+> **Note:** This text is for information only and does not replace medical advice. If you have any health concerns, please consult a doctor.
