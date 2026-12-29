@@ -3,6 +3,7 @@ description: "Eine Reise durch Astronomie, römische Mythologie und die Weihnach
 date: 2026-12-24
 tags: ["Christentum", "Antike", "Liebe", "Venus", "Morgenstern", "Stern von Bethlehem", "Heilige Drei Könige"]
 categories: ["symbols", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/7fc6e0d94d768169
 ---
 
 # Venus und der Morgenstern

@@ -3,6 +3,7 @@ description: "Von einer alten Wortwurzel für das Zusammenfügen zu Ṛta, Aša,
 date: 2026-05-15
 tags: ["Indien", "Antike", "Schöpfung", "Indogermanisch", "Ṛta", "Harmonia", "Maat"]
 categories: ["Geschichte & Mythen", "Spiritualität & Mystik"]
+source: mwolff77 - https://gemini.google.com/app/f543fca1ca0f7f38
 ---
 
 # Die göttliche Ordnung

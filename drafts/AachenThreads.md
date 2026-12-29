@@ -3,6 +3,7 @@ description: "Eine Reflexion über die Tuchmacher an der Aachener Sophienstraße
 date: 2026-09-20
 tags: ["Aachen", "Schöpfung", "Tuchmacher", "Brückenbauen", "Sophienstraße"]
 categories: ["Geschichte & Mythen", "Heimat & Herkunft"]
+source: mwolff77 - https://gemini.google.com/app/4408ffca431c2caa
 ---
 
 # Gewebte Geschichte

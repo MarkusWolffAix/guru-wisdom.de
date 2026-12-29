@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung der spirituellen und architektonisc
 date: 2026-05-10
 tags: ["Christentum", "Aachen", "Oktogon", "Lebendige Steine", "Barbarossaleuchter", "Karolingisch", "Gebaute Theologie"]
 categories: ["spirituality", "history"]
+source: mwolff77 - https://gemini.google.com/app/fb88e36e452d9e7a
 ---
 
 # Der Aachener Dom

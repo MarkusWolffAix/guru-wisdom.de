@@ -3,6 +3,7 @@ description: "Eine ungekürzte und umfassende Zusammenfassung des interkulturell
 date: 2026-03-31
 tags: ["Antike", "Psychologie", "Religionen", "Ouroboros", "Kundalini", "Archetypen"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/c6fb3732dfd10e01
 ---
 
 # Weltmythologien im Vergleich

@@ -3,6 +3,7 @@ description: "Merkur braucht 88 Tage, Pluto 248 Jahre. Eine Reise durch die Umla
 date: 2026-09-16
 tags: ["Unendlichkeit", "Antike", "Planeten", "Astrologie", "Rhythmus", "Wandel"]
 categories: ["Symbole & Muster", "Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/b0c21e38ad1d64b5
 ---
 
 # Die himmlische Uhr

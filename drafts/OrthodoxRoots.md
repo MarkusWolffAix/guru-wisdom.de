@@ -3,6 +3,7 @@ description: "Eine Betrachtung der historischen, geistigen und mystischen Urspr√
 date: 2026-05-31
 tags: ["Christentum", "Meditation", "Klang", "Sankt Andreas", "Hesychasmus", "Theosis", "Konstantinopel"]
 categories: ["Spiritualit√§t & Mystik", "Geschichte & Mythen"]
+source: mwolff77 - https://gemini.google.com/app/a31f8a3c35176555
 ---
 
 # Die Wurzeln der Orthodoxie

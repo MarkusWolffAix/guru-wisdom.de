@@ -3,6 +3,7 @@ description: "Wie die Menschheit jahrhundertelang an einem stabilen Grün scheit
 date: 2026-12-21
 tags: ["Schöpfung", "Elemente", "Cosmic Latte", "Cappuccino Cosmico", "Grün", "Arsen", "Milchstraße", "Beige #FFF8E7"]
 categories: ["science", "history"]
+source: markus.wolff - https://gemini.google.com/app/c42001397606785c
 ---
 
 # Die Farbe des Universums

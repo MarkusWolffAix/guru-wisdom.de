@@ -3,6 +3,7 @@ description: "Eine Betrachtung über die mythologische und sprachliche Verbindun
 date: 2026-11-07
 tags: ["Antike", "Unendlichkeit", "Achtsamkeit", "Kronos", "Chronos", "Uranus"]
 categories: ["history", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/788af99de375b62e
 ---
 
 # Ur und Uhr

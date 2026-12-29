@@ -3,6 +3,7 @@ description: "Eine Reise durch die geologische, kulturelle und ökologische Gesc
 date: 2026-12-16
 tags: ["Elemente", "Schöpfung", "Harz", "Brockengespenst", "Oberharzer Wasserregal", "Wolfswarte"]
 categories: ["history", "science"]
+source: mwolff77 - https://gemini.google.com/app/d61eac4700d8b90e
 ---
 
 # Zwischen Nebel, Wasser und wilder Natur

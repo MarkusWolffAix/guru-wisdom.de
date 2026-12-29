@@ -3,6 +3,7 @@ description: "Wie der heilige Klang Om mit Vishnu für innere Stabilität und Me
 date: 2026-03-27
 tags: ["OM", "AUM", "Vishnu", "Mantra", "Klang", "Erhalter", "Klangschwingung"]
 categories: ["spirituality", "healing"]
+source: markus.wolff - https://gemini.google.com/app/b353274ca1dcc139
 ---
 # 🕉️ Vishnu und das Lied der Welten
 ## Vom Alpha zur ewigen Mühe

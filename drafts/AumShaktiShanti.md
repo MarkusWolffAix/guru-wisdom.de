@@ -3,6 +3,7 @@ description: "Shava, Shakti, Shiva und Shanti als vier Stufen eines Weges, der s
 date: 2026-04-27
 tags: ["Hinduismus", "AUM", "Klang", "Yoga", "Shiva", "Shakti", "Shanti", "Turiya"]
 categories: ["Spiritualität & Mystik", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/6e98a5171358bbec
 ---
 
 # Die kosmische Symphonie

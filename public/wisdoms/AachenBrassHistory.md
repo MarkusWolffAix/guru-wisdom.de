@@ -3,6 +3,7 @@ description: "Eine Reise durch die Jahrhunderte der Aachener Stadtgeschichte –
 date: 2026-05-05
 tags: ["Aachen", "Karl der Große", "Oktogon", "Thermalquellen", "Geschichte", "Kaiserstadt"]
 categories: ["history", "home"]
+source: mwolff77 - https://gemini.google.com/app/e29a7bd62b0bfca7
 ---
 
 # Der Puls unter dem Pflaster

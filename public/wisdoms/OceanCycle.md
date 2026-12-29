@@ -3,6 +3,7 @@ description: "Eine umfassende Betrachtung über die transformative Kraft der Nat
 date: 2026-07-31
 tags: ["Biologie", "Schöpfung", "Hamburg", "Austernschalen", "Kreislaufwirtschaft", "WWF"]
 categories: ["science", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/9c0453d3cb863187
 ---
 
 # Das Fundament des Lebens

@@ -3,6 +3,7 @@ description: "Eine detaillierte Zusammenfassung der antiken Schöpfungsgeschicht
 date: 2026-03-31
 tags: ["Antike", "Gottheiten", "Mythen", "Uranos", "Gaia", "Kronos", "Titanen"]
 categories: ["history", "science"]
+source: mwolff77 - https://gemini.google.com/app/83787f4062e0776b
 ---
 
 # Griechische Mythologie

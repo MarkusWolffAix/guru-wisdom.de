@@ -3,6 +3,7 @@ description: "Eine philosophische Reise über die Dynamik von Liebe, Abstraktion
 date: 2026-04-07
 tags: ["Liebe", "Philosophie", "Psychologie", "Empathie", "Perspektivenwechsel"]
 categories: ["love", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/0d05098e5b7e6538
 ---
 
 # Liebe und Abstraktion

@@ -3,6 +3,7 @@ description: "Eine Reflexion über die historische und energetische Transformati
 date: 2026-06-26
 tags: ["Antike", "Achtsamkeit", "Korfu", "Transformation", "Etymologie", "Olivenhaine"]
 categories: ["history", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/7fed3b4895ec9b85
 ---
 
 # Die Geschichte von Arillas und Korfu

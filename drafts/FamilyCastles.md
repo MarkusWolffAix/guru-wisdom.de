@@ -3,6 +3,7 @@ description: "Eine Betrachtung der Familie von Waldthausen und der unterschiedli
 date: 2026-09-22
 tags: ["Liebe", "Christentum", "Norf", "Müggenburg", "Ruhrgebiet", "Waldthausen"]
 categories: ["Geschichte & Mythen", "Heimat & Herkunft"]
+source: mwolff77 - https://gemini.google.com/app/a9128b5842153f69
 ---
 
 # Burgen des Lebens

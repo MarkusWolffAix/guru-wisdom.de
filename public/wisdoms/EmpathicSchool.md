@@ -3,6 +3,7 @@ description: "Eine ganzheitliche Vision für ein Schulsystem, das auf Empathie, 
 date: 2026-09-01
 tags: ["Liebe", "Wissenschaft", "Yoga", "Weiche Strukturen", "Theaterpädagogik", "Intrinsische Motivation"]
 categories: ["love", "science"]
+source: mwolff77 - https://gemini.google.com/app/6b59f025a8fa2e05
 ---
 
 # Die Schule der Liebe

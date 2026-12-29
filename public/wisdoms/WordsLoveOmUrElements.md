@@ -5,6 +5,7 @@ description: "Umfassende Liste von Tieren, Pflanzen und Pilzen, die Bezeichnunge
 date: 2026-04-04
 tags: ["Elemente", "Sprache", "Biologie", "Etymologie", "Biologie"]
 categories: ["symbols", "science"]
+source: markus.wolff - https://gemini.google.com/app/f93fb2f89e18842f
 ---
 
 # Vollständige Liste der Lebewesen nach Elementen und spirituellen Begriffen

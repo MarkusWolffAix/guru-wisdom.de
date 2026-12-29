@@ -3,6 +3,7 @@ description: "Die Zahl unserer Gedanken ist endlich. Woran lässt sich erkennen,
 date: 2026-11-08
 tags: ["Liebe", "Achtsamkeit", "Meditation", "Gedanken", "Endlichkeit"]
 categories: ["Heilung & Achtsamkeit", "Liebe & Verbundenheit"]
+source: mwolff77 - https://gemini.google.com/app/147014661bd50973
 ---
 
 # Der Gedanke im Dienst der Liebe

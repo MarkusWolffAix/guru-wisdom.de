@@ -3,6 +3,7 @@ description: "Eine tiefgründige Reise durch die drei Atemräume des Yoga, die p
 date: 2026-07-30
 tags: ["Yoga", "Achtsamkeit", "Biologie", "Vitalkapazität", "Schlüsselbeinatmung", "Atemräume", "Zwerchfellatmung"]
 categories: ["healing", "science"]
+source: mwolff77 - https://gemini.google.com/app/a2ff1c210da6d282
 ---
 
 # Die Welle des Lebens

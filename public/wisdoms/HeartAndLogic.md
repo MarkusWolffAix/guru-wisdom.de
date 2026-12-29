@@ -3,6 +3,7 @@ description: "Eine essayistische Reflexion darüber, dass der menschliche Versta
 date: 2026-04-22
 tags: ["Psychologie", "Liebe", "Philosophie", "Verstand", "Abstraktion", "Systemkritik"]
 categories: ["love", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/f1577972d4ba7704
 ---
 
 # Der Diener des Herzens

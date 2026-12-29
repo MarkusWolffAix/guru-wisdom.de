@@ -3,6 +3,7 @@ description: "Eine Reflexion über die tiefere Bedeutung kindlicher Fragen, geme
 date: 2026-09-01
 tags: ["Liebe", "Psychologie", "Kindliche Neugier", "Seelenpartner"]
 categories: ["love", "healing"]
+source: mwolff77 - https://gemini.google.com/app/eab26a074a73db20
 ---
 
 # Das Geheimnis des Warums

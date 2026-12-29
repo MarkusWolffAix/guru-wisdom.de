@@ -3,6 +3,7 @@ description: "Eine persönliche Reflexion darüber, wie wir durch Achtsamkeit, k
 date: 2026-12-07
 tags: ["Liebe", "Achtsamkeit", "Resonanz", "Vertrauen", "Ego", "Harmonie"]
 categories: ["love", "healing"]
+source: markus.wolff - https://gemini.google.com/app/a73972662a6ee9b4
 ---
 
 # Der unsichtbare Raum der Liebe

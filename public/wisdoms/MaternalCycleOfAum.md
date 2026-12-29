@@ -3,6 +3,7 @@ description: "Eine philosophische Betrachtung des mütterlichen Prinzips als tra
 date: 2026-04-24
 tags: ["OM", "AUM", "Mantra", "Klang", "Schöpfung", "Mutterprinzip", "Zyklus", "Neubeginn"]
 categories: ["spirituality", "symbols"]
+source: markus.wolff - https://gemini.google.com/app/f5f7a3e1811b7218
 ---
 
 # Der kosmische Schoß

@@ -3,6 +3,7 @@ description: "Eine Betrachtung des Lebenswerks von Leonardo da Vinci: Von der sp
 date: 2026-06-15
 tags: ["Christentum", "Liebe", "Leonardo da Vinci", "Mona Lisa", "Abendmahl", "Saper Vedere"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/3a3f3dd9a1eede11
 ---
 
 # Das Universum des Leonardo da Vinci

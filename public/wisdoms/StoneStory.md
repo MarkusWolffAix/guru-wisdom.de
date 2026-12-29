@@ -3,6 +3,7 @@ description: "Eine metaphorische Reise in das Bewusstsein eines Steins und Lekti
 date: 2026-03-27
 tags: ["Erde", "Zeit", "Philosophie", "Geduld", "Metapher", "Verwitterung"]
 categories: ["symbols", "science"]
+source: markus.wolff - https://gemini.google.com/app/c26a86bd024c18e8
 ---
 # Die Geschichte des Steins Kalle Kiesel
 ## Vom glühenden Hitzkopf zum runden Weltentdecker

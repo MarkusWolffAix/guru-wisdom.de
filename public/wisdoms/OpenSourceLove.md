@@ -3,6 +3,7 @@ description: "Eine Reflexion darüber, wie das Ego als Diener der Liebe fungiert
 date: 2026-07-30
 tags: ["Liebe", "Psychologie", "Yoga", "OpenSource", "Ego", "Wertschätzung", "Kritikfähigkeit"]
 categories: ["love", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/50d3b987b4bee624
 ---
 # Die Architektur des Mitgefühls
 ## Wenn das Ego der Liebe dient

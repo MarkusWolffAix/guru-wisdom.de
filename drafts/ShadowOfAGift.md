@@ -3,6 +3,7 @@ description: "Im Englischen ist gift ein Geschenk, im Deutschen kann es töten. 
 date: 2026-10-24
 tags: ["Psychologie", "Antike", "Etymologie", "Gift", "Vertrauen", "Mitgift"]
 categories: ["Geschichte & Mythen", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/3d6110faef5d69fe
 ---
 
 # Der Schatten der Gabe

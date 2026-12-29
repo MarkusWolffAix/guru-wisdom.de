@@ -3,6 +3,7 @@ description: "Eine tiefgründige Analyse der historischen Zyklen von Zerstörung
 date: 2026-04-19
 tags: ["Jerusalem", "Antike", "Psychologie", "Transformation", "Krise", "Babylon", "Persien"]
 categories: ["history", "healing"]
+source: mwolff77 - https://gemini.google.com/app/47c44e67d069cf4a
 ---
 
 # Jerusalem

@@ -3,6 +3,7 @@ description: "Wie ein einziges Wort die Brücke zwischen der geformten Materie d
 date: 2026-10-19
 tags: ["Christentum", "Klang", "Schöpfung", "Elemente", "Erde", "Resonanz", "Farbe"]
 categories: ["spirituality", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/557711c1c29b3d62
 ---
 
 # Das Geheimnis des Tons

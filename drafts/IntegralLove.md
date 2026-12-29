@@ -3,6 +3,7 @@ description: "Das Integral sammelt unendlich viele kleine Teile zu einem Ganzen.
 date: 2026-08-27
 tags: ["Liebe", "Mathematik", "Unendlichkeit", "Integral", "Zuwendung"]
 categories: ["Liebe & Verbundenheit", "Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/75f936d51e0d489b
 ---
 
 # Das Integral des Lebens

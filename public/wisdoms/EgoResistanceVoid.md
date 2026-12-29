@@ -3,6 +3,7 @@ description: "Eine Betrachtung über die Rolle des Egos in Diskussionen, die Mec
 date: 2026-08-08
 tags: ["Psychologie", "Achtsamkeit", "Blitzableiter", "Leere"]
 categories: ["healing", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/d3d97b997c6a9304
 ---
 
 # Das Ego im Gespräch

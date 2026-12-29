@@ -3,6 +3,7 @@ description: "Eine historische Betrachtung über den tiefgreifenden Wandel von e
 date: 2026-07-31
 tags: ["Wissenschaft", "Schöpfung", "Elemente", "Krappwurzel", "Provence", "Zeeland", "Indigo"]
 categories: ["Geschichte & Mythen", "Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/ca3b881aa12ddaac
 ---
 
 # Die Alchemie der Farben

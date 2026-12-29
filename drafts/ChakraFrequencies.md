@@ -3,6 +3,7 @@ description: "Eine Übersicht, die Messwerte des Lichts neben traditionelle und 
 date: 2026-04-23
 tags: ["Yoga", "Klang", "Mantra", "Chakren", "Solfeggio", "Frequenzen", "Kosmische Oktave"]
 categories: ["Spiritualität & Mystik", "Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/d835d79c61294863
 ---
 
 # Die große Chakra-Übersicht

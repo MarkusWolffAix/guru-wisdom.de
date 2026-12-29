@@ -3,6 +3,7 @@ description: "In der längsten Nacht des Jahres verbinden sich alte Alpen-Orakel
 date: 2026-12-20
 tags: ["Christentum", "Liebe", "Thomasnacht", "Wintersonnenwende", "Thomasevangelium", "Rauhnächte"]
 categories: ["history", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/2b7691a5eeca71bc
 ---
 
 # Die Thomasnacht

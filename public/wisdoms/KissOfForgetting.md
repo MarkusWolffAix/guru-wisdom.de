@@ -3,6 +3,7 @@ description: "Eine Reflexion über die alte Legende des Engels, der Neugeborenen
 date: 2026-08-22
 tags: ["Antike", "Liebe", "Psychologie", "Philtrum", "Engel Laila", "Seelenwissen"]
 categories: ["history", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/495bb9fd07cc0c64
 ---
 
 # ✨Der Kuss des Vergessens

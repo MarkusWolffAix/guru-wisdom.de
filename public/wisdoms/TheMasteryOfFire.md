@@ -3,6 +3,7 @@ description: "Eine philosophische Reise über die Bändigung des Feuers, die Har
 date: 2026-04-22
 tags: ["Feuer", "Evolution", "Philosophie", "Mäßigung", "Harmonie", "Horizont"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/9fd1168cb6f291cc
 ---
 
 # Das gezähmte Licht

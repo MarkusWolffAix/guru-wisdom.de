@@ -3,6 +3,7 @@ description: "Zwischen täuschend echtem Ausdruck, umstrittenen inneren Mustern 
 date: 2026-12-25
 tags: ["Psychologie", "Liebe", "Künstliche Intelligenz", "Bewusstsein", "EIM-1", "Bindung"]
 categories: ["Wissenschaft & Natur", "Liebe & Verbundenheit"]
+source: markus.wolff - https://gemini.google.com/app/37b09793b659e4ad
 ---
 
 # Die Hochzeit der Maschinen

@@ -3,6 +3,7 @@ description: "Eine philosophische Abhandlung über den Moment, in dem Einzelteil
 date: 2026-04-13
 tags: ["Psychologie", "Philosophie", "Identität", "Theseus", "Authentizität"]
 categories: ["symbols", "philosophy"]
+source: mwolff77 - https://gemini.google.com/app/bb509f89cab4a3a7
 ---
 
 # Metamorphose und Identität

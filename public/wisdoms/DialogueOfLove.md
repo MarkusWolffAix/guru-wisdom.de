@@ -3,6 +3,7 @@ description: "Eine Reflexion darüber, wie aufrichtiges Bemühen und tiefes Inte
 date: 2026-08-04
 tags: ["Liebe", "Schöpfung", "Klang", "Innere Präsenz", "Aufrichtiges Bemühen"]
 categories: ["love", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/32fe697be7daba68
 ---
 
 # Die Schönheit der Schöpfung

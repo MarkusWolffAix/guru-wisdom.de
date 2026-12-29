@@ -3,6 +3,7 @@ description: "Eine philosophische Betrachtung über das Spannungsfeld zwischen d
 date: 2026-08-07
 tags: ["Liebe", "Yoga", "Raum-Halten", "Verantwortlicher Spaß", "Zynismus"]
 categories: ["love", "healing"]
+source: mwolff77 - https://gemini.google.com/app/6ce1e3fa53c24575
 ---
 
 # Die Balance der Liebe

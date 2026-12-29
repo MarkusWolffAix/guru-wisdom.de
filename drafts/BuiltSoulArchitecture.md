@@ -3,6 +3,7 @@ description: "Ein Spaziergang durch tausend Jahre Baukunst, vom Rundbogen bis zu
 date: 2026-08-11
 tags: ["Antike", "Psychologie", "Architektur", "Baustile", "Zeitgeist"]
 categories: ["Geschichte & Mythen", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/300d5e85a92a099a
 ---
 
 # Die gebaute Seele

@@ -3,6 +3,7 @@ description: "Eine Reflexion √ºber Bernstein als Zeuge der Ewigkeit, von den Tr√
 date: 2026-10-08
 tags: ["Antike", "Unendlichkeit", "Phaethon", "Immanuel Kant", "Bernsteinzimmer"]
 categories: ["history", "science"]
+source: mwolff77 - https://gemini.google.com/app/b650d76cbf625c58
 ---
 
 # Bernstein

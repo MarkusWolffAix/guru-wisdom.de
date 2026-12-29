@@ -3,6 +3,7 @@ description: "Eine tiefe Reflexion über unseren Platz im Universum, vom winzige
 date: 2026-11-15
 tags: ["Unendlichkeit", "Schöpfung", "Milchstraße", "Laniakea"]
 categories: ["home", "science"]
+source: markus.wolff - https://gemini.google.com/app/2899c229f2c893d2
 ---
 
 # Unsere kosmische Heimat

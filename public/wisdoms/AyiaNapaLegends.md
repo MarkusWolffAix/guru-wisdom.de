@@ -3,6 +3,7 @@ description: "Eine Geschichte, der venezianischen und byzantinischen Legenden vo
 date: 2026-04-11
 tags: ["Antike", "Orte", "Zypern", "Ayia Napa", "Meeresmythen"]
 categories: ["history", "home"]
+source: mwolff77 - https://gemini.google.com/app/975f1cbfb6c1aa1f
 ---
 
 # Ayia Napa

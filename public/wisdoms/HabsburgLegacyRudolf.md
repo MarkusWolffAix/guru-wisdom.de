@@ -3,6 +3,7 @@ description: "Eine umfassende Zusammenfassung über das Leben Rudolfs I., seinen
 date: 2026-04-11
 tags: ["Historie", "Europa", "Rudolf I", "Habsburg", "Steiermark", "Speyer"]
 categories: ["history", "home"]
+source: mwolff77 - https://gemini.google.com/app/abf2b59dd13141e5
 ---
 
 # Rudolf I. von Habsburg

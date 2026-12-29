@@ -3,6 +3,7 @@ description: "Die tiefe spirituelle Bedeutung von Ganesha und wie seine Weisheit
 date: 2026-03-27
 tags: ["Ganesha", "Hinduismus", "Hindernisse", "Elefantenkopf", "Modak"]
 categories: ["spirituality", "history"]
+source: markus.wolff - https://gemini.google.com/app/6ecb2d436f09787c
 ---
 # Ganesha
 ## Der Überwinder aller Hindernisse

@@ -3,6 +3,7 @@ description: "Eine Göttin, ein Ring im Auge, eine Blume am Ufer. Drei Dinge tra
 date: 2026-09-10
 tags: ["Antike", "Schöpfung", "Regenbogen", "Iris", "Schwertlilie", "Fleur-de-Lys"]
 categories: ["Symbole & Muster", "Geschichte & Mythen"]
+source: mwolff77 - https://gemini.google.com/app/f2e3b4dcaadc423c
 ---
 
 # Die Farben des Lichts

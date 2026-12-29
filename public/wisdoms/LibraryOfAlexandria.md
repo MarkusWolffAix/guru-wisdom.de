@@ -3,6 +3,7 @@ description: "Eine detaillierte Zusammenfassung der philosophischen, architekton
 date: 2026-04-03
 tags: ["Antike", "Ägypten", "Wissenschaft", "Bibliothek", "Architektur", "Universalwissen"]
 categories: ["history", "science"]
+source: markus.wolff - https://gemini.google.com/app/260bb0f257801524
 ---
 
 # Die Bibliotheca Alexandrina

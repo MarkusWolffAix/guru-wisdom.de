@@ -3,6 +3,7 @@ description: "Geht verloren, was in ein Schwarzes Loch fällt? Über das hologra
 date: 2026-05-01
 tags: ["Unendlichkeit", "Quantenphysik", "Schwarzes Loch", "Holografisches Prinzip", "Erinnerung"]
 categories: ["Wissenschaft & Natur", "Spiritualität & Mystik"]
+source: mwolff77 - https://gemini.google.com/app/55ea336274027f9e
 ---
 
 # Das Universum als Archiv

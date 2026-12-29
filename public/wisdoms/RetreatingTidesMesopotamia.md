@@ -3,6 +3,7 @@ description: "Die historische, mythologische und geografische Entwicklung der me
 date: 2026-04-07
 tags: ["Mesopotamien", "Erde", "Verlandung", "Geografie"]
 categories: ["history", "science"]
+source: mwolff77 - https://gemini.google.com/app/2f4e82ffbb01916b
 ---
 
 # Rückzug der Gezeiten

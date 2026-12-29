@@ -3,6 +3,7 @@ description: "Ein Name, zwei Welten: Eine Betrachtung über Ordnung und Entladun
 date: 2026-10-09
 tags: ["Klang", "Harmonie", "Kontrapunkt", "Stimme", "Bach", "Rockmusik"]
 categories: ["Symbole & Muster", "Geschichte & Mythen"]
+source: mwolff77 - https://gemini.google.com/app/8ada0364d2c89bac
 ---
 
 # Sebastian Bach

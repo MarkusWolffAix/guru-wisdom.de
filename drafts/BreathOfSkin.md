@@ -3,6 +3,7 @@ description: "Eine Reflexion über die Haut als durchlässige Membran, an der si
 date: 2026-11-12
 tags: ["Elemente", "Biologie", "Hautatmung", "Membran", "Lebensstrom"]
 categories: ["Heilung & Achtsamkeit", "Spiritualität & Mystik"]
+source: markus.wolff - https://gemini.google.com/app/254948603af62d3a
 ---
 
 # Der Atem der Haut

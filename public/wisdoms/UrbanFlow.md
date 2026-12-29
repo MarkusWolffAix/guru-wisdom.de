@@ -3,6 +3,7 @@ description: "Ein praktischer und tiefgründiger Plan zur Verbesserung des urban
 date: 2026-06-12
 tags: ["Elemente", "Biologie", "Fallrohr", "Schwammstadt", "Regengarten"]
 categories: ["science", "healing"]
+source: mwolff77 - https://gemini.google.com/app/f4e81cccd20b255f
 ---
 
 # Der städtische Fluss

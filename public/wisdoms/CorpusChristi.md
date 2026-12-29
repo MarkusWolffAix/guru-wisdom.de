@@ -3,6 +3,7 @@ description: "Eine spirituelle und historische Betrachtung des Fronleichnamsfest
 date: 2026-06-04
 tags: ["Christentum", "Aachen", "Meditation", "JulianaVonLüttich", "Alltagsspiritualität"]
 categories: ["spirituality", "history"]
+source: mwolff77 - https://gemini.google.com/app/393e835bc6c863ae
 ---
 
 # Das Mysterium von Fronleichnam

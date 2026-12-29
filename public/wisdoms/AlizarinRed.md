@@ -3,6 +3,7 @@ description: "Eine essayistische Betrachtung der historischen Entwicklung des Ro
 date: 2026-07-31
 tags: ["Antike", "Europa", "Wissenschaft", "Färberkrapp", "Alizarin", "IndustrielleRevolution"]
 categories: ["history", "science"]
+source: mwolff77 - https://gemini.google.com/app/9fa3dc743c8b6517
 ---
 
 # Die Alchimie des Rots

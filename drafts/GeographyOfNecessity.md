@@ -3,6 +3,7 @@ description: "Eine essayistische Reise zu der tiefen Verbundenheit unserer moder
 date: 2026-10-08
 tags: ["Antike", "Aachen", "Handelsrouten", "Wirtschaftsgeschichte", "Bronzezeit", "Erdverbundenheit"]
 categories: ["history", "home"]
+source: mwolff77 - https://gemini.google.com/app/e04d8c84cac75858
 ---
 
 # Die Geografie der Notwendigkeit

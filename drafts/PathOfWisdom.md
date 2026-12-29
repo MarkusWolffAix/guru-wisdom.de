@@ -3,6 +3,7 @@ description: "Wie die Straßen des Frankenberger Viertels den Übergang von inne
 date: 2026-09-21
 tags: ["Aachen", "Traditionen", "Sophienstraße", "Luisenstraße", "Spielplatz"]
 categories: ["Geschichte & Mythen", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/e3e553edaf9fa7e4
 ---
 
 # Der Weg der Weisheit

@@ -3,6 +3,7 @@ description: "Wie der Übergang vom akustischen Erleben der Zeit zum präzisen A
 date: 2026-11-06
 tags: ["Klang", "Wissenschaft", "Uhrschlag", "Zeitmessung", "Pünktlichkeit"]
 categories: ["Geschichte & Mythen", "Wissenschaft & Natur"]
+source: markus.wolff - https://gemini.google.com/app/50a16d6d0a3c75a2
 ---
 
 # Die Entdeckung der Knappheit

@@ -3,6 +3,7 @@ description: "Das Numinose beschreibt das irrationale und paradoxe Erleben des a
 date: 2026-04-29
 tags: ["Psychologie", "Buddhismus", "Hinduismus", "Rudolf Otto", "Mysterium Tremendum", "Das Heilige"]
 categories: ["spirituality", "science"]
+source: mwolff77 - https://gemini.google.com/app/d72288d6c545fc4d
 ---
 
 # Das Numinose

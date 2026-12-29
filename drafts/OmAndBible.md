@@ -3,6 +3,7 @@ description: "Eine Untersuchung der Parallelen zwischen den drei Klängen des OM
 date: 2026-10-25
 tags: ["Spiritualität", "Bibel", "Östliche Philosophie", "OM", "Tiefschlaf", "Bewusstsein"]
 categories: ["Spiritualität & Mystik", "Symbole & Muster"]
+source: markus.wolff - https://gemini.google.com/app/ef9c3da19a36cca5
 ---
 
 # OM und die Bibel

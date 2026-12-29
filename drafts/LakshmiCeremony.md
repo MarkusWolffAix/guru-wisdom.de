@@ -3,6 +3,7 @@ description: "Ein Wegweiser, um durch äußere Rituale, den Rhythmus der Zeit un
 date: 2026-07-25
 tags: ["Hinduismus", "Meditation", "Mantra", "Yoga", "Lakshmi", "Yantra", "Upacharas"]
 categories: ["Spiritualität & Mystik", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/6d412be3645bfab5
 ---
 
 # Die leuchtende Fülle

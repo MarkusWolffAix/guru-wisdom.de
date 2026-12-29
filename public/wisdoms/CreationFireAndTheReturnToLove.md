@@ -3,6 +3,7 @@ description: "Eine philosophische Reise über die Entstehung der Welt aus der ab
 date: 2026-04-22
 tags: ["Feuer", "Schöpfung", "Liebe", "Metaphysik", "Schöpfungsfeuer"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/9fd1168cb6f291cc
 ---
 
 # Vom Ursprung der Trennung

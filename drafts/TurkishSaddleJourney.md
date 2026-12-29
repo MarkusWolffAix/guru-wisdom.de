@@ -3,6 +3,7 @@ description: "Eine faszinierende Synthese aus medizinischer Anatomie der Hypophy
 date: 2026-04-07
 tags: ["Anatomie", "Spiritualität", "Chakren", "Hypophyse", "Mythologie", "Metapher"]
 categories: ["Symbole & Muster", "Spiritualität & Mystik"]
+source: markus.wolff - https://gemini.google.com/app/d71a4a676917419a
 ---
 
 # Der Türkensattel

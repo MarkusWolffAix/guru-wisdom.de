@@ -3,6 +3,7 @@ description: "Eine Betrachtung darüber, wie physikalische Lichtfrequenzen mit d
 date: 2026-08-07
 tags: ["Yoga", "Biologie", "Liebe", "Farbtemperatur", "Urvertrauen", "Wurzelchakra", "Sakralchakra"]
 categories: ["spirituality", "science"]
+source: mwolff77 - https://gemini.google.com/app/c5fdd8bad2d61029
 ---
 
 # Licht und Chakren

@@ -3,6 +3,7 @@ description: "Eine Reflexion über die heißen Thermalquellen von Aachen und die
 date: 2026-05-15
 tags: ["Antike", "Aachen", "Elemente", "Apollo Grannus", "Thermalquellen"]
 categories: ["Geschichte & Mythen", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/75cab30317b625ee
 ---
 
 # Aquisgranum

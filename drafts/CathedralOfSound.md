@@ -3,6 +3,7 @@ description: "Eine Betrachtung der geistigen Verwandtschaft zwischen Anton Bruck
 date: 2026-05-10
 tags: ["Klang", "Liebe", "Unendlichkeit", "Bruckner", "Wagner", "Parsifal"]
 categories: ["Spiritualität & Mystik", "Liebe & Verbundenheit"]
+source: mwolff77 - https://gemini.google.com/app/c00f25d2c7a57192
 ---
 
 # Die Klangkathedrale

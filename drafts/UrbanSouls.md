@@ -3,6 +3,7 @@ description: "Eine Betrachtung über das weiche j, den trockenen Humor und die K
 date: 2026-08-30
 tags: ["Klang", "Liebe", "Rheinland", "Berlin", "Dialekt", "Toleranz"]
 categories: ["Heimat & Herkunft", "Geschichte & Mythen"]
+source: mwolff77 - https://gemini.google.com/app/ec86391dd50f2156
 ---
 
 # Klangbrücken der Toleranz

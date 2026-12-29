@@ -3,6 +3,7 @@ description: "Eine tiefgründige etymologische und topographische Betrachtung ü
 date: 2026-05-11
 tags: ["Aachen", "Antike", "Achtsamkeit", "Pranger", "Rechtsgeschichte", "Acht", "ahta", "âhta" ]
 categories: ["history", "healing"]
+source: mwolff77 - https://gemini.google.com/app/cfc27a4764c29461
 ---
 
 # Topographie der Aufmerksamkeit

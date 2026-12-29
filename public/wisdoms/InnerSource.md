@@ -3,6 +3,7 @@ description: "Eine Reflexion über die verborgenen Quellbereiche unseres Lebens 
 date: 2026-04-19
 tags: ["Psychologie", "Heilung", "Karstquelle", "Resilienz", "Naturmetapher"]
 categories: ["healing", "history"]
+source: markus.wolff - https://gemini.google.com/app/3e7aed6f1b084e68
 ---
 
 # Die innere Karstquelle

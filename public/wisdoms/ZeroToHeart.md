@@ -3,6 +3,7 @@ description: "Eine philosophische, mathematische und geometrische Betrachtung, w
 date: 2026-06-01
 tags: ["Null", "Liebe", "Mathematik", "Schöpfung", "Leere Menge", "Perspektivwechsel"]
 categories: ["symbols", "science"]
+source: mwolff77 - https://gemini.google.com/app/a27a2b7a50e2c9d9
 ---
 
 # Geometrie der Liebe

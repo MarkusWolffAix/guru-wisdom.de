@@ -3,6 +3,7 @@ description: "Ein essayistischer Spaziergang durch den Wald der Geschichte, um d
 date: 2026-08-03
 tags: ["Aachen", "Christentum", "Gedächtnispalast", "Mnemotechnik"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/305cfb72b2b05642
 ---
 
 # Der Pfad der Kronen

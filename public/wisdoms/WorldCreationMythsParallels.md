@@ -3,6 +3,7 @@ description: "Eine detaillierte Betrachtung der strukturellen und inhaltlichen G
 date: 2026-04-05
 tags: ["Schöpfung", "Religionen", "Mythen", "Papatūānuku", "Welteltern", "Vergleichende Mythologie"]
 categories: ["history", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/e47b835daf07ee66
 ---
 
 # Schöpfungsmythen der Welt

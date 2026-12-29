@@ -3,6 +3,7 @@ description: "Eine mystische Betrachtung des Sündenfalls als innere Bewusstsein
 date: 2026-11-22
 tags: ["Christentum", "Yoga", "Liebe", "Schöpfung", "Kundalini", "Sündenfall", "Wirbelsäule", "Weisheit"]
 categories: ["Spiritualität & Mystik", "Symbole & Muster"]
+source: markus.wolff - https://gemini.google.com/app/c80eac0d914543db
 ---
 
 # Der Garten in uns selbst

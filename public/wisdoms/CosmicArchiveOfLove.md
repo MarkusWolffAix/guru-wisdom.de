@@ -4,6 +4,7 @@ description: "Eine essayistische Betrachtung über die Form des Universums, in d
 date: 2026-10-01
 tags: ["Liebe", "Schöpfung", "Unendlichkeit", "Lichtgeschwindigkeit", "Sternstunden", "Kosmische Geometrie"]
 categories: ["love", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/57e481676c8a24a2
 ---
 
 # Das Archiv als Lichts

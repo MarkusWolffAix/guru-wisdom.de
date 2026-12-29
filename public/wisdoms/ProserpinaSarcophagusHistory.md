@@ -3,6 +3,7 @@ description: "Eine ausführliche Betrachtung des antiken Proserpina-Mythos, sein
 date: 2026-04-09
 tags: ["Aachen", "Antike", "Historie", "Proserpina", "Sarkophag", "Spolien"]
 categories: ["history", "home"]
+source: mwolff77 - https://gemini.google.com/app/31c6a68ff893d99b
 ---
 
 # Proserpina-Sarkophag

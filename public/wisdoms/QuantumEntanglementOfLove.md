@@ -3,6 +3,7 @@ description: "Eine philosophische, physikalische und mathematische Betrachtung d
 date: 2026-10-24
 tags: ["Verbundenheit", "Liebe", "Bewusstsein", "Quantenphysik", "Quantenverschränkung", "Albert Einstein", "Panpsychismus", "Advaita", "Resonanz"]
 categories: ["science", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/9742df7fbc270f95
 ---
 
 # Spukhafte Fernwirkung oder das Band der Liebe

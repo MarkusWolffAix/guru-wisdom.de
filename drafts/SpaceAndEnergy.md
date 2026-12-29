@@ -3,6 +3,7 @@ description: "Vom Backofen über die Zellbiologie bis hin zur Demokratie: Wie da
 date: 2026-12-06
 tags: ["Biologie", "Philosophie", "Schöpfung", "Thermodynamik", "Demokratie", "Ermöglichungsraum"]
 categories: ["Wissenschaft & Natur"]
+source: markus.wolff - https://gemini.google.com/app/8352531fda77ab2e
 ---
 
 # Die Architektur von Raum und Energie

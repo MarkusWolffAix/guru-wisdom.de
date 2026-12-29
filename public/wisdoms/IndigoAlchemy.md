@@ -3,6 +3,7 @@ description: "Eine Betrachtung über die Botanik, Chemie und Geschichte des Indi
 date: 2026-07-31
 tags: ["Indien", "Biologie", "Indigo", "Satyagraha", "Alchemie"]
 categories: ["science", "history"]
+source: mwolff77 - https://gemini.google.com/app/c92286172290686b
 ---
 
 # Vom unsichtbaren Keim zum tiefen Blau

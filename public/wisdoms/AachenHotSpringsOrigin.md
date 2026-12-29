@@ -3,6 +3,7 @@ description: "Eine umfassende Zusammenfassung über die geologischen Ursprünge,
 date: 2026-04-08
 tags: ["Aachen", "Elemente", "Erde", "Thermalwasser", "Geologie", "Heilkraft"]
 categories: ["home", "science"]
+source: mwolff77 - https://gemini.google.com/app/eb14b05c4eda261a
 ---
 
 # Aachener Thermalquellen

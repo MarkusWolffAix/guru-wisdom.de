@@ -3,6 +3,7 @@ description: "Eine Betrachtung über die Herkunft der Eselsbrücke und wie das S
 date: 2026-09-03
 tags: ["Psychologie", "Achtsamkeit", "Eselsbruecke", "Spiegelbild", "Wortspiel"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/725967464579e383
 ---
 
 # Die Eselsbrücke

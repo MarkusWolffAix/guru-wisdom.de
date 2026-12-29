@@ -3,6 +3,7 @@ description: "Eine Reise durch die Essenz Sri Lankas, in der sich der epische Ka
 date: 2026-06-25
 tags: ["Buddhismus", "Hinduismus", "Indien", "Ramayana", "Ceylon-Zimt", "Jaya Sri Maha Bodhi"]
 categories: ["Geschichte & Mythen", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/4f0748dbc7805b0f
 ---
 
 # Die Träne Indiens

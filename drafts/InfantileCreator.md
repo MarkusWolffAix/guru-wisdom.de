@@ -3,6 +3,7 @@ description: "Eine philosophische und mythologische Betrachtung der Frage, ob da
 date: 2026-11-22
 tags: ["Antike", "Schöpfung", "Psychologie", "Gnosis", "Demiurg", "Theodizee"]
 categories: ["Geschichte & Mythen"]
+source: markus.wolff - https://gemini.google.com/app/ed3388a7e54b0702
 ---
 
 # Der kosmische Sandkasten

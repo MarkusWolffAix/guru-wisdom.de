@@ -3,6 +3,7 @@ description: "Warum volle Kammern nicht immer ruhig schlafen lassen. Über das A
 date: 2026-11-10
 tags: ["Psychologie", "Achtsamkeit", "Verlustangst", "Besitz", "Vertrauen"]
 categories: ["Heilung & Achtsamkeit", "Liebe & Verbundenheit"]
+source: mwolff77 - https://gemini.google.com/app/0301abebc2963b19
 ---
 
 # Die volle Vorratskammer

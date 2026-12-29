@@ -3,6 +3,7 @@ description: "Ein konkretes Handout zur Integration von Mikropausen, Asanas, Pra
 date: 2026-08-29
 tags: ["Achtsamkeit", "Yoga", "Pranayama", "Ujjayi", "Klassische Musik", "Fokus"]
 categories: ["healing"]
+source: mwolff77 - https://gemini.google.com/app/84926b594e345b8e
 ---
 
 # Die Kunst des bewussten Verweilens

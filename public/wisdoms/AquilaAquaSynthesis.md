@@ -3,6 +3,7 @@ description: "Eine tiefe Untersuchung der Verwandlung vom kriegerischen Steinadl
 date: 2026-05-14
 tags: ["Antike", "Aachen", "OM", "Liebe", "Ur-Resonanz", "Steinadler", "Aquila"]
 categories: ["spirituality", "history"]
+source: mwolff77 - https://gemini.google.com/app/aeb039cd16fb8500
 ---
 
 # Der Adler des fließenden Lichts

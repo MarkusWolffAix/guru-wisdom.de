@@ -3,6 +3,7 @@ description: "Eine Reflexion über den natürlichen Alterungsprozess des Gehirns
 date: 2026-11-14
 tags: ["Biologie", "Psychologie", "Neuroplastizität", "Myelin", "Dopamin"]
 categories: ["Wissenschaft & Natur", "Heilung & Achtsamkeit"]
+source: markus.wolff - https://gemini.google.com/app/22e70707269522d2
 ---
 
 # Der Jungbrunnen im Gehirn

@@ -3,6 +3,7 @@ description: "Wie formlose Energie durch Struktur und Widerstand zu ihrer wahren
 date: 2026-07-25
 tags: ["Elemente", "Psychologie", "Hingabe", "Transformation", "Ozeanwelle"]
 categories: ["spirituality", "science"]
+source: mwolff77 - https://gemini.google.com/app/f6308c9fd6edb108
 ---
 
 # Wasser und Widerstand

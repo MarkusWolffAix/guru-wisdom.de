@@ -3,6 +3,7 @@ description: "Gute Gedanken kommen oft beim Gehen. Eine Betrachtung darüber, ob
 date: 2026-09-18
 tags: ["Gaia", "Achtsamkeit", "Liebe", "Erkenntnis", "Stille"]
 categories: ["Spiritualität & Mystik", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/78bcaf5b09d52773
 ---
 
 # Die Weisheit der Erde

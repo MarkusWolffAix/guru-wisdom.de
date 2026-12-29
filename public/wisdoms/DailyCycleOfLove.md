@@ -3,6 +3,7 @@ description: "Eine Reflexion über den Tagesablauf als bewusster Akt der Schöpf
 date: 2026-05-20
 tags: ["Achtsamkeit", "Liebe", "Schöpfung", "Transformation", "Naturverbundenheit", "Innere Pflege"]
 categories: ["healing", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/6249a491a3996a55
 ---
 
 # Der atmende Tag

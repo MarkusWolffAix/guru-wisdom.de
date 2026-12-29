@@ -3,6 +3,7 @@ description: "Eine mystisch-wissenschaftliche Betrachtung über Schwarze Löcher
 date: 2026-08-29
 tags: ["Liebe", "Schöpfung", "Quantenphysik", "Schwarzes Loch", "Raumkrümmung", "Sternenstaub"]
 categories: ["spirituality", "science"]
+source: mwolff77 - https://gemini.google.com/app/721cd8570446b602
 ---
 # Das Kosmische Auge
 ## Die Atmung der Schöpfung durch Liebe und Sternenstaub

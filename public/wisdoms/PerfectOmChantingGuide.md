@@ -3,6 +3,7 @@ description: "Eine umfassende und fundierte Anleitung zum Chanten des perfekten 
 date: 2026-03-30
 tags: ["OM", "AUM", "Mantra", "Yoga", "Achtsamkeit", "Chanting", "Sandhi", "Praxis"]
 categories: ["spirituality", "healing"]
+source: markus.wolff - https://gemini.google.com/app/306bc6f6996b7228
 ---
 
 # Der perfekte Om-Chanting Guide

@@ -3,6 +3,7 @@ description: "Wie aus dem alten Urušalim das hebräische Yerushalayim wurde: ei
 date: 2026-05-10
 tags: ["Jerusalem", "Antike", "Christentum", "Urušalim", "Yerushalayim", "Shalom", "Offenbarung"]
 categories: ["Geschichte & Mythen", "Spiritualität & Mystik"]
+source: mwolff77 - https://gemini.google.com/app/7c189491a4c888a4
 ---
 
 # Jerusalem

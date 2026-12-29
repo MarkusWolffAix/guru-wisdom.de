@@ -3,6 +3,7 @@ description: "Die Geschichte des arktischen Archipels Spitzbergen zeigt, wie ein
 date: 2026-12-07
 tags: ["Gaia", "Schöpfung", "Spitzbergen", "Svalbard", "Spitzbergenvertrag", "Saatguttresor"]
 categories: ["Geschichte & Mythen", "Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/30fb9b8f32656433
 ---
 
 # Spitzbergen als Ort des Friedens

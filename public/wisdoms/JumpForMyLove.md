@@ -4,6 +4,7 @@ date: 2026-04-26
 tags: ["Liebe", "Psychologie", "Mut", "Verletzlichkeit", "Komfortzone"]
 categories: ["love", "healing"]
 audio: false
+source: mwolff77 - https://gemini.google.com/app/ad391bb43433c6b0
 ---
 
 # Der Sprung ins Ungewisse

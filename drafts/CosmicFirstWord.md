@@ -3,6 +3,7 @@ description: "Eine philosophische Reise vom antiken Logos zu der Frage, ob am Be
 date: 2026-06-15
 tags: ["Liebe", "Klang", "Antike", "Christentum", "Logos", "Johannesevangelium"]
 categories: ["Spiritualität & Mystik", "Liebe & Verbundenheit"]
+source: mwolff77 - https://gemini.google.com/app/42b948c9adb87a40
 ---
 
 # Im Anfang war das Gefühl

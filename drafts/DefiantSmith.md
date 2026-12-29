@@ -3,6 +3,7 @@ description: "Eine Betrachtung der Aachener Legende vom Wehrhaften Schmied und d
 date: 2026-04-23
 tags: ["Aachen", "Feuer", "Gertrudisnacht", "Wehrhafter Schmied", "Mut", "Gemeinschaft"]
 categories: ["Geschichte & Mythen", "Heimat & Herkunft"]
+source: mwolff77 - https://gemini.google.com/app/5d1b1262832f7ebe
 ---
 
 # Der Wehrhafte Schmied von Aachen

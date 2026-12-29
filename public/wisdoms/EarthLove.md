@@ -3,6 +3,7 @@ description: "Eine Reflexion über die Erde als lebendiges Wesen, den universell
 date: 2026-05-04
 tags: ["Liebe", "Gaia", "Achtsamkeit", "Interesse", "Geschichten"]
 categories: ["love", "healing"]
+source: mwolff77 - https://gemini.google.com/app/fbaea74496722739
 ---
 
 # Die Chronik der Wärme

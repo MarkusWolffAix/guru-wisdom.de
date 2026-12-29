@@ -4,6 +4,7 @@ date: 2026-04-12
 tags: ["Achtsamkeit", "Psychologie", "Morgenroutine", "Dankbarkeit", "Mindset"]
 categories: ["healing", "spirituality"]
 audio: false
+source: markus.wolff - https://gemini.google.com/app/3944b6e553b3874a
 ---
 
 # The Winning Day

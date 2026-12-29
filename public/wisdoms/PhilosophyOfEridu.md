@@ -3,6 +3,7 @@ description: "Eine Betrachtung über die mystische Verbindung von Sprache, Urspr
 date: 2026-04-06
 tags: ["Mesopotamien", "Antike", "Philosophie", "Eridu", "Mystik", "Einheit"]
 categories: ["history", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/12ce9d06cb5457ae
 ---
 
 # Die Philosophie von Er-i-du

@@ -3,6 +3,7 @@ description: "Eine tiefe philosophische Betrachtung über das universelle Gesetz
 date: 2026-04-26
 tags: ["Hinduismus", "Schöpfung", "Gottheiten", "Vedanta", "Tantra", "Bewusstsein", "Energie"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/ad391bb43433c6b0
 ---
 
 # Die Kosmische Ordnung

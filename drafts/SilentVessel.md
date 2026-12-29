@@ -3,6 +3,7 @@ description: "Die Legende der Töpferinnen Justa und Rufina aus Sevilla und die 
 date: 2026-05-12
 tags: ["Antike", "Christentum", "Achtsamkeit", "Sevilla", "Justa und Rufina", "Salambo"]
 categories: ["Geschichte & Mythen", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/3e4dd78947d6c626
 ---
 
 # Sevilla

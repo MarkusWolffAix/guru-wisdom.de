@@ -3,6 +3,7 @@ description: "Eine essayistische Betrachtung über die physikalische Rayleigh-St
 date: 2026-04-26
 tags: ["Licht", "Physik", "Spiritualität", "Rayleigh-Streuung", "Tagesrhythmus", "Farbspektrum"]
 categories: ["science", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/c583cbeaf751d5b0
 ---
 
 # Der Rhythmus des Lichts

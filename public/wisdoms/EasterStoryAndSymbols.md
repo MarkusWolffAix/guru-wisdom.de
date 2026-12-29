@@ -3,6 +3,7 @@ description: "Eine umfassende Zusammenfassung der biblischen Ostergeschichte, de
 date: 2026-04-03
 tags: ["Christentum", "Symbole", "Ostern", "Grabstein", "Osterei", "Osterhase"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/8dba92b952162a94
 ---
 
 # Ostern

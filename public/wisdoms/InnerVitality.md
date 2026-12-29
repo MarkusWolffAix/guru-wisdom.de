@@ -3,6 +3,7 @@ description: "Eine tiefe Ergründung von Tantra als Weg zur inneren Verbundenhei
 date: 2026-09-24
 tags: ["Yoga", "Achtsamkeit", "Feuer", "Liebe", "Mondpraxis", "Pranayama"]
 categories: ["healing", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/ab15307b62474ef9
 ---
 
 # Lebendige Präsenz

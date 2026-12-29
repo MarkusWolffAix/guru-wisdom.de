@@ -3,6 +3,7 @@ description: "Eine essayistische Betrachtung über das Erwachsenwerden als inner
 date: 2026-08-09
 tags: ["Psychologie", "Achtsamkeit", "Verantwortung", "Selbstfürsorge"]
 categories: ["healing"]
+source: mwolff77 - https://gemini.google.com/app/1233329d095fdb21
 ---
 
 # Der Weg des Erwachsenwerdens

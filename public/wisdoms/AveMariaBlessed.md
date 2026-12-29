@@ -3,6 +3,7 @@ description: "Eine essayistische Reflexion über das Ave Maria, die tröstende K
 date: 2026-04-18
 tags: ["Maria", "Christentum", "Klang", "Ave Maria", "Gebenedeit", "Kunstgeschichte"]
 categories: ["history", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/9885b381565ff7b2
 ---
 
 # Ave Maria

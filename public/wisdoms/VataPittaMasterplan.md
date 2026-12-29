@@ -3,6 +3,7 @@ description: "Ein vollumfängliches, ungekürztes Ayurveda-Dossier zur Harmonisi
 date: 2026-03-27
 tags: ["Ayurveda", "Biologie", "Heilung", "Vata", "Pitta", "Doshas"]
 categories: ["healing", "science"]
+source: markus.wolff - https://gemini.google.com/app/80d7448d64edd8cf
 ---
 # Der Vata-Pitta Masterplan
 ## Doshas im Gleichgewicht halten

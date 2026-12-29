@@ -3,6 +3,7 @@ description: "Eine Betrachtung darüber, wie Empathie als Brücke der Liebe geda
 date: 2026-09-17
 tags: ["Liebe", "Psychologie", "Achtsamkeit", "Projektion", "Verstrickung"]
 categories: ["love", "healing"]
+source: mwolff77 - https://gemini.google.com/app/4153dbe8c24ed2d7
 ---
 
 # Empathie als Brücke der Liebe

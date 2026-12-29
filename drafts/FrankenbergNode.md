@@ -3,6 +3,7 @@ description: "Ein Überblick über die mystischen Verbindungen zwischen Biografi
 date: 2026-10-07
 tags: ["Aachen", "Schöpfung", "Pastorplatz", "Anne Frank", "Knechtsteden"]
 categories: ["Heimat & Herkunft", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/e3e553edaf9fa7e4
 ---
 
 # Das Frankenberger Netz

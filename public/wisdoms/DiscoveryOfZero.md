@@ -3,6 +3,7 @@ description: "Erforsche die faszinierende Geschichte der Null und wie sie Mathem
 date: 2026-03-27
 tags: ["Mathematik", "Null", "Indien", "Shunyata", "Leere", "Zahlensystem"]
 categories: ["symbols", "history"]
+source: markus.wolff - https://gemini.google.com/app/8167cb0532e40e8f
 ---
 # Die Entdeckung der Null
 ## Der Ursprung des Nichts

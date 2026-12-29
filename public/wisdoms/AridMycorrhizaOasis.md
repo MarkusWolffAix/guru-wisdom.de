@@ -3,6 +3,7 @@ description: "Eine Reise in die verborgenen Netzwerke der Erde: Wie wir durch Ge
 date: 2026-06-08
 tags: ["Biologie", "Elemente", "Fallenkultur", "Ollas", "Permakultur"]
 categories: ["science", "healing"]
+source: mwolff77 - https://gemini.google.com/app/7dba77d0b6d308bc
 ---
 
 # Das Wood Wide Web der Wüste

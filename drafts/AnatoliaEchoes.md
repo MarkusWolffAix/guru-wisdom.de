@@ -3,6 +3,7 @@ description: "Eine Reise durch die Schichten der anatolischen Geschichte, die di
 date: 2026-10-08
 tags: ["Antike", "Christentum", "Byzanz", "Istanbul", "Identität", "Sprachwandel"]
 categories: ["Geschichte & Mythen", "Heimat & Herkunft"]
+source: mwolff77 - https://gemini.google.com/app/d79f76d4170ea371
 ---
 
 # Die Echos von Anatolien

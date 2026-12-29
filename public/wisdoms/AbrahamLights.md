@@ -3,6 +3,7 @@ description: "Ein tiefer Einblick in die mystischen Aspekte und die innere Erleu
 date: 2026-03-27
 tags: ["Abraham", "Licht", "Schöpfung", "Mystik", "Erleuchtung", "Offenbarung"]
 categories: ["history", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/a629df53e02dfb37
 ---
 # Das Licht in der Geschichte Abrahams (Ibrahim)
 ## Erleuchtung auf dem spirituellen Pfad

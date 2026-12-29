@@ -3,6 +3,7 @@ description: "Eine essayistische Betrachtung der faszinierenden Parallelen zwisc
 date: 2026-04-29
 tags: ["Hinduismus", "Psychologie", "Kollektives Unbewusstes", "Archetypen", "Individuation"]
 categories: ["spirituality", "healing"]
+source: mwolff77 - https://gemini.google.com/app/5d95247355273e32
 ---
 
 # Architektur der Seele

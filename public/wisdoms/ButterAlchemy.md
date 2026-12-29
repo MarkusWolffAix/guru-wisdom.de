@@ -3,6 +3,7 @@ description: "Eine philosophische Betrachtung über den Prozess des Butterns als
 date: 2026-09-07
 tags: ["Yoga", "Elemente", "Tapas", "Phasenumkehr", "Dialektik"]
 categories: ["spirituality", "healing"]
+source: mwolff77 - https://gemini.google.com/app/9c3ceabd5dbfdd51
 ---
 
 # Die Alchemie der Butter

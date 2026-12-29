@@ -3,6 +3,7 @@ description: "Entdecke, wie unser Fasziennetzwerk den Körper stützt und Emotio
 date: 2026-03-27
 tags: ["Biologie", "Heilung", "Achtsamkeit", "Faszien", "Bindegewebe", "Körperbewusstsein"]
 categories: ["healing", "science"]
+source: markus.wolff - https://gemini.google.com/app/b3e3ef3a2df36626
 ---
 # Die Faszien
 ## Das versteckte Netzwerk unseres Bewusstseins

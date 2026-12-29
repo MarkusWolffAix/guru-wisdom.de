@@ -3,6 +3,7 @@ description: "Eine Betrachtung über die Vereinigung des Höheren Selbst im göt
 date: 2026-09-24
 tags: ["Yoga", "Liebe", "Schöpfung", "Klang", "Kreativität", "Urfreude", "Karma Yoga"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/50ef35f0911bceb9
 ---
 
 # Das göttliche Spiel

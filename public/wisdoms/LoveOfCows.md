@@ -3,6 +3,7 @@ description: "Zusammenfassung eines kreativen Projekts über das Verschenken von
 date: 2026-04-03
 tags: ["Liebe", "Indien", "Erinnerung", "Loslassen", "Kunstprojekt"]
 categories: ["love", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/705e96d33001e5b2
 ---
 
 # Die Gabe der drei Kühe

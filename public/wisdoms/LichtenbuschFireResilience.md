@@ -3,6 +3,7 @@ description: "Wie aus Flüchen ein Segen und aus zerstörerischem Feuer ein Ort 
 date: 2026-04-21
 tags: ["Aachen", "Feuer", "Heilung", "Banneux", "Lichtenbusch", "Resilienz", "Grenze"]
 categories: ["home", "healing"]
+source: mwolff77 - https://gemini.google.com/app/ab82e275a1410292
 ---
 
 # Segen aus Flüchen

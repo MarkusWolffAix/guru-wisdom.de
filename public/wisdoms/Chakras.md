@@ -3,6 +3,7 @@ description: "Die Synthese aus Selbst, Gemeinschaft und dem Inneren Kind. Eine t
 date: 2026-03-27
 tags: ["Yoga", "Energie", "Hinduismus", "Chakren", "Inneres Kind", "Tantra"]
 categories: ["spirituality", "healing"]
+source: markus.wolff - https://gemini.google.com/app/34d6d7e77b87dbfc
 ---
 # Der Weg der Chakren
 ## Die Synthese aus Selbst, Gemeinschaft und dem Inneren Kind

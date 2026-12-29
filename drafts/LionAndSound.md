@@ -3,6 +3,7 @@ description: "Eine sprachhistorische Reise, die zeigt, wie zwei gleiche Klänge 
 date: 2026-10-30
 tags: ["Indien", "Klang", "Sikhismus", "Singh und Kaur", "Gleichheit", "Etymologie"]
 categories: ["Geschichte & Mythen", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/d8e1ea5e948d3996
 ---
 
 # Die Täuschung des Klangs

@@ -3,6 +3,7 @@ description: "Eine tiefgründige Reflexion über die sprachlichen, biologischen 
 date: 2026-04-24
 tags: ["Mutter", "AUM", "Linguistik", "Neurobiologie", "Spiritualität", "Urklang"]
 categories: ["Wissenschaft & Natur", "Spiritualität & Mystik"]
+source: markus.wolff - https://gemini.google.com/app/f5f7a3e1811b7218
 ---
 
 # Der universelle Klang der Geborgenheit

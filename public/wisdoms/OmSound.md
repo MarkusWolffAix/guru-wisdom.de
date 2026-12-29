@@ -4,6 +4,7 @@ date: 2026-03-27
 tags: ["OM", "AUM", "Mantra", "Klang", "Meditation", "Schwingung", "Fünf Elemente", "Weißes Licht"]
 categories: ["spirituality", "healing"]
 audio: false
+source: markus.wolff - https://gemini.google.com/app/00e3edbe8da6b146
 ---
 # Der Klang von Om
 ## Die Urfrequenz des Universums

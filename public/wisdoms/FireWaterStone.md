@@ -3,6 +3,7 @@ description: "Eine philosophische Reise von den kosmischen Ringen in Stonehenge 
 date: 2026-08-21
 tags: ["Aachen", "Wasser", "Feuer", "Elemente", "Stonehenge", "Blaustein", "Dualität"]
 categories: ["history", "home"]
+source: mwolff77 - https://gemini.google.com/app/276ab6605aecb5c7
 ---
 
 # Die Alchemie der Blausteine

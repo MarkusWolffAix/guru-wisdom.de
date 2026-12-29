@@ -3,6 +3,7 @@ description: "Eine tiefgründige Reflexion über die erdende, drachenhafte Kraft
 date: 2026-07-04
 tags: ["Meditation", "Mantra", "Elemente", "Gravia", "Kosmischer Fokus", "Silbe Ma"]
 categories: ["healing", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/78bac511d10ae0c4
 ---
 
 # Dragon Island

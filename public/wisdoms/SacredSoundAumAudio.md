@@ -3,6 +3,7 @@ description: "Eine Parabel über den Barbier, das Anpusten der Glut und das Feue
 date: 2026-11-03
 tags: ["Bewusstsein", "Achtsamkeit", "Resonanz", "Weisheit", "Mantra", "Sanskrit", "Etymologie", "Urklang"]
 categories: ["spirituality", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/5edae909e07adc19
 ---
 
 # Der Barbier, das Feuer am Ohr und das Geheimnis des Hörens

@@ -3,6 +3,7 @@ description: "Erde, Wasser, Feuer, Luft und Äther: Wie Elemente unsere Gesundhe
 date: 2026-03-27
 tags: ["OM", "Elemente", "Natur", "Hinduismus", "Panchamahabhuta", "Tattvas", "Äther"]
 categories: ["science", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/851cb688771f5e44
 ---
 
 # Die Philosophie der fünf Elemente

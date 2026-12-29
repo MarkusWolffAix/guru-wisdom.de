@@ -3,6 +3,7 @@ description: "Die historische und legendäre Erzählung von Martin von Tours, de
 date: 2026-11-11
 tags: ["Christentum", "Liebe", "Sankt Martin", "Mantelteilung"]
 categories: ["history", "love"]
+source: markus.wolff - https://gemini.google.com/app/ed9d767dc9bb722e
 ---
 
 # Die Legende von Sankt Martin

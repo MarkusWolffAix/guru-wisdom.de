@@ -3,6 +3,7 @@ description: "Eine umfassende Zusammenfassung der spirituellen Schöpfungsgeschi
 date: 2026-03-31
 tags: ["OM", "Quantenphysik", "Schöpfung", "Urknall", "Prana", "Äther", "Kosmologie"]
 categories: ["science", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/14358440b4f144e4
 ---
 
 # Kosmische Schöpfung

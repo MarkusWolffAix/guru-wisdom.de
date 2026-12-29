@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung über die Kerzenflamme als Spiegel 
 date: 2026-05-27
 tags: ["Feuer", "Elemente", "Wissenschaft", "Chemolumineszenz", "Verdichtungstheorie", "Auflösung"]
 categories: ["spirituality", "science"]
+source: mwolff77 - https://gemini.google.com/app/fbc99361354a31ae
 ---
 
 # Das blaue Herz

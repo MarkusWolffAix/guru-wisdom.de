@@ -3,6 +3,7 @@ description: "Eine Reflexion über die Piazza San Giovanni in Oneglia, wo das hi
 date: 2026-05-10
 tags: ["Christentum", "Aachen", "Elemente", "Oneglia", "Wandgemälde", "Paolo Nutini", "Offenbarung"]
 categories: ["spirituality", "history"]
+source: mwolff77 - https://gemini.google.com/app/3ea9a1ec67c0f15d
 ---
 
 # Piazza San Giovanni

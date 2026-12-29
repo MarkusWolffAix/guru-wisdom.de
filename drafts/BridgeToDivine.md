@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung über die Rolle als Brückenbauer z
 date: 2026-09-30
 tags: ["Liebe", "Empathie", "Stille", "Brückenbauer"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/56d4b66545d49262
 ---
 
 # Die Brücke zur Göttlichkeit

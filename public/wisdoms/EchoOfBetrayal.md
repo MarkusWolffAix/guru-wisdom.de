@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung der räumlichen, psychologischen un
 date: 2026-11-28
 tags: ["Christentum", "Liebe", "Leonardo da Vinci", "Mona Lisa", "Judas"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/81345dbe76caa159
 ---
 
 # Das Echo des Verrats

@@ -3,6 +3,7 @@ description: "Eine philosophische und physikalische Betrachtung darüber, wie Kl
 date: 2026-09-23
 tags: ["Quantenphysik", "Klang", "Liebe", "Stringtheorie", "Nada Brahma", "Relationalität"]
 categories: ["spirituality", "science"]
+source: mwolff77 - https://gemini.google.com/app/e0f6fd16a3db171d
 ---
 
 # Die kosmische Symphonie

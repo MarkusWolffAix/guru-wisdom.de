@@ -3,6 +3,7 @@ description: "Ayurvedische Einblicke in die Verdauung und wie ein starkes Verdau
 date: 2026-03-27
 tags: ["Biologie", "Heilung", "Ayurveda", "Verdauung", "Agni", "Stoffwechsel"]
 categories: ["science", "healing"]
+source: markus.wolff - https://gemini.google.com/app/7de76e8b7f6aa414
 ---
 # Unser Verdauungssystem
 ## Agni und das Feuer des Lebens

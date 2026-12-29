@@ -3,6 +3,7 @@ description: "Eine Reflexion über Empathie als Fundament des Universums, das Ü
 date: 2026-09-09
 tags: ["Liebe", "Wissenschaft", "Intuition", "Empathie", "Albert Einstein"]
 categories: ["love", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/6d54eb42447ef511
 ---
 
 # Die höchste Intelligenz

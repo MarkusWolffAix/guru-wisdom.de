@@ -3,6 +3,7 @@ description: "Das Herzsymbol sieht dem Organ kaum ähnlich. Wer zeichnet, findet
 date: 2026-04-15
 tags: ["Liebe", "Biologie", "Herzform", "Zeichnen", "Körper", "Profil"]
 categories: ["Symbole & Muster", "Liebe & Verbundenheit"]
+source: mwolff77 - https://gemini.google.com/app/c7c00a0b84a19cc3
 ---
 
 # Die Geometrie der Liebe

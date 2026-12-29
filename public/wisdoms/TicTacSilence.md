@@ -3,6 +3,7 @@ description: "Von der Illusion des Sieges zur Mystik des Spiels: Wie Tic-Tac-Toe
 date: 2026-08-31
 tags: ["Achtsamkeit", "Null", "WarGames", "Ego", "Erdende Stille", "Uranus"]
 categories: ["spirituality", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/808acba604854be8
 ---
 
 # Tic-Tac-Toe

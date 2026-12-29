@@ -3,6 +3,7 @@ description: "Ort und Impuls lassen sich nie zugleich genau festlegen. Was Heise
 date: 2026-05-31
 tags: ["Quantenphysik", "Liebe", "Achtsamkeit", "Heisenberg", "Unschärferelation", "Vertrauen"]
 categories: ["Wissenschaft & Natur", "Liebe & Verbundenheit"]
+source: mwolff77 - https://gemini.google.com/app/f77a3e0f9f5de4ab
 ---
 
 # Die Unschärfe des Lebens

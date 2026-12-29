@@ -3,6 +3,7 @@ description: "Lange bevor es Blätter gab, lernten winzige Wesen im Meer, vom Li
 date: 2026-08-02
 tags: ["Biologie", "Gaia", "Schöpfung", "Chlorophyll", "Photosynthese", "Sauerstoff"]
 categories: ["Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/45b6b9346b0e75ed
 ---
 
 # Das Erwachen der Farbe Grün

@@ -3,6 +3,7 @@ description: "Eine Geschichte für Kinder und Erwachsene: Ein Apfel fällt, ein 
 date: 2026-08-28
 tags: ["Klang", "AUM", "Newton", "Gravitation", "Kindergeschichte"]
 categories: ["Wissenschaft & Natur", "Spiritualität & Mystik"]
+source: mwolff77 - https://gemini.google.com/app/1e4a390569b7dbbf
 ---
 
 # Isaac Newton und der Apfel

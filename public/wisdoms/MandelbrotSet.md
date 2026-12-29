@@ -3,6 +3,7 @@ description: "Eine Reise in die Mandelbrot-Menge und was sie uns über das Poten
 date: 2026-03-27
 tags: ["Mathematik", "Fraktale", "Unendlichkeit", "Mandelbrot-Menge", "Julia-Menge", "Apfelmännchen"]
 categories: ["symbols", "science"]
+source: markus.wolff - https://gemini.google.com/app/14ed7574d1830674
 ---
 # Das Apfelmännchen
 ## Eine unendliche Reise durch Mathematik, Kunst und Spiritualität

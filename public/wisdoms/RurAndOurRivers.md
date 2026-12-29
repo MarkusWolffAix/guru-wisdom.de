@@ -3,6 +3,7 @@ description: "Eine detaillierte Zusammenfassung der Flusssysteme im Dreiländere
 date: 2026-04-10
 tags: ["Aachen", "Erde", "Orte", "Rur", "Our", "Flusssysteme", "Hohes Venn"]
 categories: ["home", "science"]
+source: mwolff77 - https://gemini.google.com/app/09f94e22a1c7bf35
 ---
 
 # Rur und Our

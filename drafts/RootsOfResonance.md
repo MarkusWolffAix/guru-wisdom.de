@@ -3,6 +3,7 @@ description: "Eine Gitarrensaite allein ist kaum zu hören. Über den inneren Ra
 date: 2026-10-10
 tags: ["Achtsamkeit", "Klang", "Psychologie", "Resonanz", "Dankbarkeit", "Licht"]
 categories: ["Heilung & Achtsamkeit", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/b1e01dae8b3c483c
 ---
 
 # Die Welt als Resonanzraum

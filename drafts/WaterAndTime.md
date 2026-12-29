@@ -3,6 +3,7 @@ description: "Volle Tage verfliegen und werden in der Erinnerung lang, leere Tag
 date: 2026-09-02
 tags: ["Elemente", "Psychologie", "Achtsamkeit", "Wasser", "Wüste", "Zeitwahrnehmung"]
 categories: ["Wissenschaft & Natur", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/7b06a771dd5b905f
 ---
 
 # Der Fluss der Zeit

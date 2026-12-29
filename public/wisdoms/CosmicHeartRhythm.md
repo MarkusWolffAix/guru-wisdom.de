@@ -3,6 +3,7 @@ description: "Eine Reflexion darüber, wie unser Herzschlag als innere Uhr dient
 date: 2026-11-13
 tags: ["Gaia", "Biologie", "Liebe", "Achtsamkeit", "Taktgeber", "Innere Uhr", "Erdzeit"]
 categories: ["body-mind", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/165d481d7cec54fa
 ---
 
 # Der Rhythmus des Herzens

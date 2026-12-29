@@ -3,6 +3,7 @@ description: "Eine Reflexion über das Göttliche, das durch Freude, Körperwahr
 date: 2026-11-09
 tags: ["Achtsamkeit", "Liebe", "Schöpfung", "Freude", "Empathie", "Dankbarkeit", "Körperwahrnehmung"]
 categories: ["Spiritualität & Mystik", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/34e6efbfdf38dbbc
 ---
 
 # Der Körper als Kompass des Göttlichen

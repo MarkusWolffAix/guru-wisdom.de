@@ -3,6 +3,7 @@ description: "Wie die Umkehrung der Namen Roms in alten Sprachen einen tiefen sp
 date: 2026-05-23
 tags: ["Liebe", "Antike", "Schöpfung", "Amor", "Emor", "Sprachmystik"]
 categories: ["symbols", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/e06a6023a58c496d
 ---
 
 # Rom im Spiegel

@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung, die die Physik des Blitzes mit men
 date: 2026-03-30
 tags: ["Elemente", "Feuer", "Kosmos", "Gewitter", "Äther", "Spannungsabbau"]
 categories: ["symbols", "love"]
+source: markus.wolff - https://gemini.google.com/app/393e91ef681af7dd
 ---
 
 # Die Anatomie des Gewitters

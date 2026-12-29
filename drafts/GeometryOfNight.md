@@ -3,6 +3,7 @@ description: "Eine Betrachtung über den biologischen Schlafrhythmus, die beruhi
 date: 2026-12-08
 tags: ["Elemente", "Feuer", "Schöpfung", "Biologie", "Schlafrhythmus", "Zifferblatt", "Symbolik", "Wasser"]
 categories: ["Symbole & Muster", "Heilung & Achtsamkeit"]
+source: markus.wolff - https://gemini.google.com/app/9d0b4639481b59ad
 ---
 
 # Die Geometrie der Nacht

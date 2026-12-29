@@ -3,6 +3,7 @@ description: "Wie das Göttliche den Virus der Problemerzeugung überwand und di
 date: 2026-09-10
 tags: ["Liebe", "Schöpfung", "Wissenschaft", "Kosmische Grippe", "Das Auge", "Wissensfreude"]
 categories: ["spirituality", "science"]
+source: mwolff77 - https://gemini.google.com/app/9f0470efead429d3
 ---
 
 # Die Heilung des Göttlichen

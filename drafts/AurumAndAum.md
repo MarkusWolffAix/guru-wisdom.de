@@ -3,6 +3,7 @@ description: "Eine Betrachtung über die verborgene Resonanz zwischen dem latein
 date: 2026-12-16
 tags: ["AUM", "OM", "Klang", "Schöpfung", "Aurum", "Alchemie", "Ursprung", "Resonanz"]
 categories: ["spirituality", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/ecfb658bf09504a6
 ---
 
 # Der Klang im Gold

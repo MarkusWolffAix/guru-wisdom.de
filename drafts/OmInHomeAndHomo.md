@@ -3,6 +3,7 @@ description: "Sprachgeschichtlich getrennt und doch im Klang vereint: Eine Betra
 date: 2026-12-16
 tags: ["OM", "Klang", "Hinduismus", "Home", "Homo", "Etymologie"]
 categories: ["Spiritualität & Mystik", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/f135941022c640ab
 ---
 
 # Das OM in der Mitte

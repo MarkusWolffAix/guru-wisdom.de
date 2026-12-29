@@ -3,6 +3,7 @@ description: "Eine umfassende Erkenntnissammlung über die Pflege innerer Bilder
 date: 2026-04-23
 tags: ["Psychologie", "Achtsamkeit", "Kurator", "Innerer Garten", "Akzeptanz"]
 categories: ["healing", "love"]
+source: mwolff77 - https://gemini.google.com/app/c81a1adbbb619bff
 ---
 
 # Die innere Galerie unseres Lebens

@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung über den geplanten Kasernenausbau 
 date: 2026-11-28
 tags: ["Aachen", "Elemente", "Achtsamkeit", "Beverau", "Eselsweg", "Stadtklima", "Heimat"]
 categories: ["home", "science"]
+source: markus.wolff - https://gemini.google.com/app/0c3cc0fe9d3cec93
 ---
 
 # Der Atem der Stadt

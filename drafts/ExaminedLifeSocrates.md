@@ -3,6 +3,7 @@ description: "Sokrates stellte auf dem Marktplatz unbequeme Fragen. Was sein Sat
 date: 2026-06-21
 tags: ["Antike", "Psychologie", "Achtsamkeit", "Sokrates", "Selbsterkenntnis", "Aufmerksamkeit"]
 categories: ["Geschichte & Mythen", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/b1591eb046869b33
 ---
 
 # Der Spiegel der Seele

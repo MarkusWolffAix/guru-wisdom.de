@@ -3,6 +3,7 @@ description: "Eine tiefgründige Reise in die Welt des germanischen Runenalphabe
 date: 2026-08-26
 tags: ["Antike", "Schöpfung", "Yggdrasil", "Runenmagie", "Runen"]
 categories: ["spirituality", "history"]
+source: mwolff77 - https://gemini.google.com/app/b4a1f20931ef476a
 ---
 
 # Das Ältere Futhark

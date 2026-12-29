@@ -3,6 +3,7 @@ description: "Fast alles, was wir wiegen, ist Energie. Eine Betrachtung über Ma
 date: 2026-09-01
 tags: ["Liebe", "Quantenphysik", "Bindungsenergie", "Atom", "Masse"]
 categories: ["Wissenschaft & Natur", "Liebe & Verbundenheit"]
+source: mwolff77 - https://gemini.google.com/app/31e09afaea67c41b
 ---
 
 # Die Architektur des Seins

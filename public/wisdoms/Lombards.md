@@ -3,6 +3,7 @@ description: "Eine Reflexion über den Wandel der Langobarden vom Kriegerstamm z
 date: 2026-06-25
 tags: ["Christentum", "Achtsamkeit", "Langobarden", "Lombardkredit", "Vertragliches Vertrauen", "Franz von Assisi"]
 categories: ["history", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/60cd9fca990ffe5a
 ---
 
 # Die Serpentine der Geschichte

@@ -3,6 +3,7 @@ description: "Über die Zacken an der Krone einer Uhr, das Aufgezogenwerden und 
 date: 2026-09-03
 tags: ["Achtsamkeit", "Psychologie", "Uhrwerk", "Rhythmus", "Spannung"]
 categories: ["Heilung & Achtsamkeit", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/00035518f14504aa
 ---
 
 # Die Mechanik des Seins

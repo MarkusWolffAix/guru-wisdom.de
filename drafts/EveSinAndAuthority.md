@@ -3,6 +3,7 @@ description: "Eine Untersuchung des Begriffs Sünde, der biblischen Erzählung u
 date: 2026-11-22
 tags: ["Christentum", "Antike", "Schöpfung", "Eva", "Genesis", "Gnosis", "Deutungshoheit"]
 categories: ["Spiritualität & Mystik", "Geschichte & Mythen"]
+source: mwolff77 - https://gemini.google.com/app/eb8ae4ae9960ac0a
 ---
 
 # Sünde, Eva und Deutungshoheit

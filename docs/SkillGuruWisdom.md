@@ -71,7 +71,7 @@ Führe eine vollständige Archivierungssequenz in genau dieser Reihenfolge aus:
           - Wissenschaft: Biologie, Mathematik, Quantenphysik, Psychologie
           - Personen/Gottheiten: Abraham, Maria, Vishnu, Ganesha, Gaia
       - *Spezifische Keywords:* Füge präzise, einzigartige Begriffe aus unserer spezifischen Unterhaltung hinzu (z. B. "Fraktale", "Lousberg", "Zellgedächtnis").
-  - **Front-Matter & Dokumenten-Syntax:** Beginne deine Ausgabe bei `/markdown` EXAKT mit dieser Struktur (beachte zwingend die Anführungszeichen bei `description` sowie die Inline-Arrays bei `tags` und `categories`; füge KEINE weiteren Felder wie `id`, `title`, `subtitle` oder `author` hinzu):
+  - **Front-Matter & Dokumenten-Syntax:** Beginne deine Ausgabe bei `/markdown` EXAKT mit dieser Struktur (beachte zwingend die Anführungszeichen bei `description` sowie die Inline-Arrays bei `tags` und `categories`; schreibe `source: TODO` wörtlich so, der Nutzer trägt den Link selbst nach; füge KEINE weiteren Felder wie `id`, `title`, `subtitle` oder `author` hinzu):
 
 ```yaml
 ---
@@ -79,6 +79,7 @@ description: "<Eine prägnante Beschreibung der Erkenntnis in 1-2 Sätzen>"
 date: YYYY-MM-DD
 tags: ["<UnifiedTag1>", "<UnifiedTag2>", "<SpezifischesKeyword1>", "<SpezifischesKeyword2>"]
 categories: ["<Kategorie1>", "<Kategorie2>"]
+source: TODO
 ---
 ```
 # <Inhalt der H1>

@@ -3,6 +3,7 @@ description: "Eine Reflexion über die Symbolik der Lilie in biblischen Texten, 
 date: 2026-08-23
 tags: ["Christentum", "Yoga", "Lilie", "Urvertrauen", "Jachin und Boas"]
 categories: ["Spiritualität & Mystik", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/da5d220001eb61c5
 ---
 
 # Die Lilie der Bibel

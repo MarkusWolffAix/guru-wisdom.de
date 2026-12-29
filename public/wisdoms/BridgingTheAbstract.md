@@ -3,6 +3,7 @@ description: "Wie wir komplexe Gedanken durch konkrete Beispiele, erlaubende Spr
 date: 2026-04-29
 tags: ["Psychologie", "Achtsamkeit", "Abstraktion", "DivideAndConquer", "MentaleBlockaden"]
 categories: ["healing", "science"]
+source: mwolff77 - https://gemini.google.com/app/64a7b9554f51abb5
 ---
 
 # Die Kunst des Begreifens

@@ -3,6 +3,7 @@ description: "Warum das Nichts nicht leer ist, sondern als fühlendes Wesen das 
 date: 2026-03-27
 tags: ["Mathematik", "Null", "Schöpfung", "Ohmm", "Potenzialität", "Manifestation"]
 categories: ["symbols", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/2c6c62fbf985591e
 ---
 
 # Die Natur der Null

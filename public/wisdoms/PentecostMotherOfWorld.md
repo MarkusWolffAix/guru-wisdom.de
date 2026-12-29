@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung des Pfingstmysteriums als Weg aus d
 date: 2026-05-24
 tags: ["Christentum", "Feuer", "Pneuma", "Empathie", "Urangst", "Isolation"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/7e99d173f42261ef
 ---
 
 # Pfingsten und die Urangst

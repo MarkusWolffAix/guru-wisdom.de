@@ -3,6 +3,7 @@ description: "Wie fraktale Geometrie die Muster der Natur widerspiegelt und uns 
 date: 2026-03-27
 tags: ["Mathematik", "Fraktale", "Unendlichkeit", "Rekursion", "Selbstähnlichkeit"]
 categories: ["symbols", "science"]
+source: markus.wolff - https://gemini.google.com/app/14ed7574d1830674
 ---
 # Fraktale Welten
 ## Das Große im Kleinen erkennen

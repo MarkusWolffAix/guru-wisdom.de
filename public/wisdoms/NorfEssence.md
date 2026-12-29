@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung der historischen Säulen von Norf: 
 date: 2026-09-22
 tags: ["Christentum", "Heimat & Herkunft", "Elemente", "Vellbrüggen", "Schloss Müggenburg"]
 categories: ["history", "home"]
+source: mwolff77 - https://gemini.google.com/app/a9128b5842153f69
 ---
 
 # Norf im Spiegel der Zeit

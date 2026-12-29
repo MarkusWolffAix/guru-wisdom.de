@@ -3,6 +3,7 @@ description: "Eine Reflexion über den Auslöser des inneren Schocks, das Zerbre
 date: 2026-09-06
 tags: ["Liebe", "Achtsamkeit", "Schockmoment", "Illusion", "Taschenuhr"]
 categories: ["healing", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/bb46bda9e22929ad
 ---
 
 # Der heilsame Schock

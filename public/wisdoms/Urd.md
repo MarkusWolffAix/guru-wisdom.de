@@ -3,6 +3,7 @@ description: "Tiefe Symbolik der Nornen und was Urd uns über unser eigenes Karm
 date: 2026-03-27
 tags: ["Antike", "Schicksal", "Mythen", "Urd", "Karma", "Runenmagie", "Runen", "Schicksalsweberin"]
 categories: ["history", "symbols"]
+source: markus.wolff - https://gemini.google.com/app/abac68410992b4da
 ---
 # Urd und die Schicksalsweberinnen
 ## Vergangenheit und Karma in der nordischen Mythologie

@@ -3,6 +3,7 @@ description: "Eine Betrachtung über das archetypische Wirken des Götterboten M
 date: 2026-10-27
 tags: ["Antike", "Elemente", "Symbole", "Botengang", "Skorpion", "Wanderer", "Schwingen"]
 categories: ["Geschichte & Mythen", "Symbole & Muster"]
+source: markus.wolff - https://gemini.google.com/app/e3ad720ef6b769f4
 ---
 
 # Die Schwingen des Boten

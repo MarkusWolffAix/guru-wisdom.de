@@ -3,6 +3,7 @@ description: "Das Universum lässt sich als ein atmendes Netz begreifen, in dem 
 date: 2026-11-17
 tags: ["Liebe", "Mathematik", "Informationsfluss", "Mengengefühl"]
 categories: ["love", "philosophy"]
+source: mwolff77 - https://gemini.google.com/app/f4fe789fd61d58ad
 ---
 
 # Das kosmische Netz der Liebe

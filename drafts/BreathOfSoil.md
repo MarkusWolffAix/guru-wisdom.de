@@ -3,6 +3,7 @@ description: "Wie der Sauerstoff im Boden als chemischer Schalter wirkt, über F
 date: 2026-11-10
 tags: ["Elemente", "Biologie", "Gaia", "Bodenstruktur", "Redoxpotential", "Sauerstoff"]
 categories: ["Wissenschaft & Natur", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/0bb503427e2487fa
 ---
 
 # Der Atem der Erde

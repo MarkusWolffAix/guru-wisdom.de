@@ -4,6 +4,7 @@ description: "Eine liebevolle Anleitung zur yogischen Atemtechnik Sitali, die ni
 date: 2026-06-21
 tags: ["Pranayama", "Achtsamkeit", "Yoga", "Kühlung", "Innere Ruhe", "Sommer"]
 categories: ["healing", "body-mind"]
+source: mwolff77 - https://gemini.google.com/app/b1591eb046869b33
 ---
 
 # der kühlende Atem - Sitali Pranayama 

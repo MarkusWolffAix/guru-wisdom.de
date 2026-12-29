@@ -3,6 +3,7 @@ description: "Eine Betrachtung darüber, wie historische Fakten und persönliche
 date: 2026-11-17
 tags: ["Antike", "Mathematik", "Quantenphysik", "Mailand", "Relativität", "Zeitmessung", "Erinnerung"]
 categories: ["Wissenschaft & Natur", "Heimat & Herkunft"]
+source: markus.wolff - https://gemini.google.com/app/3bf2ae8283e826bc
 ---
 
 # Die Relativität der Wurzeln

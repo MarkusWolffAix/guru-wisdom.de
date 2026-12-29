@@ -3,6 +3,7 @@ description: "Vom ersten Selbermachen bis zum Besuch bei den alten Eltern: über
 date: 2026-11-08
 tags: ["Liebe", "Psychologie", "Schöpfung", "Kindheit", "Ablösung", "Vergebung"]
 categories: ["Liebe & Verbundenheit", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/92f617e63e4181c1
 ---
 
 # Die Schöpfung des Gegenübers

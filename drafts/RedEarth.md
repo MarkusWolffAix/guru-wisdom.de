@@ -3,6 +3,7 @@ description: "Eine etymologische und philosophische Betrachtung des Aachener Sta
 date: 2026-08-23
 tags: ["Aachen", "Schöpfung", "Rothe Erde", "Rodung", "Stahlindustrie"]
 categories: ["Heimat & Herkunft", "Geschichte & Mythen"]
+source: mwolff77 - https://gemini.google.com/app/f1c7b85838e4ae22
 ---
 
 # Rothe Erde

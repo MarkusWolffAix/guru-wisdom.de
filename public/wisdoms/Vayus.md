@@ -3,6 +3,7 @@ description: "Eine tiefgründige Reise durch die fünf Prana Vayus. Wir beleucht
 date: 2026-05-02
 tags: ["Yoga", "Prana", "Achtsamkeit", "Blockaden", "Energiefluss"]
 categories: ["healing", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/b985fd56ca1db6a8
 ---
 
 # Die fünf Vayus

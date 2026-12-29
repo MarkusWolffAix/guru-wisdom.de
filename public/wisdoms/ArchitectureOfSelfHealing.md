@@ -3,6 +3,7 @@ description: "Eine philosophische und psychologische Betrachtung der universelle
 date: 2026-03-31
 tags: ["Biologie", "Psychologie", "Heilung", "Selbstheilung", "Fraktale", "Zellgedächtnis"]
 categories: ["healing", "science"]
+source: markus.wolff - https://gemini.google.com/app/2310eabd640f4acb
 ---
 
 # Die Architektur der Selbstheilung

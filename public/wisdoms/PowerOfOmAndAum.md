@@ -3,6 +3,7 @@ description: "Eine tiefgehende Analyse der Laute A, O, U und M und deren linguis
 date: 2026-04-01
 tags: ["OM", "AUM", "Klang", "Mantra", "Psychologie", "Linguistik", "Inneres Kind", "AUM"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/52dbfcbc8e79aa29
 ---
 
 # Die Kraft der Laute

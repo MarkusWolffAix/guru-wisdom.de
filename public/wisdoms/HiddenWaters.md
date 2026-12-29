@@ -3,6 +3,7 @@ description: "Eine Betrachtung der unterirdischen Gewässer Aachens und ihrer ti
 date: 2026-10-06
 tags: ["Aachen", "Schöpfung", "Elemente", "Beverbach", "Gillesbach", "Wurm"]
 categories: ["home", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/e3e553edaf9fa7e4
 ---
 
 # Die verborgene Strömung

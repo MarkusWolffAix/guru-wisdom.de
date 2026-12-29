@@ -3,6 +3,7 @@ description: "Ein tiefgründiger Einblick in die Bedeutung, Geschichte und konkr
 date: 2026-04-15
 tags: ["Yoga", "Praxis", "Meditation", "Sadhana", "Innere Einkehr", "Disziplin"]
 categories: ["Spiritualität & Mystik", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/1374142ac563c106
 ---
 
 # Sadhana

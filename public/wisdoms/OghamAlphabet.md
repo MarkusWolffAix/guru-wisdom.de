@@ -3,6 +3,7 @@ description: "Eine Reise in die faszinierende Welt des keltischen Ogham-Alphabet
 date: 2026-08-29
 tags: ["Antike", "Elemente", "Ogham", "Ogma", "Baumalphabet", "Runen"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/5427f5c728f1b6f2
 ---
 
 # Ogham

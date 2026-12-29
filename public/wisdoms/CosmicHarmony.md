@@ -3,6 +3,7 @@ description: "Eine Reflexion über astronomische Phänomene und die tiefere math
 date: 2026-11-14
 tags: ["Mathematik", "Schöpfung", "KosmischeRhythmen", "GebundeneRotation"]
 categories: ["spirituality", "science"]
+source: markus.wolff - https://gemini.google.com/app/83100b1f9dcd0de1
 ---
 
 # Die Symmetrie des Himmels

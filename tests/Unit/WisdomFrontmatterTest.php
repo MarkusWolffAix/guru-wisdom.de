@@ -134,6 +134,16 @@ final class WisdomFrontmatterTest extends TestCase
             $this->assertSame('false', $data['audio'], "'audio' in {$label} may only be false (leave it out otherwise).");
         }
 
+        // Optional: the Gemini chat the wisdom comes from; English inherits it. "source: TODO" from the Gem must be filled in.
+        if (array_key_exists('source', $data)) {
+            $this->assertIsString($data['source'], "'source' of {$label} must be a single line of text.");
+            $this->assertMatchesRegularExpression(
+                '~\A(?:markus\.wolff|mwolff77) - https://gemini\.google\.com/app/[0-9a-f]+\z~',
+                $data['source'],
+                "'source' of {$label} must look like: mwolff77 - https://gemini.google.com/app/<chat id>"
+            );
+        }
+
         // Tags: unified tags plus specific keywords (2 to 4 each per docs/SkillGuruWisdom.md, some older ones have more)
         $this->assertGreaterThanOrEqual(2, count($data['tags']), "{$label} needs at least 2 tags.");
         $this->assertLessThanOrEqual(10, count($data['tags']), "{$label} has more than 10 tags.");

@@ -3,6 +3,7 @@ description: "Eine Reflexion über den heiligen Kreislauf der Schöpfung und die
 date: 2026-04-22
 tags: ["Achtsamkeit", "Philosophie", "Weisheit", "Ewigkeit", "Spirituelle Archivierung"]
 categories: ["healing", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/cd77170f12b0f802
 ---
 
 # Erbe der Liebe

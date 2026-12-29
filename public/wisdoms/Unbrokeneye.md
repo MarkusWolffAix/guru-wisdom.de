@@ -3,6 +3,7 @@ description: "Eine Reflexion über Matthäus 6 und 11, die sattvische Klarheit d
 date: 2026-08-23
 tags: ["Christentum", "Yoga", "Achtsamkeit", "Haplous", "Sattvischer Zustand", "Yuj"]
 categories: ["spirituality", "healing"]
+source: mwolff77 - https://gemini.google.com/app/b1982fe783aa1e53
 ---
 
 # Das ungeteilte Auge

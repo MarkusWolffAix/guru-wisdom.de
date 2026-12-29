@@ -3,6 +3,7 @@ description: "Eine umfassende Zusammenfassung über Karl den Großen, die symbol
 date: 2026-04-10
 tags: ["Aachen", "Antike", "Christentum", "Karl der Große", "Mittelalter", "Krönung"]
 categories: ["history", "home"]
+source: mwolff77 - https://gemini.google.com/app/ca679e650ca529d9
 ---
 
 # Karl der Große

@@ -3,6 +3,7 @@ description: "Wenn das Leben einen Sinn hat, sind wir dann noch frei? Über Dhar
 date: 2026-11-09
 tags: ["Hinduismus", "Yoga", "Dharma", "Freier Wille", "Avidya", "Kompass"]
 categories: ["Spiritualität & Mystik", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/41578104d3f0c92d
 ---
 
 # Dharma und freier Wille

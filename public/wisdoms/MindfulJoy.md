@@ -3,6 +3,7 @@ description: "Eine philosophische Betrachtung über die Achtsamkeit in den klein
 date: 2026-04-12
 tags: ["Achtsamkeit", "Psychologie", "Lebenskunst", "Alltag", "Glück"]
 categories: ["healing", "love"]
+source: mwolff77 - https://gemini.google.com/app/6750f6a982b02604
 ---
 
 # Achtsamkeit im Kleinen

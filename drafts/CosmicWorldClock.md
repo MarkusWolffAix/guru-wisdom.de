@@ -3,6 +3,7 @@ description: "Der Schöpfungstag Brahmas auf einem Zifferblatt mit 24 Stunden: W
 date: 2026-05-20
 tags: ["Hinduismus", "Schöpfung", "Unendlichkeit", "Zeitzyklen", "Kali Yuga", "Brahma", "Astronomie"]
 categories: ["Spiritualität & Mystik", "Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/7590dab880c52eba
 ---
 
 # Die Weltenuhr

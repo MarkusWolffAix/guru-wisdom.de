@@ -3,6 +3,7 @@ description: "Eine Reflexion über das Zusammenspiel von Licht, Zeit, Raum und B
 date: 2026-12-26
 tags: ["Licht", "Photon", "Relativitätstheorie", "Raumzeit", "Null", "Beobachter", "Bewusstsein"]
 categories: ["Wissenschaft & Natur"]
+source: markus.wolff - https://gemini.google.com/app/e44db718032484d4
 ---
 
 # Licht, Zeit, Raum und der Beobachter

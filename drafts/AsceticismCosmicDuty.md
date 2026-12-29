@@ -3,6 +3,7 @@ description: "Eine Betrachtung der Parallelen und Unterschiede zwischen der Aske
 date: 2026-08-08
 tags: ["Antike", "Achtsamkeit", "Maya", "Inka", "Askese", "Stoa", "Vestalinnen"]
 categories: ["Geschichte & Mythen", "Spiritualität & Mystik"]
+source: mwolff77 - https://gemini.google.com/app/7435542f46834577
 ---
 
 # Die universelle Sprache der Askese

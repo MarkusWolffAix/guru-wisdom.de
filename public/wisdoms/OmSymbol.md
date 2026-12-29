@@ -3,6 +3,7 @@ description: "Entschlüsselung der Kurven und Punkte des heiligen Om-Symbols und
 date: 2026-03-27
 tags: ["Symbole", "Hinduismus", "Yoga", "Symbolik", "Heilige Geometrie"]
 categories: ["symbols", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/7db762576d145899
 ---
 # Das Om-Symbol
 ## Eine Reise durch das Bewusstsein

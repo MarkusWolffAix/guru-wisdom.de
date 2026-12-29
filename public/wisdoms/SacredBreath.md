@@ -3,6 +3,7 @@ description: "Eine philosophische und linguistische Betrachtung des Buchstabens 
 date: 2026-05-15
 tags: ["Schöpfung", "Klang", "Yoga", "Laryngaltheorie", "Prana", "Lachen", "Lila"]
 categories: ["spirituality", "science"]
+source: mwolff77 - https://gemini.google.com/app/ba8115ce2b5d9bb4
 ---
 
 # Das Mysterium des H

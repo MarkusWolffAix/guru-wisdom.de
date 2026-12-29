@@ -3,6 +3,7 @@ description: "Eine poetisch-naturwissenschaftliche Betrachtung über Helium und 
 date: 2026-11-11
 tags: ["Elemente", "Gaia", "Biologie", "Achtsamkeit", "Helios", "Helium", "Lachgas", "Lebensatem"]
 categories: ["Wissenschaft & Natur", "Spiritualität & Mystik"]
+source: mwolff77 - https://gemini.google.com/app/5379605f21d4b9b1
 ---
 
 # Zwischen Helios und Gaia

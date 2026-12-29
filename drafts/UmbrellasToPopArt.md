@@ -3,6 +3,7 @@ description: "Wo heute im Aachener Ludwig Forum Kunst steht, wurden einst Regens
 date: 2026-04-27
 tags: ["Aachen", "Ludwig Forum", "Pop-Art", "Industriekultur", "Duane Hanson"]
 categories: ["Heimat & Herkunft", "Geschichte & Mythen"]
+source: mwolff77 - https://gemini.google.com/app/7730a0b3fc23817f
 ---
 
 # Vom Regenschirm zur Pop-Art

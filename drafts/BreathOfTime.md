@@ -3,6 +3,7 @@ description: "Zeit ist kein starres Maßband, sondern ein lebendiger Atem. Zwisc
 date: 2026-12-13
 tags: ["Achtsamkeit", "Unendlichkeit", "Psychologie", "Zeitwahrnehmung", "Uranus", "Warten", "Kindheit"]
 categories: ["philosophy", "science"]
+source: mwolff77 - https://gemini.google.com/app/eb88dd89d072e952
 ---
 
 # Der Atem der Zeit

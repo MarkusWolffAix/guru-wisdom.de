@@ -3,6 +3,7 @@ description: "Ein detaillierter Vergleich von Urdu und der melodischen Liebesspr
 date: 2026-04-07
 tags: ["Sprache", "Indien", "Urdu", "Linguistik", "Poesie"]
 categories: ["symbols", "history"]
+source: markus.wolff - https://gemini.google.com/app/4c6970cb08d765f2
 ---
 
 # Die Melodie der Liebe

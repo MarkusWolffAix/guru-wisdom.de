@@ -3,6 +3,7 @@ description: "Wer sich verändert, blickt gern nach vorn. Über das Mitgefühl m
 date: 2026-05-12
 tags: ["Liebe", "Feuer", "Achtsamkeit", "Herkunft", "Versöhnung", "Alpha und Omega"]
 categories: ["Liebe & Verbundenheit", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/08033d1d4f975cc9
 ---
 
 # Alpha und Omega

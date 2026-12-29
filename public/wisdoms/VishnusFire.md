@@ -3,6 +3,7 @@ description: "Entdecke Vishnus Rolle als Erhalter und wie sein spirituelles Feue
 date: 2026-03-27
 tags: ["Vishnu", "Feuer", "Hinduismus", "Schutz", "Erhaltung"]
 categories: ["spirituality", "symbols"]
+source: markus.wolff - https://gemini.google.com/app/8232a1517ca994ec
 ---
 # 🕉️ Vishnu und der Funke der Erkenntnis
 ## Von der tickenden Zeit zum befreienden Atem

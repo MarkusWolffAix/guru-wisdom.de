@@ -3,6 +3,7 @@ description: "Warum das Verweilen im gegenwärtigen Moment der einzige Schlüsse
 date: 2026-03-27
 tags: ["Achtsamkeit", "Meditation", "Gegenwart", "Fluss der Zeit", "Erdung"]
 categories: ["healing", "science"]
+source: markus.wolff - https://gemini.google.com/app/bb6c9b6fc814dd3d
 ---
 # Das Hier und Jetzt
 ## Die transformative Kraft der Gegenwart

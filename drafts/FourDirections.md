@@ -3,6 +3,7 @@ description: "Eine Reflexion über die vier Himmelsrichtungen als inneren Kompas
 date: 2026-08-14
 tags: ["Achtsamkeit", "Elemente", "Yoga", "Himmelsrichtungen", "Kompass", "Ausrichtung"]
 categories: ["Symbole & Muster", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/9964fe3fbb8b4cb6
 ---
 
 # Vier Himmelsrichtungen

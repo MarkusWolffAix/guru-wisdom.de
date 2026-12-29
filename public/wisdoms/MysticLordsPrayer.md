@@ -3,6 +3,7 @@ description: "Eine Synthese aus semitisch-griechischen Sprachwurzeln, kabbalisti
 date: 2026-09-11
 tags: ["Christentum", "Meditation", "Mantra", "Schöpfung", "Liebe", "Zimzum", "Tikkun Olam", "Epiousios", "Gethsemane", "Passivum Divinum"]
 categories: ["spirituality", "healing"]
+source: mwolff77 - https://gemini.google.com/app/03c1816fbbadc896
 ---
 
 # Das Vaterunser

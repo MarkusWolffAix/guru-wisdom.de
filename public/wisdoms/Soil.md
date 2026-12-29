@@ -4,6 +4,7 @@ description: "Zusammenfassung der besten Methoden zur Pflege des Mutterbodens un
 date: 2026-04-04
 tags: ["Erde", "Biologie", "Mutterboden", "Wüstenbildung", "Agroforst"]
 categories: ["science", "home"]
+source: markus.wolff - https://gemini.google.com/app/5aa5e102e923b4d5
 ---
 
 # Bodenpflege und Regeneration

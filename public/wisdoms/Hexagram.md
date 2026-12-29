@@ -3,6 +3,7 @@ description: "Die verborgene Symbolik des Hexagramms als Vereinigung von männli
 date: 2026-03-27
 tags: ["Symbole", "Religionen", "Hexagramm", "Geometrie", "Balance", "Davidstern"]
 categories: ["symbols", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/9c24753064d3c0fd
 ---
 # Das Hexagramm
 ## Die heilige Geometrie der Balance

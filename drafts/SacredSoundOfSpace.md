@@ -3,6 +3,7 @@ description: "Eine yogische und klangmystische Betrachtung der Wörter Raum und 
 date: 2026-11-27
 tags: ["Yoga", "Mantra", "AUM", "OM", "Klang", "Schöpfung", "Akasha", "Bija-Mantra"]
 categories: ["Spiritualität & Mystik"]
+source: markus.wolff - https://gemini.google.com/app/0ee393195db51eb8
 ---
 
 # Der Klang des Raumes

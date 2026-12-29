@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung der Unternehmensgeschichte von Ross
 date: 2026-10-08
 tags: ["Antike", "Psychologie", "Achtsamkeit", "Zentaur", "Chiron", "Dirk Roßmann"]
 categories: ["symbols", "healing"]
+source: mwolff77 - https://gemini.google.com/app/4947593e8a867143
 ---
 
 # Der Zentaurenweg

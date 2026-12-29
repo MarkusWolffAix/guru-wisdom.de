@@ -3,6 +3,7 @@ description: "Gelbe Blüten, die rotes Öl ergeben: das Johanniskraut zwischen M
 date: 2026-08-26
 tags: ["Biologie", "Meditation", "Johanniskraut", "Mittsommer", "Heilpflanze", "Licht"]
 categories: ["Heilung & Achtsamkeit", "Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/8396f792bc7beadb
 ---
 
 # Johanniskraut

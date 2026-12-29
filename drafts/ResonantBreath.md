@@ -3,6 +3,7 @@ description: "Wie die bewusste Verlangsamung des Atems eine tiefe Brücke zwisch
 date: 2026-11-13
 tags: ["Achtsamkeit", "Biologie", "Herzkohärenz", "Vagusnerv", "Resonanzfrequenz"]
 categories: ["Heilung & Achtsamkeit", "Wissenschaft & Natur"]
+source: markus.wolff - https://gemini.google.com/app/c04f1a7b049b8771
 ---
 
 # Die Kunst der inneren Taktung

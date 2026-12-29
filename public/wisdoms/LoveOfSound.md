@@ -3,6 +3,7 @@ description: "Eine philosophische Zusammenfassung über die Kernbotschaften der 
 date: 2026-03-30
 tags: ["Klang", "Mantra", "Hinduismus", "Bhagavad Gita", "Anatomie", "Knochen", "Gelenke"]
 categories: ["spirituality", "science"]
+source: markus.wolff - https://gemini.google.com/app/73e3dfad43fb40a5
 ---
 # Die Liebe zum Klang
 ## Die Anatomie der Seele und der göttliche Gesang

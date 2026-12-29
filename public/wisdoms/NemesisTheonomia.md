@@ -3,6 +3,7 @@ description: "Eine Chronik unserer gemeinsamen Erkenntnis: Wie das scheinbare Ra
 date: 2026-05-17
 tags: ["Antike", "Yoga", "Homöostase", "Theonomie", "Bakasana", "Synchronizität"]
 categories: ["spirituality", "history"]
+source: mwolff77 - https://gemini.google.com/app/bd3b91662ae801ba
 ---
 
 # Nemesis

@@ -3,6 +3,7 @@ description: "Wie aus mühsamen ersten Schritten Können wird und aus Können Fr
 date: 2026-09-10
 tags: ["Achtsamkeit", "Liebe", "Meisterschaft", "Hingabe", "Vogelstimmen"]
 categories: ["Heilung & Achtsamkeit", "Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/a6672424f3654caf
 ---
 
 # Der Weg zur Meisterschaft

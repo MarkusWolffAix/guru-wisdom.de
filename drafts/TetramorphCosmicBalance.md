@@ -3,6 +3,7 @@ description: "Eine Betrachtung des Tetramorphs, der vier Wesen der Evangelisten,
 date: 2026-06-14
 tags: ["Christentum", "Elemente", "Schöpfung", "Tetramorph", "Evangelisten", "Adlerpult"]
 categories: ["Symbole & Muster", "Spiritualität & Mystik"]
+source: mwolff77 - https://gemini.google.com/app/24e87b512dd070ed
 ---
 
 # Die vier Gesichter der Schöpfung

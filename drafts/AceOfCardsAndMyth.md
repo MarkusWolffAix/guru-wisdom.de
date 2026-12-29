@@ -3,6 +3,7 @@ description: "Wie das römische Wort für die Einheit zur höchsten Spielkarte a
 date: 2026-11-22
 tags: ["Antike", "Klang", "Spielkarten", "Asen", "Etymologie", "Nordische Mythologie"]
 categories: ["Symbole & Muster", "Geschichte & Mythen"]
+source: mwolff77 - https://gemini.google.com/app/b558d2398a27ca53
 ---
 
 # Das Ass im Spiel und im Mythos

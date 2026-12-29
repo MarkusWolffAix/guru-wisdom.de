@@ -3,6 +3,7 @@ description: "Warum Qualität und Herkunft der Milch für einen reinen, sattvisc
 date: 2026-03-27
 tags: ["Biologie", "Erde", "Sattva", "Milch", "Nachhaltigkeit", "Weidehaltung"]
 categories: ["science", "healing"]
+source: markus.wolff - https://gemini.google.com/app/6337e491cd14b987
 ---
 # Faire Milch
 ## Bewusste Ernährung für Körper und Geist

@@ -3,6 +3,7 @@ description: "Eine Reflexion über die Verwandlung starrer, belastender Alltagsz
 date: 2026-08-05
 tags: ["Liebe", "Mathematik", "Klang", "Synästhesie", "Problemzahlen", "Solresol"]
 categories: ["love", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/5b58042a41b27b4c
 ---
 
 # Die universelle Sprache der Zahlen

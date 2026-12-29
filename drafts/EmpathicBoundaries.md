@@ -3,6 +3,7 @@ description: "Eine Reflexion über bedürfnisorientierte Erziehung, die auf Pers
 date: 2026-11-06
 tags: ["Psychologie", "Liebe", "Grenzen", "Gesellschaft", "Schutzraum", "Perspektivwechsel"]
 categories: ["Liebe & Verbundenheit", "Heilung & Achtsamkeit"]
+source: markus.wolff - https://gemini.google.com/app/7a54a037df596da8
 ---
 
 # Die Kunst der Verbundenheit

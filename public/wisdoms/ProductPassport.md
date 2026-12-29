@@ -3,6 +3,7 @@ description: "Eine umfassende Analyse des Digitalen Produktpasses (DPP) und sein
 date: 2026-04-13
 tags: ["Erde", "Technologie", "Kreislaufwirtschaft", "Digitalisierung", "EU"]
 categories: ["science", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/5e06e25c9e90e529
 ---
 
 # Digitaler Produktpass

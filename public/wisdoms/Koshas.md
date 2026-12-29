@@ -4,6 +4,7 @@ description: "Eine tiefgründige Betrachtung der Pancha Kosha Philosophie, der d
 date: 2026-05-02
 tags: ["Hinduismus", "Yoga", "Meditation", "Atman", "Zwiebelschalenprinzip", "Selbsterkenntnis", "Sharira"]
 categories: ["spirituality", "healing"]
+source: mwolff77 - https://gemini.google.com/app/66205c2a8b7bb41a
 ---
 
 # Die fünf Koshas und die drei Körper

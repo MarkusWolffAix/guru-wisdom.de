@@ -3,6 +3,7 @@ description: "Eine essayistische Synthese aus ökologischer Regeneration, der We
 date: 2026-06-08
 tags: ["Biologie", "Liebe", "Mesopotamien", "Prinzip Ma", "Baum-Zeit", "Biotische Pumpe"]
 categories: ["healing", "science"]
+source: mwolff77 - https://gemini.google.com/app/f4e81cccd20b255f
 ---
 
 # Das universelle Atmen

@@ -3,6 +3,7 @@ description: "Eine faszinierende Reise durch die Anatomie unserer Sinne: Von der
 date: 2026-07-14
 tags: ["Hinduismus", "Yoga", "Wissenschaft", "OM", "Antahkarana", "Interozeption", "Atman"]
 categories: ["spirituality", "science"]
+source: mwolff77 - https://gemini.google.com/app/e48bfc3320d2c99e
 ---
 
 # Die Architektur der Wahrnehmung

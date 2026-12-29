@@ -3,6 +3,7 @@ description: "Die Kabbala erzählt von Gefäßen, die das göttliche Licht nicht
 date: 2026-11-08
 tags: ["Schöpfung", "Liebe", "Kabbala", "Tikkun", "Zimzum", "Licht"]
 categories: ["Spiritualität & Mystik", "Geschichte & Mythen"]
+source: mwolff77 - https://gemini.google.com/app/2ab2fb8700867926
 ---
 
 # Transparente Gefäße

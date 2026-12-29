@@ -3,6 +3,7 @@ description: "Eine philosophische Betrachtung über das Erreichen von Zielen dur
 date: 2026-05-18
 tags: ["Liebe", "Achtsamkeit", "Selbstliebe", "Kleine Geschichten"]
 categories: ["love", "healing"]
+source: mwolff77 - https://gemini.google.com/app/4ce75cc464827187
 ---
 
 # Die Philosophie der liebevollen 90%

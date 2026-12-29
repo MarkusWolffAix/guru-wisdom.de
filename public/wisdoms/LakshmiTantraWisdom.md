@@ -3,6 +3,7 @@ description: "Eine tiefgründige Reflexion über die tantrische Philosophie, die
 date: 2026-04-24
 tags: ["Hinduismus", "Gottheiten", "Liebe", "Tantra", "Lakshmi", "Kundalini", "Ananda"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/d8640c5352dacc14
 ---
 
 # Das Lakshmi Tantra

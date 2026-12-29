@@ -3,6 +3,7 @@ description: "Eine Betrachtung über die heilende Kraft des beharrlichen Suchens
 date: 2026-12-16
 tags: ["Philosophie", "Achtsamkeit", "Streben", "Erkenntnis", "Wahrheit", "Lebensweg"]
 categories: ["philosophy", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/6e694e8671b8281c
 ---
 
 # Die Gnade des unvollendeten Weges

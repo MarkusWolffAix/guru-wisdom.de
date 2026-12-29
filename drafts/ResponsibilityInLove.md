@@ -3,6 +3,7 @@ description: "Im Wort Verantwortung steckt die Antwort. Eine Betrachtung über d
 date: 2026-10-10
 tags: ["Liebe", "Achtsamkeit", "Verantwortung", "Antwort", "Verlässlichkeit"]
 categories: ["Liebe & Verbundenheit", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/bfed899531735221
 ---
 
 # Die Tragkraft der Liebe

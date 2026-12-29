@@ -3,6 +3,7 @@ description: "Ist frei, wer tun kann, was er will? Ein Picknick im Park erzählt
 date: 2026-08-06
 tags: ["Liebe", "Achtsamkeit", "Freiheit", "Gemeinschaft", "Picknick"]
 categories: ["Liebe & Verbundenheit", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/02293d5a7c9b2316
 ---
 
 # Die wahre Freiheit

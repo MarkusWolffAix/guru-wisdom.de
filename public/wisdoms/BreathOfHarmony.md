@@ -3,6 +3,7 @@ description: "Eine Reflexion über das Zusammenspiel von empathischem Zuhören u
 date: 2026-08-05
 tags: ["OM", "Yoga", "Liebe", "Führung", "Vertrauensnetz", "Einatmen", "Ausatmen"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/0b188674b6e8a7da
 ---
 
 # Der Atem des OM

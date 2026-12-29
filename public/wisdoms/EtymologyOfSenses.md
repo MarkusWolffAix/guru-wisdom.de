@@ -3,6 +3,7 @@ description: "Eine sprachhistorische Reise zu den Wurzeln unserer Sinnesorgane, 
 date: 2026-10-27
 tags: ["Achtsamkeit", "Feuer", "Biologie", "Elemente", "Etymologie", "Sinnesorgane", "Lebensatem", "Wahrnehmung"]
 categories: ["history", "healing"]
+source: mwolff77 - https://gemini.google.com/app/c6c68132d877e9df
 ---
 # Das Gedächtnis des Körpers
 ## Wie die Etymologie unserer fünf Sinne ein vergessenes Weltbild offenbart

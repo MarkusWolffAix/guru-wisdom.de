@@ -3,6 +3,7 @@ description: "Eine Betrachtung über Lüttich, die feurige Stadt, in der sich de
 date: 2026-06-05
 tags: ["Feuer", "Elemente", "Schöpfung", "Lüttich", "Perron", "Alchemie"]
 categories: ["Geschichte & Mythen", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/7eafd963785f5eb8
 ---
 
 # La Cité Ardente

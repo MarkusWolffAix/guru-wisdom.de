@@ -3,6 +3,7 @@ description: "Ein Streifzug von der eurasischen Steppe bis in die Gegenwart: Wie
 date: 2026-10-25
 tags: ["Indien", "Hinduismus", "Yoga", "Aachen", "Pferd", "Kuh", "Ahimsa", "Indogermanisch"]
 categories: ["Geschichte & Mythen", "Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/1de3c2adef01164e
 ---
 
 # Zwei Wege einer Wurzel

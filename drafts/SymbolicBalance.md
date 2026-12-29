@@ -3,6 +3,7 @@ description: "Eine archäologische, historische und spirituelle Betrachtung des 
 date: 2026-06-23
 tags: ["Antike", "Liebe", "Göbekli Tepe", "Etymologie", "Wissensbewahrung", "Taw"]
 categories: ["Symbole & Muster", "Spiritualität & Mystik"]
+source: mwolff77 - https://gemini.google.com/app/999a815d096cda6c
 ---
 
 # Das T-Symbol

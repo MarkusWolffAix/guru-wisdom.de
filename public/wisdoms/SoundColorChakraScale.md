@@ -3,6 +3,7 @@ description: "Wie sich akustische Töne, Farbtöne und die sieben Chakren über 
 date: 2026-12-16
 tags: ["Klang", "Elemente", "Yoga", "Achtsamkeit", "Oktaven", "Farbtonleiter", "Chakren", "Stimmumfang"]
 categories: ["spirituality", "body-mind"]
+source: mwolff77 - https://gemini.google.com/app/25d5f096a0edf0c8
 ---
 
 # Klang, Farbe und die sieben Chakren

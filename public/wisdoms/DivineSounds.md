@@ -3,6 +3,7 @@ description: "Eine philosophische und linguistische Erkundung der Sanskrit-Laute
 date: 2026-04-26
 tags: ["OM", "AUM", "Klang", "Mantra", "Hinduismus", "Sanskrit", "AUM", "UMA", "Linguistik"]
 categories: ["spirituality", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/a979e8bd227cabd7
 ---
 
 # Die Resonanz des Göttlichen

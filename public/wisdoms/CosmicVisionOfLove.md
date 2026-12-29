@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung über die Verbundenheit aller Dinge
 date: 2026-04-02
 tags: ["Liebe", "Unendlichkeit", "Kosmische Vision", "Empathie"]
 categories: ["love", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/4c56f0b2f7d02894
 ---
 
 # Die kosmische Vision

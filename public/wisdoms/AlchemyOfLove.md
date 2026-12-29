@@ -3,6 +3,7 @@ description: "Eine essayistische Betrachtung über das Atman als reines Bewussts
 date: 2026-04-22
 tags: ["Liebe", "Psychologie", "Achtsamkeit", "Atman", "Ego", "Empathie", "Verschmelzung"]
 categories: ["love", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/28062cde7a595a34
 ---
 
 # Die Architektur des Bewusstseins

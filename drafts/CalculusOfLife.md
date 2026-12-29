@@ -3,6 +3,7 @@ description: "Was sich nicht verändert, verschwindet beim Ableiten aus der Glei
 date: 2026-09-15
 tags: ["Mathematik", "Achtsamkeit", "Ableitung", "Gewohnheit", "Aufmerksamkeit"]
 categories: ["Wissenschaft & Natur", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/6276a86a36fe5cfc
 ---
 
 # Die Mathematik des Seins

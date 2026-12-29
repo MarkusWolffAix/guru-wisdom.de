@@ -3,6 +3,7 @@ description: "Eine philosophische und linguistische Betrachtung darüber, wie da
 date: 2026-05-20
 tags: ["Schöpfung", "Unendlichkeit", "Manifestation", "Tautologie"]
 categories: ["Spiritualität & Mystik", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/549e247d30fafefc
 ---
 
 # Die Manifestation des Seins

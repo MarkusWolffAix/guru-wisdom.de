@@ -3,6 +3,7 @@ description: "Eine Reflexion über die prunkvollen Fassaden des Historismus im A
 date: 2026-07-14
 tags: ["Aachen", "Antike", "Historismus", "Frankenberger Viertel", "Bismarckstraße", "Neidköpfe"]
 categories: ["Geschichte & Mythen", "Heimat & Herkunft"]
+source: mwolff77 - https://gemini.google.com/app/02b203105bf9d659
 ---
 
 # Steinerne Visitenkarten

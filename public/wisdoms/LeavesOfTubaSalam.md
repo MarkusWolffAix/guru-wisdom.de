@@ -3,6 +3,7 @@ description: "Eine Betrachtung des islamischen Paradieses (Dschanna) jenseits ma
 date: 2026-05-22
 tags: ["Sufismus", "Dschanna", "Tuba-Baum", "Salam", "Mystik", "Frieden"]
 categories: ["spirituality", "healing"]
+source: mwolff77 - https://gemini.google.com/app/fed5c2368117ebbf
 ---
 
 # Der Tuba Baum

@@ -3,6 +3,7 @@ description: "Eine poetische Betrachtung über das ewige Spiel der Elemente, das
 date: 2026-05-08
 tags: ["Liebe", "Elemente", "Schöpfung", "Feuer", "Wasser", "Hingabe", "Vergänglichkeit", "Kosmischer Kuss"]
 categories: ["love", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/4656de09dd57ca48
 ---
 
 # Der kosmische Kuss

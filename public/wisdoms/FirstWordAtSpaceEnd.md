@@ -3,6 +3,7 @@ description: "Eine tiefgründige Reflexion darüber, wie das Ende der Wörter Ra
 date: 2026-11-27
 tags: ["Yoga", "Mantra", "AUM", "OM", "Klang", "Schöpfung", "Nada Brahma", "Akasha"]
 categories: ["spirituality", "philosophy"]
+source: markus.wolff - https://gemini.google.com/app/0ee393195db51eb8
 ---
 
 # Das erste Wort am Ende des Raumes

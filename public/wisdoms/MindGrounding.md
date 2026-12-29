@@ -3,6 +3,7 @@ description: "Eine Reflexion darüber, wie die 5-4-3-2-1-Methode uns aus dem Gr�
 date: 2026-07-31
 tags: ["Meditation", "Achtsamkeit", "Psychologie", "Gegenwart", "Sinneseindrücke"]
 categories: ["healing"]
+source: mwolff77 - https://gemini.google.com/app/6f7fd029f45ba6da
 ---
 
 # Wege aus dem Gedankenlabyrinth

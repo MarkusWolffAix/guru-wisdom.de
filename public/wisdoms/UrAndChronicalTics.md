@@ -3,6 +3,7 @@ description: "Eine verständliche, spielerisch-philosophische Betrachtung über 
 date: 2026-11-26
 tags: ["Antike", "Null", "Klang", "Achtsamkeit", "Unruh", "Chronos", "Chronische Tics", "Gegenangebot"]
 categories: ["philosophy", "healing"]
+source: markus.wolff - https://gemini.google.com/app/5cf9bc33c1d2e52e
 ---
 
 # Ur und seine chronischen vokalen Tics

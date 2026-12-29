@@ -3,6 +3,7 @@ description: "Eine tiefe Reflexion über das hermetische Prinzip 'Wie im Kleinen
 date: 2026-06-06
 tags: ["Yoga", "Zellgedächtnis", "Fraktale", "Liebe"]
 categories: ["healing", "love"]
+source: mwolff77 - https://gemini.google.com/app/e48765c444070a78
 ---
 
 # Das Globale Herz

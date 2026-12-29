@@ -3,6 +3,7 @@ description: "Eine Reise zu den rekonstruierten Wurzeln unserer Sprache, in dene
 date: 2026-05-14
 tags: ["Elemente", "Feuer", "Klang", "Yoga", "Indogermanisch", "Agni", "Atem"]
 categories: ["Geschichte & Mythen", "Spiritualität & Mystik"]
+source: mwolff77 - https://gemini.google.com/app/1c520d5608e0c7e1
 ---
 
 # Die Phonetik des Seins

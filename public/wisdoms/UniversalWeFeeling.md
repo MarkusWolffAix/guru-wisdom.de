@@ -3,6 +3,7 @@ description: "Eine Betrachtung über das universelle Wir-Gefühl, die Abkehr von
 date: 2026-09-14
 tags: ["Liebe", "Quantenphysik", "Wir-Gefühl", "Konstruktive Ausrichtung"]
 categories: ["love", "healing"]
+source: mwolff77 - https://gemini.google.com/app/a4f485ac9dd313f2
 ---
 
 # Die Kraft des Wir

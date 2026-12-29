@@ -3,6 +3,7 @@ description: "Eine weisheitliche und psychologische Betrachtung der Waffenrüstu
 date: 2026-07-16
 tags: ["Christentum", "Achtsamkeit", "Psychologie", "Epheserbrief", "Resilienz"]
 categories: ["Spiritualität & Mystik", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/808cd116fb3c6e7f
 ---
 
 # Die innere Rüstung

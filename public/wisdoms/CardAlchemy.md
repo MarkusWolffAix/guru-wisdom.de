@@ -3,6 +3,7 @@ description: "Eine Reise durch die Kulturgeschichte der Spielkarten – wie aus 
 date: 2026-06-13
 tags: ["Elemente", "Liebe", "Spielkarten", "Tarot", "Feigenblatt", "Massendruck"]
 categories: ["symbols", "history"]
+source: mwolff77 - https://gemini.google.com/app/3143e4078e44005d
 ---
 
 # Die Alchemie der Spielkarten

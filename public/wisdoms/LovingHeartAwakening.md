@@ -3,6 +3,7 @@ description: "Eine tiefe Betrachtung der Taufe Jesu als radikale Rückbesinnung 
 date: 2026-05-07
 tags: ["Christentum", "Liebe", "Teschuwa", "JordanTaufe", "Mystik", "JohannesDerTäufer"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/626d948923dfe833
 ---
 
 # Die Taufe am Jordan

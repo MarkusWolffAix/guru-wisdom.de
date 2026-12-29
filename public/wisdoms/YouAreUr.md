@@ -4,6 +4,7 @@ description: "Betrachtung der Chat-Abkürzung UR als Symbol für moderne Einfach
 date: 2026-04-03
 tags: ["Sprache", "Philosophie", "Achtsamkeit", "Sprachwandel", "Identität"]
 categories: ["symbols", "history"]
+source: mwolff77 - https://gemini.google.com/app/4fee37a592ea95c2
 ---
 
 # UR

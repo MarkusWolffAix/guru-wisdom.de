@@ -3,6 +3,7 @@ description: "Wie wir durch den Tausch von schwerer Verantwortung gegen aufricht
 date: 2026-11-11
 tags: ["Achtsamkeit", "Liebe", "Verantwortung", "Leichtigkeit", "Vertrauen"]
 categories: ["Heilung & Achtsamkeit"]
+source: markus.wolff - https://gemini.google.com/app/f6995809e70de9c9
 ---
 
 # Die Alchemie der Verantwortung

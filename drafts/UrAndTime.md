@@ -3,6 +3,7 @@ description: "Eine mystische Reflexion über das Fließen des Wassers in histori
 date: 2026-11-06
 tags: ["Elemente", "Schöpfung", "Unendlichkeit", "Su Song", "Wasseruhr", "Ur"]
 categories: ["Spiritualität & Mystik", "Geschichte & Mythen"]
+source: markus.wolff - https://gemini.google.com/app/bd7914d888e84fe2
 ---
 
 # Das Stehenbleiben der Zeit

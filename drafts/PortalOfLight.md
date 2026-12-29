@@ -3,6 +3,7 @@ description: "Eine Zitrone im Morgenlicht und der Weg, den ihr Bild durch das Au
 date: 2026-04-27
 tags: ["Biologie", "Psychologie", "Auge", "Farben", "Wahrnehmung", "Licht"]
 categories: ["Wissenschaft & Natur", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/6e98a5171358bbec
 ---
 
 # Das Tor zum Licht

@@ -3,6 +3,7 @@ description: "Eine philosophische Reise über den Ausbruch aus dem unbewussten P
 date: 2026-09-26
 tags: ["Christentum", "Yoga", "Schöpfung", "Maya", "Demiurg", "Pentagramm"]
 categories: ["spirituality", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/218eda7dfcb5b174
 ---
 
 # Die Frucht der Erkenntnis

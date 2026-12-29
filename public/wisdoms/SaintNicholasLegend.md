@@ -3,6 +3,7 @@ description: "Hinter den festlichen Bräuchen rund um den sechsten Dezember verb
 date: 2026-12-06
 tags: ["Christentum", "Antike", "Liebe", "Nikolaus von Myra", "Großzügigkeit", "Würde"]
 categories: ["history", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/b262c41e8571ad4e
 ---
 
 # Die stille Gabe des Herzens

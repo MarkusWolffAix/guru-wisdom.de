@@ -3,6 +3,7 @@ description: "Eine essayistische Betrachtung der historischen Überlandrouten, a
 date: 2026-10-08
 tags: ["Elemente", "Liebe", "Hellweg", "Bernsteinstraße", "Salzburg"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/f935d8b9f0514063
 ---
 
 # Das Kreuz der Ströme

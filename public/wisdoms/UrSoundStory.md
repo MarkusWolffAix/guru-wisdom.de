@@ -3,6 +3,7 @@ description: "Ein poetischer Blick auf den ersten Klang des Universums und seine
 date: 2026-03-27
 tags: ["Klang", "Schöpfung", "Mythen", "Urklang", "Poesie"]
 categories: ["spirituality", "history"]
+source: markus.wolff - https://gemini.google.com/app/bf966a73e54d2a2e
 ---
 # Die Geschichte des Urklangs
 ## Wie das Universum das Singen lernte

@@ -3,6 +3,7 @@ description: "Elf kraftvolle Sätze, die helfen, den Tag bewusst abzuschließen,
 date: 2026-04-19
 tags: ["Achtsamkeit", "Heilung", "Psychologie", "Abendrituale", "Schlaf", "Loslassen"]
 categories: ["healing", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/bf030926e76ef091
 ---
 
 # Abendliche Affirmationen

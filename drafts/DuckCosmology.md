@@ -3,6 +3,7 @@ description: "Eine Betrachtung der Ente und ihrer Verwandten als Symbol für Sch
 date: 2026-06-07
 tags: ["Antike", "Schöpfung", "Klang", "Ente", "Erdtaucher", "Entenhausen"]
 categories: ["Symbole & Muster", "Geschichte & Mythen"]
+source: mwolff77 - https://gemini.google.com/app/590549ecf977e7a7
 ---
 
 # Der Seelentaucher im Urschlamm

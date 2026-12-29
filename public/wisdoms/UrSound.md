@@ -3,6 +3,7 @@ description: "Verbindung mit der Frequenz des Ursprungs durch Klangschalen und M
 date: 2026-03-27
 tags: ["Klang", "Schöpfung", "Urklang", "Frequenz"]
 categories: ["spirituality", "symbols"]
+source: markus.wolff - https://gemini.google.com/app/bf966a73e54d2a2e
 ---
 # Die globale sprachliche Bedeutung von „Ur“
 ## Die Resonanz der Schöpfung

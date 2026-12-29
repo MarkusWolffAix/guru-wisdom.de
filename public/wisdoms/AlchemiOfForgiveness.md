@@ -3,6 +3,7 @@ description: Eine philosophische und praktische Reflexion über Vergebung, bewus
 date: 2026-05-21
 tags: ["Achtsamkeit", "Liebe", "Christentum", "Kreislauf", "Transformation", "Akzeptanz"]
 categories: ["healing", "love"]
+source: mwolff77 - https://gemini.google.com/app/5d18c7c14d2a4b90
 ---
 
 # Die Alchemie der Vergebung

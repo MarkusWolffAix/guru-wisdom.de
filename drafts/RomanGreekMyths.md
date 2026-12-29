@@ -3,6 +3,7 @@ description: "Eine Betrachtung darüber, wie Rom die griechische Mythologie aufn
 date: 2026-09-02
 tags: ["Antike", "Interpretatio Romana", "Numina", "Pietas", "Götter"]
 categories: ["Geschichte & Mythen", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/0b41173ebd9e8242
 ---
 
 # Die Verschmelzung der Götterwelten

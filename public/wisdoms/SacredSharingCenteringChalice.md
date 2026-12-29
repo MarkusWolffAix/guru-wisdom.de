@@ -3,6 +3,7 @@ description: "Eine philosophisch-kulturgeschichtliche Betrachtung über den Wand
 date: 2026-06-14
 tags: ["Liebe", "Christentum", "Antike", "Heiliger Gral", "Mütterliche Schöpferkraft", "Halacha"]
 categories: ["love", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/b3c093112a914d05
 ---
 
 # Der gemeinsame Kelch

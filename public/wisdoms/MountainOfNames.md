@@ -3,6 +3,7 @@ description: "Eine Reflexion über die sprachliche und spirituelle Metamorphose 
 date: 2026-07-13
 tags: ["Schöpfung", "Elemente", "Tȟuŋkášila Šákpe", "Mount Rushmore", "Igmu Tanka Pahá", "Maka"]
 categories: ["history", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/22adbe57ca28621d
 ---
 
 # Der Berg der vielen Namen

@@ -3,6 +3,7 @@ description: "Eine Reflexion über den Mut, unausgesprochene Konflikte in sanfte
 date: 2026-08-04
 tags: ["Liebe", "Mitwelt", "Resonanz", "Mikro-Grenzen", "Beziehungsraum"]
 categories: ["love", "healing"]
+source: mwolff77 - https://gemini.google.com/app/1fbb402df3bbf1e7
 ---
 
 # Die Kunst des Aussprechens

@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung der verschiedenen biblischen Träge
 date: 2026-05-10
 tags: ["Christentum", "Johannes", "Sukzession", "Johanneische Schule"]
 categories: ["history", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/2249c9aba97eb667
 ---
 
 # Die vielen Gesichter des Johannes

@@ -3,6 +3,7 @@ description: "Eine Reise durch die kosmische Alchemie: Wie aus dem absoluten Ur-
 date: 2026-05-15
 tags: ["Elemente", "Kosmologie", "Meditation", "Atem", "Transformation", "Alchemie", "Verbundenheit"]
 categories: ["science", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/17bb8ccac60f11d5
 ---
 
 # Der Atem der Sterne

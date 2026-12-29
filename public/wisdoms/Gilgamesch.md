@@ -3,6 +3,7 @@ description: "Zeitlose Lektionen über Freundschaft, Verlust und den Sinn des Le
 date: 2026-03-27
 tags: ["Mesopotamien", "Antike", "Uruk", "Unsterblichkeit", "Sintflut"]
 categories: ["history", "symbols"]
+source: markus.wolff - https://gemini.google.com/app/88e805a4937a03f8
 ---
 # Das Gilgamesch-Epos
 ## Die ewige Suche nach Unsterblichkeit

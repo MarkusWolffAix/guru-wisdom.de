@@ -3,6 +3,7 @@ description: "Eine Reflexion über das Grundprinzip des Lebens: Warum Liebe zirk
 date: 2026-11-10
 tags: ["Liebe", "Biologie", "Achtsamkeit", "Fluss", "Blockaden", "Lebensenergie"]
 categories: ["love", "body-mind"]
+source: mwolff77 - https://gemini.google.com/app/091bfabd6649e4bd
 ---
 
 # Der Mensch ist Liebe

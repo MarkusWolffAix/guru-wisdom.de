@@ -3,6 +3,7 @@ description: "Erforsche die spirituelle Reise und die zeitlose Weisheit im Leben
 date: 2026-03-27
 tags: ["Abraham", "Christentum", "Religionen", "Stammvater", "Judentum", "Glaube"]
 categories: ["history", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/a629df53e02dfb37
 ---
 # Das Leben von Abraham
 ## Eine Reise des Glaubens und der Hingabe

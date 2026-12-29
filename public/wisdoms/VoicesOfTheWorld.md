@@ -3,6 +3,7 @@ description: "Eine tiefgründige Reise zu den Ursprüngen der menschlichen Sprac
 date: 2026-05-14
 tags: ["Antike", "Indien", "Klang", "Urindogermanisch", "Phonetik", "Sprachfamilien"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/2740c5289f28bea3
 ---
 
 # Die Stimmen der Welt

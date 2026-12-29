@@ -3,6 +3,7 @@ description: "Wie aus dem mythologischen Konzept des unendlichen Urgewässers un
 date: 2026-05-17
 tags: ["Antike", "Mesopotamien", "Proto-Sinaitisch", "Hieroglyphen"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/d8a2c5f0bfb8d9d8
 ---
 
 # Das Echo von Nun

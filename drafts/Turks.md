@@ -3,6 +3,7 @@ description: "Eine umfassende Zusammenfassung der türkischen Geschichte im Welt
 date: 2026-04-07
 tags: ["Historie", "Orte", "Turkvölker", "Türkei"]
 categories: ["Geschichte & Mythen", "Heimat & Herkunft"]
+source: markus.wolff - https://gemini.google.com/app/f75096bd94c02cae
 ---
 
 # Die Geschichte der Türkei

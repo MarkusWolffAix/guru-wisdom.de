@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung darüber, wie die Silbe 'Ma' uns vo
 date: 2026-04-24
 tags: ["Liebe", "Hinduismus", "Schöpfung", "Lokamata", "Schöpferkraft", "Symbolik"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/4f21ba8c21ad6998
 ---
 
 # Ich bin eine Mutter für diese Welt

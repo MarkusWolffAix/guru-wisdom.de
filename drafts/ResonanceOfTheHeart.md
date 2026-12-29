@@ -3,6 +3,7 @@ description: "Eine Betrachtung darüber, wie Empathie durch das Zusammenspiel vo
 date: 2026-11-20
 tags: ["Liebe", "Achtsamkeit", "Biologie", "Psychologie", "Interozeption", "Empathie", "Herzgedächtnis", "Verbundenheit"]
 categories: ["love", "body-mind"]
+source: markus.wolff - https://gemini.google.com/app/97b578d9c80580d3
 ---
 
 # Die Resonanz des Herzens

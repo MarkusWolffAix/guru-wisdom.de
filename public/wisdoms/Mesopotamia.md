@@ -3,6 +3,7 @@ description: "Eine umfassende Zusammenfassung über die Ursprünge der Zivilisat
 date: 2026-04-03
 tags: ["Mesopotamien", "Antike", "Ur", "Uruk", "Eridu", "Sumerer", "Zivilisation"]
 categories: ["history", "science"]
+source: mwolff77 - https://gemini.google.com/app/c6fb3732dfd10e01
 ---
 
 # Das antike Mesopotamien

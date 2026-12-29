@@ -3,6 +3,7 @@ description: "Eine essayistische Betrachtung des Lousbergs in Aachen, die seine 
 date: 2026-04-27
 tags: ["Aachen", "Mythen", "Lousberg", "Legende", "Feuerstein"]
 categories: ["home", "history"]
+source: mwolff77 - https://gemini.google.com/app/ef5e50026c5e5d48
 ---
 
 # Der Lousberg

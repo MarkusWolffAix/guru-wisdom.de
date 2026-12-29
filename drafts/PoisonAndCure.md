@@ -3,6 +3,7 @@ description: "Arsen steckt im Gestein, im Reis und in einem berühmten Medikamen
 date: 2026-08-02
 tags: ["Elemente", "Biologie", "Arsen", "Reis", "Salvarsan", "Medizingeschichte"]
 categories: ["Wissenschaft & Natur", "Geschichte & Mythen"]
+source: mwolff77 - https://gemini.google.com/app/45b6b9346b0e75ed
 ---
 
 # Die Alchemie des Arsens

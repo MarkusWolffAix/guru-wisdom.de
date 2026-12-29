@@ -3,6 +3,7 @@ description: "Eine Reflexion über die Zahl e als natürliches Wachstum und Verg
 date: 2026-12-02
 tags: ["Mathematik", "Biologie", "Gaia", "Unendlichkeit", "Spiegelachse", "Wachstumsuhr", "Kohlenstoff14", "NatürlicherLogarithmus"]
 categories: ["philosophy", "science"]
+source: mwolff77 - https://gemini.google.com/app/de2a192d13382d6d
 ---
 
 # Das Göttliche als Uhr der Natur

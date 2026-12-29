@@ -3,6 +3,7 @@ description: "Eine Reflexion über den ursprünglichen, ungeteilten Zustand des 
 date: 2026-05-19
 tags: ["Liebe", "Ursprung", "Muttererde", "Abstraktion"]
 categories: ["spirituality", "healing"]
+source: mwolff77 - https://gemini.google.com/app/91524986b3b1c169
 ---
 
 # Der Ursprung des Seins

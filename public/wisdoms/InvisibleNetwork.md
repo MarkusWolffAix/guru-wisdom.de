@@ -3,6 +3,7 @@ description: "Eine essayistische Betrachtung der uralten Symbiose zwischen Pflan
 date: 2026-06-08
 tags: ["Biologie", "Achtsamkeit", "Mykorrhiza", "Wood Wide Web"]
 categories: ["science", "healing"]
+source: mwolff77 - https://gemini.google.com/app/bac17087668359fc
 ---
 
 # Das unsichtbare nützliche Netzwerk

@@ -3,6 +3,7 @@ description: "Drei Menschen sehen einander im Kreis an. Woher weiß der Erste, d
 date: 2026-09-15
 tags: ["Psychologie", "Meditation", "Achtsamkeit", "Wahrnehmung", "Selbsterkenntnis"]
 categories: ["Spiritualität & Mystik", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/4f7ea9cace83fbdb
 ---
 
 # Der Kreis der Wahrnehmung

@@ -3,6 +3,7 @@ description: "Tief im äußeren Sonnensystem bildet der exzentrische Epsilon-Rin
 date: 2026-11-25
 tags: ["Unendlichkeit", "Schöpfung", "Mathematik", "Uranus", "Epsilon-Ring", "Himmelsmechanik", "Schäfermonde"]
 categories: ["science", "symbols"]
+source: markus.wolff - https://gemini.google.com/app/cd7d7a327b37178d
 ---
 
 # Das verborgene Uhrwerk am Rand des Sonnensystems

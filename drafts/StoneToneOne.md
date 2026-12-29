@@ -3,6 +3,7 @@ description: "Aus Stone wird Tone, aus Tone wird One: Ein Buchstabenspiel als We
 date: 2026-10-19
 tags: ["Klang", "OM", "Meditation", "Christentum", "Stein", "Advaita", "Einheit"]
 categories: ["Spiritualität & Mystik", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/5ff58555a736de08
 ---
 
 # Vom Stein über den Klang zur Einheit

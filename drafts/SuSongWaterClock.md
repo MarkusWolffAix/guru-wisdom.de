@@ -3,6 +3,7 @@ description: "Eine Reflexion über die gigantische astronomische Wasseruhr des 1
 date: 2026-11-06
 tags: ["Elemente", "Klang", "SuSong", "Wasseruhr", "Hemmung"]
 categories: ["Geschichte & Mythen", "Wissenschaft & Natur"]
+source: markus.wolff - https://gemini.google.com/app/bd7914d888e84fe2
 ---
 
 # Der Puls des Wassers

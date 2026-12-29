@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung des uralten Symbols von Adler und S
 date: 2026-06-06
 tags: ["Antike", "Yoga", "Unendlichkeit", "Zarathustra", "Ouroboros", "Mexiko", "Prana", "Nietzsche", "Adler", "Schlange"]
 categories: ["symbols", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/d60a5568e33f81b1
 ---
 
 # Die Einheit der Gegensätze

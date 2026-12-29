@@ -3,6 +3,7 @@ description: "Eine Betrachtung darüber, wie die astronomische Einheit unser kos
 date: 2026-11-29
 tags: ["AUM", "OM", "Klang", "Schöpfung", "Astronomische Einheit", "Himmelsmechanik", "Raummaß", "Resonanz"]
 categories: ["symbols", "science"]
+source: mwolff77 - https://gemini.google.com/app/352294572da86140
 ---
 
 # Die Weite des Maßstabs

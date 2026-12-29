@@ -3,6 +3,7 @@ description: "Eine philosophische Betrachtung des Begriffs NUN als absoluter Urs
 date: 2026-05-17
 tags: ["Antike", "Mesopotamien", "Schöpfung", "Nun", "Eridu"]
 categories: ["history", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/126dd014bfdfdb0d
 ---
 
 # NUN

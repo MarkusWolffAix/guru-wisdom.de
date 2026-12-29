@@ -3,6 +3,7 @@ description: "Über das Paradoxon harter Mauern in Zeiten gesellschaftlicher Abg
 date: 2026-12-11
 tags: ["Liebe", "Achtsamkeit", "Weiche Strukturen", "Empathie", "Resonanz", "Abgrenzung"]
 categories: ["love", "healing"]
+source: mwolff77 - https://gemini.google.com/app/818b3680ceb7511d
 ---
 
 # Weiche Strukturen der Liebe

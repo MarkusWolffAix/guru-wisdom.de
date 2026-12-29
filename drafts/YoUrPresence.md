@@ -3,6 +3,7 @@ description: "Ein Wortspiel mit dem englischen Your, das vom Besitz zur Präsenz
 date: 2026-09-20
 tags: ["Achtsamkeit", "Mesopotamien", "Unendlichkeit", "Wortspiel", "Präsenz", "Loslassen"]
 categories: ["Spiritualität & Mystik", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/350c2e5beb7c23e1
 ---
 
 # Das Mysterium von „Your“

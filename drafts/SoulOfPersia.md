@@ -3,6 +3,7 @@ description: "Eine Betrachtung über die Geschichte Persiens und ihre wiederkehr
 date: 2026-05-08
 tags: ["Antike", "Sufismus", "Persien", "Iran", "Seidenstraße", "Resilienz"]
 categories: ["Geschichte & Mythen", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/2c02379d40301ab1
 ---
 
 # Die Seele Persiens

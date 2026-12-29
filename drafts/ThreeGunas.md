@@ -3,6 +3,7 @@ description: "Eine Betrachtung der drei Grundkräfte Sattva, Rajas und Tamas in 
 date: 2026-07-20
 tags: ["Hinduismus", "Yoga", "Schöpfung", "Gunas", "Samkhya", "Gleichgewicht"]
 categories: ["Spiritualität & Mystik", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/8c6789f4faffd23d
 ---
 
 # Der Tanz der drei Gunas

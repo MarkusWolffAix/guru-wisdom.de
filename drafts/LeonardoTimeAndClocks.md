@@ -3,6 +3,7 @@ description: "Eine Betrachtung über Leonardo da Vincis tiefes Verhältnis zu Ze
 date: 2026-11-18
 tags: ["Antike", "Christentum", "Unendlichkeit", "Elemente", "Leonardo da Vinci", "Augustinus", "Zeitmessung", "Mailand"]
 categories: ["Geschichte & Mythen"]
+source: markus.wolff - https://gemini.google.com/app/cad13f7cd729e7b0
 ---
 
 # Leonardo und das Wesen der Zeit

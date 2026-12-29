@@ -3,6 +3,7 @@ description: "Eine psychologische und philosophische Betrachtung darüber, wie u
 date: 2026-10-30
 tags: ["Psychologie", "Achtsamkeit", "Zeitempfinden", "Tunnel", "Glückseligkeit"]
 categories: ["science", "healing"]
+source: markus.wolff - https://gemini.google.com/app/6b120d6bda383120
 ---
 
 # Die Zeit ist weich in uns

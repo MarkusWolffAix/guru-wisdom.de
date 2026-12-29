@@ -3,6 +3,7 @@ description: "Eine Reflexion über das universelle Bewusstsein, göttliche Empat
 date: 2026-11-16
 tags: ["Liebe", "Schöpfung", "Empathie", "Sonnenkreis"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/bfba756789fc8fc8
 ---
 
 # Die Geburt aus der Liebe

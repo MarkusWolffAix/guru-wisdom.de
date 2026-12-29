@@ -3,6 +3,7 @@ description: "Praktische Wege, um die Lücke zwischen rationalem Denken und tief
 date: 2026-03-27
 tags: ["Liebe", "Psychologie", "Herz-Verstand-Kohärenz", "Emotionen"]
 categories: ["love", "healing"]
+source: markus.wolff - https://gemini.google.com/app/03a1b7e035dbeb50
 ---
 # Die Brücke zum Herzen
 ## Wie wir Verstand und Gefühl in Einklang bringen

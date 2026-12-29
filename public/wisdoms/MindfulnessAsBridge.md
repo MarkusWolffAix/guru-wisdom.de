@@ -3,6 +3,7 @@ description: "Über das Zusammenspiel von männlichem Erkenntnisdrang und weibli
 date: 2026-12-13
 tags: ["Liebe", "Achtsamkeit", "Psychologie", "Weibliches Prinzip", "Männliches Prinzip", "Erkenntnis", "Präsenz"]
 categories: ["love", "philosophy"]
+source: mwolff77 - https://gemini.google.com/app/1c6e805e0fc8477a
 ---
 
 # Jenseits des Problems

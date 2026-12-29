@@ -3,6 +3,7 @@ description: "Die Geschichte von Hans aus Hannover, der mit seiner Harfe durch d
 date: 2026-12-16
 tags: ["Klang", "Liebe", "Achtsamkeit", "Buchstabe H", "Harz", "Hans und Grete", "Hamburg"]
 categories: ["symbols", "love"]
+source: markus.wolff - https://gemini.google.com/app/887be5f92e623900
 ---
 
 # Hans und das Geheimnis des achten Buchstabens

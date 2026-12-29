@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung der kindlichen Fontanellen als biol
 date: 2026-09-25
 tags: ["Liebe", "Biologie", "Unendlichkeit", "Fontanelle", "Mandorla", "Energiefluss"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/91b176790d34c9b8
 ---
 
 # Das Tor des Bewusstseins

@@ -3,6 +3,7 @@ description: "Wie ein Name aus dem antiken Judäa zu einem weltweiten Symbol fü
 date: 2026-04-21
 tags: ["Maria", "Christentum", "Mirjam", "Namensgeschichte", "Hoffnung"]
 categories: ["history", "love"]
+source: mwolff77 - https://gemini.google.com/app/1960a6158ee8adc1
 ---
 
 # Der Name Maria

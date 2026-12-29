@@ -3,6 +3,7 @@ description: "Eine philosophische Betrachtung darüber, wie alte Redewendungen d
 date: 2026-10-02
 tags: ["Quantenphysik", "Schöpfung", "Stringtheorie", "Fassbinderei", "Phasenübergang", "Transformation"]
 categories: ["science", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/0e2cee8c203baa37
 ---
 
 # Kosmische Fässer

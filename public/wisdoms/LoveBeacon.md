@@ -3,6 +3,7 @@ description: "Eine tiefgründige Betrachtung darüber, wie die reine Liebe als k
 date: 2026-06-25
 tags: ["Yoga", "Liebe", "Wiedergeburt", "Leuchtturm"]
 categories: ["love", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/5a7f895b4dc944c9
 ---
 
 # Geburt aus dem Göttlichen

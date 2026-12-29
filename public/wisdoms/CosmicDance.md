@@ -3,6 +3,7 @@ description: "Eine mystische Betrachtung über die Schöpfung, in der die Erde a
 date: 2026-05-14
 tags: ["Schöpfung", "Elemente", "Liebe", "Feuer", "fühlendes Wesen", "Habitable Zone"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/ced351bc523b48b3
 ---
 
 # Der Tanz der Elemente

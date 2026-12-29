@@ -3,6 +3,7 @@ description: "Wie komplexe mathematische Topologie uns hilft, die tieferen Struk
 date: 2026-03-27
 tags: ["Mathematik", "Topologie", "Invariante", "Ordnung"]
 categories: ["symbols", "science"]
+source: markus.wolff - https://gemini.google.com/app/a381d9701574e105
 ---
 # Die Arf-Invariante
 ## Mathematik als Spiegel der kosmischen Ordnung

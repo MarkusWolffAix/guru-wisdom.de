@@ -3,6 +3,7 @@ description: "Eine Reise zum ältesten Tempel der Welt in Urfa und zu unseren ur
 date: 2026-03-27
 tags: ["Orte", "Religionen", "Historie", "Urfa", "Archäologie"]
 categories: ["history", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/a629df53e02dfb37
 ---
 # Ist Urfa das biblische Ur?
 ## Der erste Tempel der Menschheit

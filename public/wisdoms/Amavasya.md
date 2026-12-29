@@ -4,6 +4,7 @@ description: "Eine Reflexion über die hinduistische Neumondnacht und die transf
 date: 2026-07-15
 tags: ["Hinduismus", "Neumond", "Loslassen", "Stille", "Erneuerung"]
 categories: ["spirituality"]
+source: markus.wolff - https://gemini.google.com/app/b02217752af82828
 ---
 
 # Amavasya

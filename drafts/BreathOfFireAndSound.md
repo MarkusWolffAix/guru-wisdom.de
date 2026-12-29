@@ -3,6 +3,7 @@ description: "Wie derselbe Atem ein Feuer entfacht oder löscht, in Sprache und 
 date: 2026-10-24
 tags: ["Feuer", "AUM", "Klang", "Yoga", "Atem", "Stimme", "Phonetik"]
 categories: ["Spiritualität & Mystik", "Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/7e8aa9d559a82ee0
 ---
 
 # Der Atem zwischen Flamme und Stille

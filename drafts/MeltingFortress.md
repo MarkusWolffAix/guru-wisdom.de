@@ -3,6 +3,7 @@ description: "Eine Reflexion über Magdeburg, den Fall fester Mauern, die Kraft 
 date: 2026-08-27
 tags: ["Liebe", "Null", "Magdeburg", "Vakuum", "Otto von Guericke", "Hundertwasser"]
 categories: ["Geschichte & Mythen", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/02488b95c475d6ac
 ---
 
 # Magdeburg

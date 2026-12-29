@@ -3,6 +3,7 @@ description: "Ziegen, Weinberge und kleine Feuer im Winter: wie eine Landschaft 
 date: 2026-08-01
 tags: ["Feuer", "Elemente", "Biologie", "Waldbrand", "Mosaiklandschaft", "Beweidung"]
 categories: ["Wissenschaft & Natur"]
+source: mwolff77 - https://gemini.google.com/app/97ab8ddc1590519c
 ---
 
 # Das Mosaik der Natur

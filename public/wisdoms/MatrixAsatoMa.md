@@ -3,6 +3,7 @@ description: "Parallelen zwischen dem modernen Matrix-Konzept und dem alten vedi
 date: 2026-03-27
 tags: ["Mantra", "Hinduismus", "Psychologie", "Asato Ma", "Illusion", "Wahrheit"]
 categories: ["spirituality", "symbols"]
+source: markus.wolff - https://gemini.google.com/app/c015543646cbd4ea
 ---
 # Die Matrix und Asato Ma
 ## Der Weg von der Illusion zur Wahrheit

@@ -3,6 +3,7 @@ description: "Eine Reflexion über die Liebe als universeller Urgrund, die Erde 
 date: 2026-06-12
 tags: ["Liebe", "Gaia", "Schöpfung", "Abstraktion", "Fraktale"]
 categories: ["spirituality", "love"]
+source: mwolff77 - https://gemini.google.com/app/0087e93980ab9bd6
 ---
 
 # Ursprung des Seins

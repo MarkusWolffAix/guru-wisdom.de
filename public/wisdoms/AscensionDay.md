@@ -4,6 +4,7 @@ description: "Eine tiefgründige Betrachtung der Himmelfahrt als spiritueller Ü
 date: 2026-05-14
 tags: ["Traditionen", "Konzepte", "Spiritualität", "Metamorphose", "Ascension"]
 categories: ["spirituality", "history"]
+source: mwolff77 - https://gemini.google.com/app/ebe66c744c319ddd
 ---
 
 # Christi Himmelfahrt

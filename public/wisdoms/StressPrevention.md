@@ -3,6 +3,7 @@ description: "Ganzheitliche Techniken aus Yoga und Ayurveda, um Stress an der Wu
 date: 2026-03-27
 tags: ["Psychologie", "Achtsamkeit", "Heilung", "Stressprävention", "Ruhe", "Resilienz"]
 categories: ["healing", "science"]
+source: markus.wolff - https://gemini.google.com/app/8b7db56acb08dba7
 ---
 # Stressprävention
 ## Alte Weisheiten für die moderne Welt

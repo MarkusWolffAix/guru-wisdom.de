@@ -3,6 +3,7 @@ description: "Eine detaillierte Zusammenfassung der historischen Epochen, Besatz
 date: 2026-04-03
 tags: ["Antike", "Wissenschaft", "Bibliothek", "Ägypten", "Zeitstrahl"]
 categories: ["history", "science"]
+source: markus.wolff - https://gemini.google.com/app/abb0a3ea61b6bca4
 ---
 
 # Geschichtlicher Zeitstrahl

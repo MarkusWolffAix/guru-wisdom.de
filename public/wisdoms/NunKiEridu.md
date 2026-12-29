@@ -3,6 +3,7 @@ description: "Eine metaphysische und konzeptionelle Analyse der sumerischen Ur-A
 date: 2026-05-16
 tags: ["Antike", "Mesopotamien", "Schöpfung", "NUN.KI", "Herabkunft", "Enki"]
 categories: ["history", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/17a4793db70224b3
 ---
 
 # NUN.KI

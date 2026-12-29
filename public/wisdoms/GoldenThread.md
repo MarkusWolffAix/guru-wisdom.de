@@ -3,6 +3,7 @@ description: "Eine tiefgründige Reflexion über den Erhalt von handwerklichem u
 date: 2026-04-22
 tags: ["Erde", "Psychologie", "Automatisierung", "Handwerk", "Ursprungswissen"]
 categories: ["symbols", "science"]
+source: mwolff77 - https://gemini.google.com/app/92bc3f1798b4508b
 ---
 
 # Die goldenen Wurzeln

@@ -3,6 +3,7 @@ description: "Eine Betrachtung darüber, wie das Loslassen des Egos und das wahr
 date: 2026-11-02
 tags: ["Liebe", "Achtsamkeit", "Psychologie", "Ego", "Würde", "Distanz"]
 categories: ["love", "healing"]
+source: markus.wolff - https://gemini.google.com/app/e3ad720ef6b769f4
 ---
 
 # Der Fluss der Liebe

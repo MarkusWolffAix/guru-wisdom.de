@@ -3,6 +3,7 @@ description: "Was wir von der Physik der Erde lernen können: die intensiven Rei
 date: 2026-09-13
 tags: ["Elemente", "Yoga", "Achtsamkeit", "Biologie", "Kohlendioxid", "Photosynthese", "Pranayama"]
 categories: ["Wissenschaft & Natur", "Heilung & Achtsamkeit"]
+source: mwolff77 - https://gemini.google.com/app/30af7cdf1bff5406
 ---
 
 # Atmosphäre der Seele

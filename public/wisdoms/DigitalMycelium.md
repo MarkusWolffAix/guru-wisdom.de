@@ -3,6 +3,7 @@ description: "Eine Reflexion über die universelle Natur von Netzwerken, von Pil
 date: 2026-06-11
 tags: ["Biologie", "Schöpfung", "Netzwerkarchitektur", "Myzel", "Zustandslosigkeit"]
 categories: ["science", "symbols"]
+source: mwolff77 - https://gemini.google.com/app/5d398cf372bbdebf
 ---
 
 # Architektur von guru-wisdom.de 

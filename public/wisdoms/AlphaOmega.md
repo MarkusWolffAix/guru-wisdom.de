@@ -3,6 +3,7 @@ description: "Das Konzept des Unendlichen verstehen und wie Alpha und Omega unse
 date: 2026-03-27
 tags: ["Christentum", "Unendlichkeit", "Alpha", "Omega", "Kosmos", "Anfang und Ende"]
 categories: ["symbols", "spirituality"]
+source: markus.wolff - https://gemini.google.com/app/ccd07fda5ebff9aa
 ---
 # Alpha und Omega
 ## Der ewige Kreislauf von Anfang und Ende

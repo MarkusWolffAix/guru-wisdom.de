@@ -3,6 +3,7 @@ description: "Eine umfassende Erkenntnissammlung, die geologische Fakten mit der
 date: 2026-04-16
 tags: ["Erde", "Orte", "Mythen", "Uluru", "Tjukurpa", "Mala", "Traumzeit"]
 categories: ["science", "history"]
+source: markus.wolff - https://gemini.google.com/app/e282a0a3c1ed4f4b
 ---
 
 # Uluru Ayers Rock

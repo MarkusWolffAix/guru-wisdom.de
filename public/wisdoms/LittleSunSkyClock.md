@@ -3,6 +3,7 @@ description: "Eine poetische Kindergeschichte über die junge Sonne, die sich de
 date: 2026-11-26
 tags: ["Schöpfung", "Unendlichkeit", "Uranus", "Epsilon-Ring", "Kindergeschichte", "Schäfermonde"]
 categories: ["spirituality", "science"]
+source: markus.wolff - https://gemini.google.com/app/382b74f81f2cae32
 ---
 
 # Die kleine Sonne und ihre große Himmelsuhr

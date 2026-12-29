@@ -3,6 +3,7 @@ description: "Eine Reflexion darüber, wie unsere Emotionen als direkter Kompass
 date: 2026-08-25
 tags: ["Liebe", "Psychologie", "Getrenntheit", "Verbundenheit", "Widerstand"]
 categories: ["love", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/1845f29c18339057
 ---
 
 # Die Illusion der Getrenntheit

@@ -3,6 +3,7 @@ description: "Eine ganzheitliche Betrachtung darüber, wie das Morgenlicht und e
 date: 2026-08-07
 tags: ["Biologie", "Psychologie", "Sonnenaufgang", "Serotonin"]
 categories: ["healing", "spirituality"]
+source: mwolff77 - https://gemini.google.com/app/c8e7fe66f92a2985
 ---
 
 # Das Land des Lächelns

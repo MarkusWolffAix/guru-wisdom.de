@@ -3,6 +3,7 @@ description: "Eine Reflexion über den tiefen Unterschied zwischen der Identifik
 date: 2026-11-12
 tags: ["Liebe", "Achtsamkeit", "Problemidentifikation", "Wundversorgung"]
 categories: ["Heilung & Achtsamkeit", "Liebe & Verbundenheit"]
+source: markus.wolff - https://gemini.google.com/app/c04bfb1834473101
 ---
 
 # Von der Wunde zur Heilung

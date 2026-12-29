@@ -3,6 +3,7 @@ description: "Eine tiefgehende Analyse der energetischen Verschlüsse zur Lenkun
 date: 2026-05-02
 tags: ["Yoga", "Indien", "Meditation", "Bandhas", "Sushumna Nadi", "Prana", "Lyrics"]
 categories: ["spirituality", "healing"]
+source: mwolff77 - https://gemini.google.com/app/ad4a5bf7f2f435e4
 ---
 
 # Die Tore der Energie

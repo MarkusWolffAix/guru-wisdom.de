@@ -3,6 +3,7 @@ description: "Wie flämische Siedler und Handwerker mit innerem Feuer überschwe
 date: 2026-08-28
 tags: ["Elemente", "Feuer", "Yoga", "Flandern", "Wasserbau", "Tapas", "Fläming"]
 categories: ["Geschichte & Mythen", "Symbole & Muster"]
+source: mwolff77 - https://gemini.google.com/app/d0e427240915ebd5
 ---
 
 # Flandern
