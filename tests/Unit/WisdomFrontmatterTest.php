@@ -134,7 +134,7 @@ final class WisdomFrontmatterTest extends TestCase
             $this->assertSame('false', $data['audio'], "'audio' in {$label} may only be false (leave it out otherwise).");
         }
 
-        // Optional: the Gemini chat the wisdom comes from; English inherits it. "source: TODO" from the Gem must be filled in.
+        // Optional: the Gemini chat the wisdom comes from; English inherits it. Added later, so it may be missing.
         if (array_key_exists('source', $data)) {
             $this->assertIsString($data['source'], "'source' of {$label} must be a single line of text.");
             $this->assertMatchesRegularExpression(

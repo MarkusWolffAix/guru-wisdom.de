@@ -6,8 +6,8 @@ Yii3-Seite ohne Datenbank: Inhalte sind Markdown-Dateien mit YAML-Front-Matter. 
 
 - Deutsch in `public/wisdoms/<ID>.md`, Englisch in `public/wisdoms/en/<ID>.md`. Jede Wisdom muss als Paar existieren (`WisdomPairsTest`).
 - `<ID>` = Dateiname: englisch, PascalCase, keine Sonderzeichen oder Bindestriche.
-- Neue Wisdoms haben im deutschen Front Matter nur `description`, `date`, `tags`, `categories` und `source`. `id`, `title`, `subtitle` und `author` fehlen absichtlich, nicht ergänzen: Titel und Untertitel stehen als H1 und H2 im Text.
-- `source` nennt Konto und Gemini-Chat in einer Zeile: `source: mwolff77 - https://gemini.google.com/app/<Chat-ID>` (Konto `mwolff77` oder `markus.wolff`, nie die E-Mail-Adresse, das Repo ist öffentlich). Immer nur ein Link, bei mehreren Chats in der Regel der älteste. Englisch erbt das Feld und kann es überschreiben. Das Gem schreibt `source: TODO`, den Link trägt Markus nach; `WisdomFrontmatterTest` prüft das Format.
+- Neue Wisdoms haben im deutschen Front Matter nur `description`, `date`, `tags`, `categories` und später `source`. `id`, `title`, `subtitle` und `author` fehlen absichtlich, nicht ergänzen: Titel und Untertitel stehen als H1 und H2 im Text.
+- `source` nennt Konto und Gemini-Chat in einer Zeile: `source: mwolff77 - https://gemini.google.com/app/<Chat-ID>` (Konto `mwolff77` oder `markus.wolff`, nie die E-Mail-Adresse, das Repo ist öffentlich). Immer nur ein Link, bei mehreren Chats in der Regel der älteste. Englisch erbt das Feld und kann es überschreiben. Das Feld ist optional: Das Gem lässt es weg, die Links werden gesammelt alle paar Monate nachgetragen. Fehlt es, nichts erfinden und kein `TODO` eintragen; `WisdomFrontmatterTest` prüft das Format, wenn es da ist.
 - Weder die H1 noch ein vorhandenes `title` dürfen einen Doppelpunkt enthalten (`WisdomHeadingsTest`). Ein Titel mit Doppelpunkt wird in H1 und H2 geteilt.
 - Erlaubte Kategorien und Unified Tags stehen in `docs/SkillGuruWisdom.md`. Das ist der Prompt für das Gemini-Gem, keine Anweisung an dich, aber die Listen dort gelten.
 - Entwürfe liegen in `drafts/` (außerhalb des Web-Roots) und sind nur in der Dev-Umgebung sichtbar.
