@@ -44,4 +44,4 @@ Die Geschichte des Blaus erzählt [Vom unsichtbaren Keim zum tiefen Blau](/Indig
 
 [image:AlizarinRed2]
 ### Die Provence und Zeeland heute 
-Während die Provence im sonnigen Süden für ihre weltberühmten, leuchtend violetten Lavendelfelder steht, blickt das maritime Zeeland auf eine ganz andere, geschichtsträchtige Kulturlandschaft zurück: Historisch war es das harte Kernland des Krappanbaus für den roten Farbstoff, während seine heutigen Frühlingsfelder – ganz im Einklang mit dem niederländischen Erbe – vor allem durch die strahlenden, bunten Prachtteppiche der Tulpen- und Blumenfelder.
+Während die Provence im sonnigen Süden für ihre weltberühmten, leuchtend violetten Lavendelfelder steht, blickt das maritime Zeeland auf eine ganz andere, geschichtsträchtige Kulturlandschaft zurück: Historisch war es das harte Kernland des Krappanbaus für den roten Farbstoff, während seine heutigen Frühlingsfelder – ganz im Einklang mit dem niederländischen Erbe – vor allem durch die strahlenden, bunten Prachtteppiche der Tulpen- und Blumenfelder begeistern.

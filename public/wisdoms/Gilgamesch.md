@@ -8,22 +8,21 @@ source: markus.wolff - https://gemini.google.com/app/88e805a4937a03f8
 # Das Gilgamesch-Epos
 ## Die ewige Suche nach Unsterblichkeit
 
-In unserem Chat haben wir uns auf eine faszinierende Reise in die Antike begeben und die Ursprünge eines der ältesten literarischen Werke der Menschheit erkundet. Hier ist die strukturierte Übersicht unserer Themen.
+Das Gilgamesch-Epos führt uns weit zurück in die Antike, zu den Ursprüngen eines der ältesten literarischen Werke der Menschheit.
 
 ---
 
-## 1. Themenübersicht
+## 1. Worum es geht
 
-* **Das Gilgamesch-Epos:** Wir haben die Geschichte des Königs Gilgamesch von Uruk, seiner tiefen Freundschaft zu Enkidu und seiner verzweifelten Suche nach Unsterblichkeit beleuchtet.
-* **Mythologie im Vergleich:** Wir haben die erstaunlichen erzählerischen Parallelen und die theologischen Unterschiede zwischen der mesopotamischen Fluterzählung (Utnapischtim) und der biblischen Sintflut (Noah) analysiert.
-* **Datenverarbeitung & Kreativität:** Aus den Vergleichsdaten haben wir eine CSV-Datei erstellt. Außerdem haben wir thematisch passende Bilder mit historischen Texten (Uruk, Klimawandel in Nordafrika, Garten Eden) generiert und eine liebevolle, atmosphärische Musik dazu komponiert.
-* **Historische Einordnung:** Wir haben festgestellt, dass die rechnerischen biblischen Lebensdaten von Noah (ca. 2948–1998 v. Chr.) und die reale historische Epoche des Königs Gilgamesch (ca. 2700 v. Chr.) in die gleiche Zeitspanne fallen.
+* **Das Gilgamesch-Epos:** Es erzählt von König Gilgamesch von Uruk, seiner tiefen Freundschaft zu Enkidu und seiner verzweifelten Suche nach Unsterblichkeit.
+* **Mythologie im Vergleich:** Zwischen der mesopotamischen Fluterzählung (Utnapischtim) und der biblischen Sintflut (Noah) gibt es erstaunliche erzählerische Parallelen und deutliche theologische Unterschiede.
+* **Historische Einordnung:** Die rechnerischen biblischen Lebensdaten von Noah (ca. 2948–1998 v. Chr.) und die Epoche des Königs Gilgamesch (ca. 2700 v. Chr.) fallen in die gleiche Zeitspanne.
 
 ---
 
 ## 2. Vergleichstabelle: Utnapischtim vs. Noah
 
-Hier ist die detaillierte Gegenüberstellung der beiden Fluterzählungen:
+Die beiden Fluterzählungen im direkten Vergleich:
 
 | Erzählelement | Utnapischtim (Gilgamesch-Epos) | Noah (Bibel) |
 | :--- | :--- | :--- |

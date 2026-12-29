@@ -24,8 +24,6 @@ Obwohl ein Stein kein lebendiger Organismus ist, lässt sich der Gedanke an ein 
 
 ## 3. Erkenntnisse zur Sprache und Metaphorik
 * **Vermenschlichung hilft beim Verstehen:** Komplexe geologische Prozesse lassen sich anschaulich und humorvoll erklären, wenn man sie aus der Ich-Perspektive eines Steins erzählt (mit Tugenden wie "Geduld" und "Flexibilität").
-* **Worte prägen die Stimmung:** Die Wahl der richtigen Metaphern ist entscheidend für die Atmosphäre eines Textes. Der Begriff "Verkehrsunfall" weckte Assoziationen von Hektik und Zerstörung, was nicht zur majestätischen Entstehung eines Berges passt – ein "gewaltiges, jahrtausendelanges Zusammenstoßen in extremster Zeitlupe" ist hier wesentlich passender. 
-* **Tonalität:** Ebenso wirkte das Wort "kitzeln" zu verspielt für die Interaktion zwischen den Naturgewalten und einem uralten Stein; "sanft umspülen" fängt die geduldige und ruhige Natur des Steins viel besser ein.
 
 ---
 

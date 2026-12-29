@@ -8,6 +8,7 @@ source: markus.wolff - https://gemini.google.com/app/6337e491cd14b987
 # Faire Milch
 ## Bewusste Ernährung für Körper und Geist
 
+## 1. Milchmenge: vom Naturzustand zur Hochleistung
 Die Milchmenge pro Kuh wurde durch Zucht und Kraftfutter massiv gesteigert, was die Tiere an ihre körperlichen Grenzen treibt.
 * **Naturzustand:** Eine Mutterkuh produziert ca. **4–8 Liter** pro Tag nur für ihr Kalb.
 * **Vor 100 Jahren (um 1920):** Eine Durchschnittskuh gab ca. **7–10 Liter** pro Tag.

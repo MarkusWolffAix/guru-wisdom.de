@@ -7,7 +7,7 @@ categories: ["healing", "body-mind"]
 source: mwolff77 - https://gemini.google.com/app/b1591eb046869b33
 ---
 
-# der kühlende Atem - Sitali Pranayama 
+# Der kühlende Atem – Sitali Pranayama
 ## Für Erfrischung und geistige Klarheit
 
 Wenn die Sommersonne hoch am Himmel steht und die Welt in ein flirrendes Hitzemeer taucht, spüren wir das Feuer nicht nur auf unserer Haut. Auch unser Geist kann an solchen Tagen leicht überhitzen. Wir werden unruhig, vielleicht ein wenig gereizter, und die Gedanken fühlen sich schwer und träge an. Es ist die Zeit, in der wir uns im Außen nach Schatten und kühlem Wasser sehnen – und in der wir gerufen sind, auch im Innen eine Oase der Frische zu erschaffen.

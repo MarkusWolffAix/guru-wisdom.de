@@ -33,4 +33,6 @@ Der Kehlverschluss dient als Regulator zwischen dem Körper und dem Bewusstsein 
 ---
 
 ### Maha Bandha – Die Einheit der Drei
-Wenn alle drei Verschlüsse gleichzeitig gesetzt werden, entsteht das **Maha Bandha**, das „Große Siegel“. In diesem Zustand wird die Energie im gesamten Torso verdichtet und die spirituelle Kraft fokussiert. Es gilt als eine der wirkungsvollsten Techniken zur Harmonisierung des endokrinen Systems und zur Vorbereitung auf die Erweckung der Kundalini.
+Wenn alle drei Verschlüsse gleichzeitig gesetzt werden, entsteht das **Maha Bandha**, das „Große Siegel“. In diesem Zustand wird die Energie im gesamten Torso verdichtet und die spirituelle Kraft fokussiert. Es gilt in der Tradition als eine der wirkungsvollsten Techniken zur Harmonisierung des endokrinen Systems und zur Vorbereitung auf die Erweckung der Kundalini.
+
+> **Hinweis:** Die beschriebenen Wirkungen stammen aus der Yoga-Tradition und ersetzen keinen ärztlichen Rat. Verzichte auf das Atemanhalten und auf Uddiyana Bandha in der Schwangerschaft, bei Bluthochdruck, Herz-Kreislauf-Erkrankungen, grünem Star, Epilepsie, Leisten- oder Zwerchfellbruch, Magengeschwüren und nach Operationen am Bauch. Frage im Zweifel vorher ärztlich nach. Lerne Bandhas mit einer erfahrenen Lehrkraft, übe mit leerem Magen und höre bei Schwindel, Druck oder Schmerz sofort auf.

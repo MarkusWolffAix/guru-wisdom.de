@@ -23,7 +23,7 @@ Die **Liebe** selbst ist die einzige universelle, absolute Quelle von allem, was
 
 Weil das Ego Grenzen ziehen muss, um als Konzept existieren zu können, erzeugt es zwingend die **Illusion der Trennung** – die Vorstellung von einem isolierten "Ich" hier drinnen und einer davon getrennten Außenwelt dort draußen. Sobald jedoch das Atman, der stille Beobachter, diese Illusion durchschaut, kollabieren diese künstlichen Mauern. In diesem Moment vollkommener Verbundenheit wird **Empathie** zur natürlichen Kommunikationsform des Universums. Empathie ist die Sprache, über die das Göttliche direkt zu uns und durch uns spricht. Es ist der Moment, in dem das Universum sich selbst in den Augen eines anderen erkennt.
 
-Historisch spiegelt sich dies im höchsten vedischen Prinzip *Sat-Chit-Ananda* (Sein, reines Bewusstsein, bedingungslose Liebe) wider, aber auch in der mystischen Philosophie eines Martin Buber, für den sich das Göttliche im emphatischen "Dazwischen" einer echten Ich-Du-Beziehung offenbart. Ebenso lehrt der Buddhismus *Karuna* (aktives Mitgefühl) als natürliche Ausdrucksform des erwachten Geistes.
+Historisch spiegelt sich dies im höchsten vedischen Prinzip *Sat-Chit-Ananda* (Sein, reines Bewusstsein, bedingungslose Liebe) wider, aber auch in der mystischen Philosophie eines Martin Buber, für den sich das Göttliche im empathischen "Dazwischen" einer echten Ich-Du-Beziehung offenbart. Ebenso lehrt der Buddhismus *Karuna* (aktives Mitgefühl) als natürliche Ausdrucksform des erwachten Geistes.
 
 ### Die Symmetrie von Verstand und Herz
 

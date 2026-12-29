@@ -19,8 +19,8 @@ Wissenschaft und Logik sind nicht unsere Feinde; sie sind ein neutraler Schutzsc
 
 ---
 
-## Unsere drei Anwendungsbeispiele
-Wir haben erprobt, wie sich kalte Fakten durch einen Perspektivwechsel in herzerwärmende Geschichten verwandeln lassen:
+## Drei Beispiele
+So lassen sich kalte Fakten durch einen Perspektivwechsel in herzerwärmende Geschichten verwandeln:
 
 ### 1. In der Natur (Mykorrhiza-Netzwerke)
 * **Die Fakten:** Ein biochemischer Nährstoffaustausch und chemische Warnsignale zwischen Bäumen und Pilzen.

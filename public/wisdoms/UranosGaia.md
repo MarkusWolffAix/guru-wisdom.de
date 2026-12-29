@@ -10,7 +10,7 @@ source: mwolff77 - https://gemini.google.com/app/83787f4062e0776b
 
 ## Die Saga von Uranos, Gaia und Kronos
 
-Die Geschichte der griechischen Götter beginnt mit einer dramatischen Erzählung über Schöpfung, Unterdrückung und blutige Generationenkonflikte. Hier ist die ungekürzte Zusammenfassung der Ereignisse von den Ursprüngen des Kosmos bis zum Aufstieg der olympischen Götter.
+Die Geschichte der griechischen Götter beginnt mit einer dramatischen Erzählung über Schöpfung, Unterdrückung und blutige Generationenkonflikte. Sie reicht von den Ursprüngen des Kosmos bis zum Aufstieg der olympischen Götter.
 
 ### 1. Der Anfang: Aus dem Chaos
 Am Anfang existierte lediglich das **Chaos**, ein gähnender Abgrund. Aus diesem entstand **Gaia**, die personifizierte Erde und Ur-Mutter. Sie brachte aus sich selbst heraus **Uranos**, den sternenbesäten Himmel, hervor, damit er sie schützend umschließe und den Göttern als ewiger Sitz diene.

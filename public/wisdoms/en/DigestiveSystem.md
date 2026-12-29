@@ -54,4 +54,29 @@ An estimated 38 trillion microorganisms (bacteria, fungi, viruses, archaea) live
 * **Dietary influence on diversity:** The composition of bacteria is highly malleable. A Western diet high in fat and sugar, as well as highly processed foods, causes important bacterial strains to die off and severely restricts the diversity of the microbiome. A fiber-rich plant-based diet, on the other hand, acts as "fertilizer" (prebiotics) and promotes a resilient microbiome.
 
 **Control of emotions, motivation and psyche (The gut-brain axis)**
-The gut and brain exchange millions of signals every second. The main information highway for this is the **vagus nerve** (the 10th cranial nerve), which runs directly from the brainstem to the abdomen. Interestingly, 80 to 90 percent of the vagus nerve's nerve fibers run through the gut.
+The gut and brain exchange millions of signals every second. The main information highway for this is the **vagus nerve** (the 10th cranial nerve), which runs directly from the brainstem to the abdomen. Interestingly, 80 to 90 percent of the vagus nerve's fibers carry signals from the abdomen to the brain, and only the smaller part runs in the opposite direction. The belly reports to the head far more than the head commands the belly.
+
+* **Messenger substances:** Around 90 percent of the body's serotonin is produced in the gut. This serotonin does not reach the brain directly, but it controls bowel movement and has an effect via the vagus nerve.
+* **Stress and gut feeling:** Tension changes bowel movement and blood flow, and an irritated gut can in turn weigh on our mood. How strongly individual bacteria influence feelings and motivation in humans is still being researched.
+
+---
+
+### 4. Agni: The digestive fire in Ayurveda
+
+Long before modern physiology, Ayurveda described digestion as a fire. **Agni** stands for the power that transforms food and, in a figurative sense, for the processing of impressions and feelings. This is a traditional image and not a medical finding, but it helps us to observe our own digestion attentively.
+
+Tradition knows four states of the fire:
+* **Sama Agni (balanced):** Hunger comes regularly and food is well tolerated.
+* **Vishama Agni (changeable):** Appetite and digestion fluctuate; it is associated with Vata.
+* **Tikshna Agni (sharp):** Strong hunger and fast, heated digestion; it is associated with Pitta.
+* **Manda Agni (sluggish):** Little hunger and heaviness after eating; it is associated with Kapha.
+
+When something remains undigested, Ayurveda speaks of **Ama**, the unprocessed. According to this teaching, simple habits nourish the fire:
+* eat in peace and chew thoroughly
+* eat at regular times, with the main meal at midday
+* prefer warm, freshly cooked food
+* eat again only when you are truly hungry
+
+Here the two perspectives meet: physiology, too, knows that chewing, calm and the anticipation of food set digestion in motion. Those who tend their fire mindfully listen to their own belly.
+
+> **Note:** This text is for information only and does not replace medical advice. Please see a doctor about persistent symptoms, blood in the stool or unintended weight loss.

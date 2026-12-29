@@ -8,6 +8,8 @@ tags: ["Ayurveda", "Biology", "Cure", "Vata", "Pitta", "Doshas"]
 
 This comprehensive dossier brings together all the insights for harmonizing your mixed dosha. Because you combine the speed of Vata (air/ether) with the intensity of Pitta (fire/water), your focus is on grounding without heaviness and cooling without coldness.
 
+> **Note:** The effects and amounts described come from the Ayurvedic tradition, are not consistently backed by science and do not replace medical advice. Before taking medicinal plants or powders (for example neem, triphala, shatavari, turmeric, aloe vera or algae), talk to a doctor or pharmacist, especially during pregnancy and breastfeeding, with pre-existing conditions, for children and if you take medication.
+
 ---
 
 # The Doshas

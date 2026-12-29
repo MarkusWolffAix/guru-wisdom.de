@@ -9,7 +9,7 @@ source: mwolff77 - https://gemini.google.com/app/09f94e22a1c7bf35
 # Rur und Our
 ## Der Weg des Wassers vom Hohen Venn in die Nordsee
 
-Die geografischen und kreativen Reise durch die Flusssysteme der Dreiländerregion:
+Eine Reise durch die Flusssysteme der Dreiländerregion:
 
 **1. Das Rur-Maas-System (Richtung Westen)**
 * **Rur:** Entspringt im Hohen Venn in Belgien und fließt in die Niederlande, wo sie bei Roermond in die **Maas** mündet.
@@ -18,7 +18,7 @@ Die geografischen und kreativen Reise durch die Flusssysteme der Dreiländerregi
 * **Göhl:** Ein Nebenfluss, der nahe Aachen-Lichtenbusch entspringt und bei Maastricht direkt in die Maas fließt.
 
 **2. Das Our-Rhein-System (Richtung Osten/Süden)**
-* **Our:** Entspringt ebenfalls im Hohen Venn. Wir haben geklärt, dass sie in Deutschland früher oft **"Ur"** geschrieben wurde, heute aber offiziell "Our" heißt. Sie bildet einen langen Grenzfluss und mündet bei Wallendorf in die Sauer.
+* **Our:** Entspringt ebenfalls im Hohen Venn. In Deutschland wurde sie früher oft **"Ur"** geschrieben, heute heißt sie offiziell "Our". Sie bildet einen langen Grenzfluss und mündet bei Wallendorf in die Sauer.
 * **Sauer:** Entspringt in den belgischen Ardennen und fließt weiter bis nach Wasserbillig, wo sie in die **Mosel** mündet.
 * Die **Mosel**  entspringt am Gebirgspass Col de Bussang in der Gemeinde Bussang. Sie fließt nach Koblenz und mündet dort ins **Rhein**-System. 
 

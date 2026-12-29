@@ -7,7 +7,7 @@ tags: ["Ancient times", "Deities", "Myths", "Uranus", "Gaia", "Kronos", "Titans"
 
 ## The Saga of Uranus, Gaia and Cronus
 
-The story of the Greek gods begins with a dramatic tale of creation, oppression, and bloody generational conflicts. Here is the unabridged summary of events from the origins of the cosmos to the rise of the Olympian gods.
+The story of the Greek gods begins with a dramatic tale of creation, oppression, and bloody generational conflicts. It spans from the origins of the cosmos to the rise of the Olympian gods.
 
 ### 1. The Beginning: Out of Chaos
 In the beginning, there was only **chaos** , a yawning abyss. From this arose **Gaia** , the personified Earth and primordial mother. She brought forth from within herself **Uranus** , the star-strewn sky, so that it might protectively embrace her and serve as the eternal seat of the gods.

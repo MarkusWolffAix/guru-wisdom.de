@@ -6,7 +6,7 @@ tags: ["Mathematics", "Fractals", "Infinity", "Mandelbrot quantity", "Julia Meng
 # The Apple Man
 ## An endless journey through mathematics, art, and spirituality
 
-This document summarizes the fascination of fractals – especially the Mandelbrot set – on a visual, mathematical and philosophical level.
+Fractals, above all the Mandelbrot set, fascinate us on a visual, mathematical and philosophical level.
 
 ## 1. The visual and auditory dimension
 Fractals radiate immense emotional and aesthetic power.

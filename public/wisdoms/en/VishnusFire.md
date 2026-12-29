@@ -10,7 +10,7 @@ tags: ["Vishnu", "Fire", "Hinduism", "Protection", "Conservation"]
 
 How does one rest when one has to keep the entire universe in balance? After eons of preserving the world, Vishnu felt a tremendous, urgent pull in his four shoulders. He no longer wanted to constantly protect the world; he simply wanted *to experience* it. No incense, no loud mantras, no cosmic battles. He needed a place of complete silence. 
 
-So he chose the Basque Country, which in his time, 800,000 years ago, was simply the cold Spanish plateau in the north. But now, as the oldest language in Europe, the third oldest language in the world, began to exist 150,000 years ago, he wandered, concealing his divine form and seeking solitude, far from the eternal cosmic toil.
+So he chose the Basque Country, which 800,000 years ago was simply the cold Spanish plateau in the north. But now that one of the oldest languages in Europe lived there, he wandered to it, concealing his divine form and seeking solitude, far from the eternal cosmic toil.
 
 ## Scene 2: The Water of Time (The Ur)
 

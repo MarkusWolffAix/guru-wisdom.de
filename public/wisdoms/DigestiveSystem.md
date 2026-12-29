@@ -56,4 +56,29 @@ Im menschlichen Dickdarm leben schätzungsweise 38 Billionen Mikroorganismen (Ba
 * **Ernährungseinfluss auf die Diversität:** Die Zusammensetzung der Bakterien ist stark formbar. Eine westliche, fett- und zuckerreiche Ernährung sowie hochverarbeitete Lebensmittel lassen wichtige Bakterienstämme absterben und schränken die Vielfalt (Diversität) des Mikrobioms massiv ein. Eine ballaststoffreiche Pflanzenkost hingegen dient als "Dünger" (Präbiotika) und fördert ein widerstandsfähiges Mikrobiom.
 
 **Steuerung von Emotionen, Motivation und Psyche (Die Darm-Hirn-Achse)**
-Der Darm und das Gehirn tauschen jede Sekunde Millionen von Signalen aus. Die Hauptdatenautobahn hierfür ist der **Vagusnerv** (der 10. Hirnnerv), der vom Stammhirn direkt bis in den Bauchraum verläuft. Interessanterweise verlaufen 80 bis 90 Prozent der Nervenfasern des Vagusnervs
+Der Darm und das Gehirn tauschen jede Sekunde Millionen von Signalen aus. Die Hauptdatenautobahn hierfür ist der **Vagusnerv** (der 10. Hirnnerv), der vom Stammhirn direkt bis in den Bauchraum verläuft. Interessanterweise leiten 80 bis 90 Prozent der Nervenfasern des Vagusnervs ihre Signale vom Bauchraum zum Gehirn und nur der kleinere Teil in die Gegenrichtung. Der Bauch berichtet dem Kopf also weit mehr, als der Kopf dem Bauch befiehlt.
+
+* **Botenstoffe:** Rund 90 Prozent des körpereigenen Serotonins entstehen im Darm. Dieses Serotonin gelangt nicht direkt ins Gehirn, steuert aber die Darmbewegung und wirkt über den Vagusnerv mit.
+* **Stress und Bauchgefühl:** Anspannung verändert Darmbewegung und Durchblutung, und ein gereizter Darm kann umgekehrt die Stimmung belasten. Wie stark einzelne Bakterien Gefühle und Motivation beim Menschen beeinflussen, wird noch erforscht.
+
+---
+
+### 4. Agni: Das Verdauungsfeuer im Ayurveda
+
+Lange vor der modernen Physiologie beschrieb der Ayurveda die Verdauung als Feuer. **Agni** steht für die Kraft, die Nahrung verwandelt, und im übertragenen Sinn auch für das Verarbeiten von Eindrücken und Gefühlen. Das ist ein traditionelles Bild und kein medizinischer Befund, doch es hilft, die eigene Verdauung aufmerksam wahrzunehmen.
+
+Die Überlieferung kennt vier Zustände des Feuers:
+* **Sama Agni (ausgeglichen):** Hunger kommt regelmäßig, das Essen wird gut vertragen.
+* **Vishama Agni (wechselhaft):** Appetit und Verdauung schwanken; es wird dem Vata zugeordnet.
+* **Tikshna Agni (scharf):** Starker Hunger und schnelles, hitziges Verdauen; es wird dem Pitta zugeordnet.
+* **Manda Agni (träge):** Wenig Hunger und Schwere nach dem Essen; es wird dem Kapha zugeordnet.
+
+Bleibt etwas unverdaut, spricht der Ayurveda von **Ama**, dem Unverarbeiteten. Genährt wird das Feuer nach dieser Lehre durch einfache Gewohnheiten:
+* in Ruhe essen und gründlich kauen
+* zu regelmäßigen Zeiten essen, die Hauptmahlzeit am Mittag
+* warme, frisch gekochte Speisen bevorzugen
+* erst wieder essen, wenn echter Hunger da ist
+
+Hier berühren sich beide Sichtweisen: Auch die Physiologie weiß, dass Kauen, Ruhe und die Vorfreude auf das Essen die Verdauung einleiten. Wer sein Feuer achtsam hütet, hört auf den eigenen Bauch.
+
+> **Hinweis:** Dieser Text dient der Information und ersetzt keinen ärztlichen Rat. Bei anhaltenden Beschwerden, Blut im Stuhl oder ungewolltem Gewichtsverlust bitte ärztlich abklären lassen.

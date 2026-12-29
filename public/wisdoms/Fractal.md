@@ -8,7 +8,7 @@ source: markus.wolff - https://gemini.google.com/app/14ed7574d1830674
 # Fraktale Welten
 ## Das Große im Kleinen erkennen
 
-Dieses Dokument fasst die Erkenntnisse aus unserer Betrachtung von Fraktalen auf visueller, musikalischer und philosophischer Ebene zusammen.
+Fraktale lassen sich auf visueller, musikalischer und philosophischer Ebene betrachten.
 
 ## 1. Die visuelle Dimension (Das Fraktal-Bild)
 * **Motiv:** Ein kosmischer, fraktaler Tunnel mit leuchtenden, sphärischen Elementen.

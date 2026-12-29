@@ -10,6 +10,8 @@ source: markus.wolff - https://gemini.google.com/app/80d7448d64edd8cf
 
 Dieses umfassende Dossier bündelt alle Erkenntnisse zur Harmonisierung deines Mischtyps. Da du die Schnelligkeit von Vata (Luft/Äther) mit der Intensität von Pitta (Feuer/Wasser) verbindest, liegt dein Fokus auf Erdung ohne Schwere und Kühlung ohne Kälte.
 
+> **Hinweis:** Die beschriebenen Wirkungen und Mengen stammen aus der ayurvedischen Tradition, sind wissenschaftlich nicht durchgehend belegt und ersetzen keinen ärztlichen Rat. Sprich vor der Einnahme von Heilpflanzen und Pulvern (zum Beispiel Neem, Triphala, Shatavari, Kurkuma, Aloe Vera oder Algen) mit einer Ärztin, einem Arzt oder in der Apotheke, besonders in der Schwangerschaft und Stillzeit, bei Vorerkrankungen, bei Kindern und wenn du Medikamente nimmst.
+
 ---
 
 # Die Doshas

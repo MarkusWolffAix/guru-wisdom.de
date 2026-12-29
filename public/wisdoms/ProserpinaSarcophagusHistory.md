@@ -9,9 +9,9 @@ source: mwolff77 - https://gemini.google.com/app/31c6a68ff893d99b
 # Proserpina-Sarkophag
 ## Mythos, christliche Umdeutung und Karl der Große
 
-### Ungekürzte Zusammenfassung: Der Proserpina-Sarkophag
+### Ein Sarkophag, drei Blickwinkel
 
-Dieser Text beleuchtet den im Aachener Domschatz befindlichen römischen Proserpina-Sarkophag (3. Jahrhundert n. Chr.) aus drei Hauptperspektiven: dem antiken Ursprungsmythos, seiner christlich-biblischen Umdeutung und seiner historischen Wiederverwendung als Grabmal für Karl den Großen.
+Der römische Proserpina-Sarkophag im Aachener Domschatz (3. Jahrhundert n. Chr.) erzählt drei Geschichten: den antiken Ursprungsmythos, seine christlich-biblische Umdeutung und die spätere Wiederverwendung als Grabmal für Karl den Großen.
 
 #### 1. Der antike Mythos: Der Raub der Proserpina
 Das zentrale Motiv des Reliefs ist der römische Erklärungsmythos für die Jahreszeiten und den Zyklus des Lebens:

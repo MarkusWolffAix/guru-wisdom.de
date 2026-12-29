@@ -22,9 +22,6 @@ Although a stone is not a living organism, the idea of an inherent divine elemen
 
 ## 3. Insights into language and metaphor
 * **Humanizing things helps with understanding:** Complex geological processes can be explained vividly and humorously when they are told from the first-person perspective of a stone (with virtues such as "patience" and "flexibility").
-* **Words shape mood:** The choice of the right metaphors is crucial for the atmosphere of a text. The term "traffic accident" evokes associations of hectic activity and destruction, which doesn't fit the majestic formation of a mountain – a "colossal, millennia-long collision in extreme slow motion" is much more appropriate here. 
-* **Tonality:** Similarly, the word "tickle" seemed too playful for the interaction between the forces of nature and an ancient stone; "gently washes over" captures the patient and calm nature of the stone much better.
-
 ---
 
 # The complete storybook

@@ -21,4 +21,4 @@ Diese schützende, warme Atmosphäre ist es auch, die das Sakralchakra (Svadhist
 
 Wir spüren instinktiv, welche Lichtfrequenz unserem inneren Zustand die Erlaubnis gibt, sich zu entfalten. Das bewusste Gestalten unserer Räume mit den passenden Lichtqualitäten ist somit nicht nur eine Frage der Ästhetik, sondern eine tiefgreifende Praxis der inneren Achtsamkeit und Heilung.
 
-*Der Tag beginnt mit unserem Verstand und endet damit die Erlebnisse des Tages mit unserem Herzen in Liebe zu bringen um friedlich zu schlafen.* 
+*Der Tag beginnt mit unserem Verstand und endet damit, die Erlebnisse des Tages mit unserem Herzen in Liebe zu bringen, um friedlich zu schlafen.* 

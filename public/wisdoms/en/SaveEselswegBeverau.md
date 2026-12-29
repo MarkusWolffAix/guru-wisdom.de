@@ -6,10 +6,10 @@ tags: ["Aachen", "Elements", "Mindfulness", "Beverau", "Donkey Trail", "Urban cl
 # The breath of the city
 ## Why the protection of the Beverau and the Donkey Trail goes beyond climate.
 
-There are places in a city that one hardly notices as spectacular in everyday life, yet which, like silent organs, keep the entire organism alive. In Aachen's southeast, where the dense development of the neighborhoods gradually gives way to wide meadows, old streams, and shady forest edges, lies such a place: the Beverau with its donkey path. Those who walk this path not only leave the noise of the streets behind but enter a space for breathing freely, for encounters, and for a vibrant connection with the earth. But this very unassuming treasure is at the heart of a fundamental debate that extends far beyond mere urban planning. More Informations you can find out at [Eselweg-Retten.de](https://eselsweg-retten.de/). 
+There are places in a city that one hardly notices as spectacular in everyday life, yet which, like silent organs, keep the entire organism alive. In Aachen's southeast, where the dense development of the neighborhoods gradually gives way to wide meadows, old streams, and shady forest edges, lies such a place: the Beverau with its donkey path. Those who walk this path not only leave the noise of the streets behind but enter a space for breathing freely, for encounters, and for a vibrant connection with the earth. But this very unassuming treasure is at the heart of a fundamental debate that extends far beyond mere urban planning. You can find more information at [Eselsweg-Retten.de](https://eselsweg-retten.de/). 
 
 
-### The invisible life insurance of the boiler
+### The invisible life insurance of the basin
 
 Aachen lies nestled in a valley basin – a geographical feature that gives the city its sheltered character, but also makes it vulnerable on hot summer nights. When the sun has heated the asphalt and stones of the city center for hours, the basin needs a cooling counterbalance to prevent overheating. The open meadows of the Beverau act like a natural air conditioner on these nights. Here, the air cools, sinks, and flows like a gentle, invisible river through the Beverbach valley into the Frankenberger Quarter, the eastern quarter, and into the heart of the city.
 

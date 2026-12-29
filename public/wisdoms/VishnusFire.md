@@ -12,11 +12,11 @@ source: markus.wolff - https://gemini.google.com/app/8232a1517ca994ec
 
 Wie ruht man sich aus, wenn man das ganze Universum im Gleichgewicht halten muss? Nach Äonen der Welterhaltung spürte Vishnu ein gewaltiges, drängendes Ziehen in seinen vier Schultern. Er wollte die Welt nicht mehr ständig beschützen, er wollte sie einfach mal *erleben*. Kein Weihrauch, keine lauten Mantras, keine kosmischen Schlachten. Er brauchte einen Ort der völligen Stille. 
 
-So wählte er das Baskenland, zu seiner Zeit vor 800000 Jahren noch einfach die kalte spanische Hochebene im Norden. Doch nun als die älteste Sprache Europas, die dritt älteste Sprache Weltweit anfing zu leben vor 150000 Jahren, wanderte er  und verbarg seine göttliche Gestalt und suchte die Abgeschiedenheit, fernab der ewigen kosmischen Mühe.
+So wählte er das Baskenland, das vor 800.000 Jahren noch einfach die kalte spanische Hochebene im Norden war. Doch nun, da dort eine der ältesten Sprachen Europas lebte, wanderte er dorthin, verbarg seine göttliche Gestalt und suchte die Abgeschiedenheit, fernab der ewigen kosmischen Mühe.
 
 ## Szene 2: Das Wasser der Zeit (Das Ur)
 
-Als die Sonne sich rotgold senkte, erreichte er das heuteige Biosphärenreservat Urdaibai. Er setzte sich an das sandige Ufer und blickte auf das ruhige Element vor ihm. Die Einheimischen nannten es **Ur**.
+Als die Sonne sich rotgold senkte, erreichte er das heutige Biosphärenreservat Urdaibai. Er setzte sich an das sandige Ufer und blickte auf das ruhige Element vor ihm. Die Einheimischen nannten es **Ur**.
 
 Vishnu, der Meister aller Klänge und Sprachen, lächelte sanft. *Ur*. Gesprochen genau wie das deutsche Wort für die tickende *Uhr*. Wie treffend die Schöpfung doch war! Die Zeit, die im Kosmos stets rücksichtslos und treibend voranschritt, floss hier als sanftes Wasser dahin. Hier stand die *Uhr* still, und er konnte in das pure, fließende *Ur* eintauchen. Ein Moment vollkommener Entspannung.
 
@@ -24,8 +24,8 @@ Vishnu, der Meister aller Klänge und Sprachen, lächelte sanft. *Ur*. Gesproche
 
 Doch mit der Dunkelheit kam die Kälte. Der feuchte Wind des Atlantiks kroch unerbittlich an Vishnus Haut empor. Er hätte mühelos mit den Fingern schnippen und ein magisches, himmlisches Inferno beschwören können. Doch wahre Erholung bedeutete, die Welt wie ein Sterblicher zu erfahren.
 
-Aufeinmal konnte er sich an die Zeit vor 800000 Jahren erinnern, wor er schoneinmal hier war. 
-Damals wanderte er Richtung Süden zur Schwarzen Höhle, Cueva Negra del Estrecho del Río Quípar in der Nähe von Caravaca de la Cruz in der Provinz Murcia. Als er dort ankam sammelte er Treibholz, kniete sich in den Sand und begann, zwei Stöcke aneinander zu reiben. Es war unglaublich mühsam. Seine Hände glühten, sein Atem ging schwer. Er rieb und presste, doch der feuchte Wind wehrte sich gegen die aufkeimende Hitze. Die Elemente rangen miteinander.
+Auf einmal konnte er sich an die Zeit vor 800.000 Jahren erinnern, als er schon einmal hier war. 
+Damals wanderte er Richtung Süden zur Schwarzen Höhle, Cueva Negra del Estrecho del Río Quípar, in der Nähe von Caravaca de la Cruz in der Provinz Murcia. Als er dort ankam, sammelte er Treibholz, kniete sich in den Sand und begann, zwei Stöcke aneinander zu reiben. Es war unglaublich mühsam. Seine Hände glühten, sein Atem ging schwer. Er rieb und presste, doch der feuchte Wind wehrte sich gegen die aufkeimende Hitze. Die Elemente rangen miteinander.
 
 ## Szene 4: Die Verdichtung der Kraft und der Durchbruch 💥
 

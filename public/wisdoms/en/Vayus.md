@@ -12,6 +12,8 @@ Our existence is a ceaseless dance of receiving, digesting, letting go, growing,
 
 To find healing, we must learn to feel these winds, recognize their disturbances, and meet them with loving, targeted practices.
 
+> **Note:** Linking symptoms to the Vayus comes from yoga and Ayurveda and is not a medical diagnosis. This text does not replace medical or therapeutic advice. Chest tightness, shortness of breath or persistent palpitations need prompt medical help; in an emergency, call your local emergency number. Panic attacks, thyroid problems and ongoing symptoms also belong in professional hands.
+
 ### Prana Vayu: The Breath of Receiving
 
 Prana Vayu moves in the chest, heart, and head area from the outside in and downwards. It is the fundamental energy of intake – of breath, food, sensory impressions, feelings, and new ideas for life. 

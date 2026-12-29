@@ -6,7 +6,7 @@ tags: ["Mathematics", "Fractals", "Infinity", "Recursion", "Self-similarity"]
 # Fractal worlds
 ## Recognizing the great in the small
 
-This document summarizes the findings from our study of fractals on a visual, musical, and philosophical level.
+Fractals can be explored on a visual, musical, and philosophical level.
 
 ## 1. The visual dimension (The fractal image)
 * **Motif:** A cosmic, fractal tunnel with luminous, spherical elements.

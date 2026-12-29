@@ -6,7 +6,7 @@ tags: ["Earth", "Biology", "Topsoil", "Desertification", "Agroforestry"]
 
 # Soil care and regeneration
 
-Here are the most important findings and methods, divided into the care of the home garden and the large-scale greening of desert landscapes.
+Healthy soil begins in your own garden and extends to the large-scale greening of desert landscapes.
 
 ## Part 1: Maintaining and improving topsoil in the garden
 Topsoil is the most valuable layer in the garden. The following measures are crucial to keeping it healthy and fertile:

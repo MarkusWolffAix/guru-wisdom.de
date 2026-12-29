@@ -29,7 +29,7 @@ In der vedischen Tradition finden diese archetypischen Kräfte ihren Ausdruck im
 
 Jedes menschliche Leben drängt laut Jung auf Ganzheit. Diesen lebenslangen Entwicklungsprozess nannte er Individuation. Das Ziel ist es, alle Anteile der Psyche zu integrieren: den verdrängten *Schatten* (die dunklen, ungeliebten Teile unseres Selbst) ebenso wie *Anima* und *Animus* (die inneren weiblichen und männlichen Qualitäten). Am Ende dieses Weges steht nicht mehr das kleine, greifende Ego im Zentrum, sondern "Das Selbst" – der wahre, unteilbare Kern unseres Wesens.
 
-Dieses psychologische Erwachen resoniert tief mit dem Herzen der Upanishaden: *Tat Tvam Asi* ("Das bist du"). Es ist die Erkenntnis der Einheit von *Atman* (der individuellen Seele) und *Brahman* (der Weltenseele). Die Befreiung (Moksha) der Veden und die Individuation Jungs beschreiben ultimately dieselbe Heimkehr des Menschen zu seiner eigenen, grenzenlosen Natur.
+Dieses psychologische Erwachen resoniert tief mit dem Herzen der Upanishaden: *Tat Tvam Asi* ("Das bist du"). Es ist die Erkenntnis der Einheit von *Atman* (der individuellen Seele) und *Brahman* (der Weltenseele). Die Befreiung (Moksha) der Veden und die Individuation Jungs beschreiben letztlich dieselbe Heimkehr des Menschen zu seiner eigenen, grenzenlosen Natur.
 
 Trotz seiner Faszination für den Osten betonte Jung stets, dass der westliche Geist seinen eigenen Weg finden müsse, etwa durch die Traumdeutung und die bewusste Integration des Schattens, anstatt fremde Praktiken lediglich zu kopieren. Er lehrte uns, dass Spiritualität und Psychologie keine Gegensätze sind, sondern zwei Sprachen, die dasselbe Mysterium beschreiben: das unendliche Potenzial der menschlichen Seele.
 

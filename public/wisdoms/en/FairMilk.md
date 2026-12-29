@@ -6,10 +6,11 @@ tags: ["Biology", "Earth", "Sattva", "Milk", "Sustainability", "Pasture farming"
 # Fair Milk
 ## Conscious nutrition for body and mind
 
+## 1. Milk yield: from the natural state to high performance
 The milk yield per cow has been massively increased through breeding and concentrated feed, pushing the animals to their physical limits.
 * **Natural state:** A mother cow produces approximately **4–8 liters** per day solely for her calf.
 * **100 years ago (around 1920):** An average cow gave approximately **7–10 liters** per day.
-* **Today (high performance):** The average milk consumption in Germany is around **30 liters** per day. Top cows reach over **60 liters** , and the world record is around **127.6 liters** .
+* **Today (high performance):** The average milk yield in Germany is around **30 liters** per cow per day. Top cows reach over **60 liters** , and the world record is around **127.6 liters** .
 * **The ideal healthy approach:** A yield of **15–25 liters** allows the cow to grow old healthily and meet its energy needs from grass and hay.
 
 ## 2. Geographical roots: Holstein & Friesland

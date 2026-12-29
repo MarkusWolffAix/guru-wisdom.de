@@ -15,6 +15,8 @@ Unser Dasein ist ein unaufhörlicher Tanz aus Empfangen, Verdauen, Loslassen, Wa
 
 Um Heilung zu finden, müssen wir lernen, diese Winde zu spüren, ihre Störungen zu erkennen und ihnen mit liebevollen, gezielten Praktiken zu begegnen.
 
+> **Hinweis:** Die Zuordnung von Beschwerden zu den Vayus stammt aus Yoga und Ayurveda und ist keine medizinische Diagnose. Der Text ersetzt keinen ärztlichen oder therapeutischen Rat. Enge in der Brust, Atemnot oder anhaltendes Herzrasen sind ein Fall für schnelle ärztliche Hilfe, im Notfall über die 112. Auch Panikattacken, Schilddrüsenprobleme und andauernde Beschwerden gehören in fachliche Hände.
+
 ### Prana Vayu: Der Atem des Empfangens
 
 Prana Vayu bewegt sich im Brustraum, im Herzen und im Kopfbereich von außen nach innen und abwärts. Es ist die fundamentale Energie der Aufnahme – von Atemluft, Nahrung, Sinneseindrücken, Gefühlen und neuen Lebensideen. 

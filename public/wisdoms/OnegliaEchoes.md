@@ -19,8 +19,6 @@ Ein prägendes Element des Platzes ist das große Wandgemälde, eine Kopie der a
 ### Der Weg hindurch: Johannes der Täufer und Paolo Nutini
 Dem statischen Echo des Wandgemäldes steht die dynamische, asketische Figur des Johannes gegenüber. Als Vorläufer weist er uns den Weg aus der Verhaftung in der Vergangenheit. Seine Symbole – die Wüste der radikalen Stille, das reinigende Wasser der Taufe und der von sich weg weisende Zeigefinger der Demut – lenken den Blick auf einen bedingungslosen Neuanfang. Er ruft uns auf, die alte Karte zu verlassen.
 
-Diese spirituelle Bewegung findet in Paolo Nutinis Song „Through the Echoes“ eine bemerkenswerte moderne Entsprechung. Nutinis raue, fast prophetische Stimme erinnert an den Ruf in der Wüste. Es geht nicht darum, die Vergangenheit zu leugnen, sondern das historische Fundament anzuerkennen und bewusst *hindurchzugehen* („Through the Echoes“), um am Ende das Wasser der inneren Klärung zu erreichen.
-
 Diese spirituelle Bewegung findet ihre moderne Entsprechung in Paolo Nutinis Song „Through the Echoes“. Die raue, fast prophetische Stimme Nutinis erinnert an den Ruf in der Wüste. Das Lied thematisiert das bewusste Hindurchschreiten durch die Echos der Vergangenheit – den Schmerz, die Erinnerungen und die alten Versionen unserer selbst. Es geht nicht darum, die Echos zu leugnen, sondern durch sie hindurchzugehen („Through the Echoes“), um zu dem stillen Punkt der Erneuerung zu gelangen.
 
 [spotify:track:78NogwkqVC4GBQMxOwOQrC]

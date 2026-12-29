@@ -8,7 +8,7 @@ source: markus.wolff - https://gemini.google.com/app/14ed7574d1830674
 # Das Apfelmännchen
 ## Eine unendliche Reise durch Mathematik, Kunst und Spiritualität
 
-Dieses Dokument fasst die Faszination von Fraktalen – insbesondere der Mandelbrot-Menge – auf visueller, mathematischer und philosophischer Ebene zusammen.
+Fraktale, allen voran die Mandelbrot-Menge, faszinieren auf visueller, mathematischer und philosophischer Ebene.
 
 ## 1. Die visuelle und auditive Dimension
 Fraktale strahlen eine immense emotionale und ästhetische Kraft aus.

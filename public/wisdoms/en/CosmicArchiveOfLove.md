@@ -4,7 +4,7 @@ description: "An essayistic exploration of the shape of the universe, in which t
 tags: ["Love", "Creation", "infinity", "speed of light", "stellar moments", "Cosmic geometry"]
 ---
 
-# The Archive as Light
+# The Archive of Light
 ## The Cosmic Geometry of Love
 
 When we gaze at the night sky, the architecture of the cosmos reveals itself to us in fascinating, universal forms. The sphere reigns supreme as the perfect expression of stillness and balance—shaped by gravity, which pulls everything toward a center of equilibrium. When movement enters the picture, new, dynamic geometries unfold: the spiral as a universal symbol of becoming, the ellipse as the eternal dance of celestial bodies between attraction and momentum, and finally, the cosmic web, which, on the largest scale, is reminiscent of natural, earthly connections like root systems and bridges the apparent void.

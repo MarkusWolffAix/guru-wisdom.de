@@ -9,7 +9,7 @@ source: markus.wolff - https://gemini.google.com/app/5aa5e102e923b4d5
 
 # Bodenpflege und Regeneration
 
-Hier sind die wichtigsten Erkenntnisse und Methoden, aufgeteilt in die Pflege des heimischen Gartens und die großflächige Begrünung von Wüstenlandschaften.
+Gesunder Boden beginnt im eigenen Garten und reicht bis zur großflächigen Begrünung von Wüstenlandschaften.
 
 ## Teil 1: Mutterboden im Garten pflegen und aufwerten
 Der Mutterboden ist die wertvollste Schicht im Garten. Um ihn gesund und fruchtbar zu halten, sind folgende Maßnahmen entscheidend:

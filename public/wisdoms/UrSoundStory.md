@@ -8,7 +8,7 @@ source: markus.wolff - https://gemini.google.com/app/bf966a73e54d2a2e
 # Die Geschichte des Urklangs
 ## Wie das Universum das Singen lernte
 
-### Kapitel 1: Das Licht und der Begin
+### Kapitel 1: Das Licht und der Beginn
 Am Anfang war nichts als die weite Ewigkeit, das große **Sanskrit-Wort „uru“** (die kosmische Weite). Aus dieser Weite entsprang der **„Urgrund“ (Deutsch)** – der absolute Ursprung, der Atem Gottes, der das Nichts durchbrach. 
 Und der erste Funke, der in diese Welt getragen wurde, war das **hebräische „Or“** (das göttliche Licht, das Feuer). Dieses Feuer wärmte die Dunkelheit und bereitete den Boden für alles, was kommen sollte.
 

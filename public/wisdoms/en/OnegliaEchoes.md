@@ -16,8 +16,6 @@ A defining element of the square is the large mural, a copy of the old veduta by
 ### The way through: John the Baptist and Paolo Nutini
 The static echo of the mural contrasts with the dynamic, ascetic figure of John. As a forerunner, he shows us the way out of our entanglement in the past. His symbols—the desert of radical silence, the purifying water of baptism, and the pointing finger of humility—direct our gaze toward an unconditional new beginning. He calls upon us to abandon the old map.
 
-This spiritual movement finds a remarkable modern parallel in Paolo Nutini's song "Through the Echoes." Nutini's raw, almost prophetic voice evokes a cry in the desert. It's not about denying the past, but about acknowledging the historical foundation and consciously *walking through it* ("Through the Echoes") in order to ultimately reach the waters of inner purification.
-
 This spiritual movement finds its modern counterpart in Paolo Nutini's song "Through the Echoes." Nutini's raw, almost prophetic voice evokes a cry in the desert. The song explores the conscious journey through the echoes of the past—the pain, the memories, and the old versions of ourselves. It's not about denying the echoes, but about passing through them ("Through the Echoes") to reach the still point of renewal.
 
 [spotify:track:78NogwkqVC4GBQMxOwOQrC]

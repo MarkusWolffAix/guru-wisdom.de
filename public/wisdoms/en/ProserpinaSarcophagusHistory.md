@@ -6,9 +6,9 @@ tags: ["Aachen", "Ancient times", "History", "Proserpina", "Sarcophagus", "Spoli
 # Proserpina sarcophagus
 ## Myth, Christian reinterpretation, and Charlemagne
 
-### Unabridged summary: The Proserpina sarcophagus
+### One sarcophagus, three perspectives
 
-This text examines the Roman Proserpina sarcophagus (3rd century AD) located in the Aachen Cathedral treasury from three main perspectives: the ancient origin myth, its Christian-biblical reinterpretation, and its historical reuse as a tomb for Charlemagne.
+The Roman Proserpina sarcophagus in the Aachen Cathedral Treasury (3rd century AD) tells three stories: the ancient origin myth, its Christian-biblical reinterpretation, and its later reuse as a tomb for Charlemagne.
 
 #### 1. The ancient myth: The Rape of Proserpina
 The central motif of the relief is the Roman explanatory myth for the seasons and the cycle of life:

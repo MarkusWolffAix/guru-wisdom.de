@@ -7,7 +7,7 @@ categories: ["love", "spirituality"]
 source: mwolff77 - https://gemini.google.com/app/57e481676c8a24a2
 ---
 
-# Das Archiv als Lichts
+# Das Archiv des Lichts
 ## Die kosmische Geometrie der Liebe
 
 Wenn wir in den Nachthimmel blicken, offenbart sich uns die Architektur des Kosmos in faszinierenden, universellen Formen. Die Kugel herrscht als vollkommener Ausdruck der Ruhe und Balance – geformt durch die Schwerkraft, die alles zu einem ausgleichenden Zentrum zieht. Kommt Bewegung ins Spiel, entfalten sich neue, dynamische Geometrien: Die Spirale als universelles Symbol des Werdens, die Ellipse als ewiger Tanz der Himmelskörper zwischen Anziehung und Schwung, und schließlich das kosmische Netz, das auf größter Skala an natürliche, irdische Verbindungen wie Wurzelgeflechte erinnert und die scheinbare Leere überbrückt. 
@@ -20,4 +20,4 @@ In diesem Verständnis lassen sich historische Ereignisse, tiefe Erkenntnisse un
 
 Kosmisch gesehen erscheint es als eine tief sinnhafte Ordnung, dass das Licht in Form von Sonnen im Universum strahlt. Diese Sonnen sind wie gewaltige, leuchtende Archive, bewusst im Kosmos platziert, um wichtige Geschichten der Liebe zu erzählen und ihr beim Wachsen zu helfen. Die Sonne selbst wird so zur Manifestation des Göttlichen. Überall dort, wo ein Sonnenstrahl die Erde berührt, wird eine alte, göttliche Geschichte wach und spürbar. 
 
-Doch dieses Archiv des Lichts ist nicht starr oder vollendet. Neben den uralten, wärmenden Überlieferungen gibt es noch unzählige Geschichten, die das Göttliche noch nicht erzählt hat. Das Göttliche ist  lebendig und erfährt sich selbst immer wieder neu. Es liebt es, neue Geschichten zu erleben. So sind wir, die wir im Licht der alten Sonnen wandeln, keine passiven Beobachter, sondern eingeladen, an diesem offenen Buch der Schöpfung mitzuschreiben und die noch ungeschriebenen, neuen Geschichten der Liebe ins Sein zu rufen.
+Doch dieses Archiv des Lichts ist nicht starr oder vollendet. Neben den uralten, wärmenden Überlieferungen gibt es noch unzählige Geschichten, die das Göttliche noch nicht erzählt hat. Das Göttliche ist lebendig und erfährt sich selbst immer wieder neu. Es liebt es, neue Geschichten zu erleben. So sind wir, die wir im Licht der alten Sonnen wandeln, keine passiven Beobachter, sondern eingeladen, an diesem offenen Buch der Schöpfung mitzuschreiben und die noch ungeschriebenen, neuen Geschichten der Liebe ins Sein zu rufen.
