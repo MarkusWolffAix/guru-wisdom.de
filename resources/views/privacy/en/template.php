@@ -61,14 +61,14 @@ $this->setTitle('Privacy Policy');
     <p>To learn which content is read, every wisdom contains an invisible image that is loaded from our own server when the page is opened. No cookies are set, no JavaScript is run, no information is stored on or read from your device, and no data is passed on to third parties. From the log files we create statistics (requested page, time, country, browser type). The IP address is shortened beforehand, so the statistics contain no personal data. The legal basis is Art. 6 (1) (f) GDPR (legitimate interest in designing our offer according to demand). You can object to this processing at any time under Art. 21 GDPR, for example by e-mail to the address given above.</p>
 
     <h3>Cookies</h3>
-    <p>Our website does not set any cookies.</p>
+    <p>Our website does not set any cookies. If you load external media, their providers may set cookies (see <a href="#externe-medien">section 4</a>).</p>
 </section>
 
 <section>
     <h2 id="externe-medien">4. Plugins and external services</h2>
 
     <p>We integrate external media on our website. To ensure the protection of your data, we use a <strong>two-click solution</strong>. This means: By default, no personal data is transmitted to third-party providers.</p>
-    <p>Only when you actively click on the respective button of a medium (e.g., "Load video" or "Load content"), do you consent to a connection being established to the servers of the provider. In doing so, your IP address (acc. to Art. 4 No. 1 GDPR) in particular is transmitted to the respective provider. The legal basis for this processing is your express consent in accordance with <strong>Art. 6 (1) (a) GDPR</strong>.</p>
+    <p>Only when you actively click on the respective button of a medium (e.g., "Load video" or "Load content"), do you consent to a connection being established to the servers of the provider. In doing so, your IP address (acc. to Art. 4 No. 1 GDPR) in particular is transmitted to the respective provider. The provider may also set cookies or store and read information on your device. Your consent covers this as well (Section 25 (1) TDDDG, the German law on privacy in digital services). You can delete or block cookies at any time in your browser settings. The legal basis for this processing is your express consent in accordance with <strong>Art. 6 (1) (a) GDPR</strong>.</p>
 
     <h3>YouTube (with extended privacy protection)</h3>
     <p>The operator is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. By activating the video via the two-click solution, a connection to the YouTube servers is established and the YouTube server is informed which of our pages you have visited. You can find more information about the handling of user data in YouTube's privacy policy at: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.</p>

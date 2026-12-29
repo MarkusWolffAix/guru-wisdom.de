@@ -60,14 +60,14 @@ $this->setTitle('Datenschutzerklärung');
     <p>Um zu erfahren, welche Inhalte gelesen werden, enthält jede Weisheit ein unsichtbares Bild, das beim Aufruf von unserem eigenen Server geladen wird. Dabei werden keine Cookies gesetzt, kein JavaScript ausgeführt, keine Informationen auf Ihrem Gerät gespeichert oder ausgelesen und keine Daten an Dritte weitergegeben. Aus den Log-Dateien erstellen wir Statistiken (aufgerufene Seite, Uhrzeit, Land, Browsertyp). Die IP-Adresse wird dafür vorher gekürzt, sodass die Statistiken keinen Personenbezug haben. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer bedarfsgerechten Gestaltung unseres Angebots). Sie können der Verarbeitung nach Art. 21 DSGVO jederzeit widersprechen, zum Beispiel per E-Mail an die oben genannte Adresse.</p>
 
     <h3>Cookies</h3>
-    <p>Unsere Website setzt keine Cookies.</p>
+    <p>Unsere Website setzt keine Cookies. Wenn Sie externe Medien laden, können deren Anbieter Cookies setzen (siehe <a href="#externe-medien">Abschnitt 4</a>).</p>
 </section>
 
 <section>
     <h2 id="externe-medien">4. Plugins und externe Dienste</h2>    
 
     <p>Wir binden auf unserer Website externe Medien ein. Um den Schutz Ihrer Daten zu gewährleisten, verwenden wir eine <strong>Zwei-Klick-Lösung</strong>. Das bedeutet: Standardmäßig werden keine personenbezogenen Daten an Drittanbieter übertragen.</p>
-    <p>Erst wenn Sie aktiv auf den jeweiligen Button eines Mediums (z. B. „Video laden“ oder „Inhalt laden“) klicken, willigen Sie ein, dass eine Verbindung zu den Servern des Anbieters hergestellt wird. Hierbei wird insbesondere Ihre IP-Adresse (gem. Art. 4 Nr. 1 DSGVO) an den jeweiligen Anbieter übermittelt. Die Rechtsgrundlage für diese Verarbeitung ist Ihre ausdrückliche Einwilligung gemäß <strong>Art. 6 Abs. 1 lit. a DSGVO</strong>.</p>
+    <p>Erst wenn Sie aktiv auf den jeweiligen Button eines Mediums (z. B. „Video laden“ oder „Inhalt laden“) klicken, willigen Sie ein, dass eine Verbindung zu den Servern des Anbieters hergestellt wird. Hierbei wird insbesondere Ihre IP-Adresse (gem. Art. 4 Nr. 1 DSGVO) an den jeweiligen Anbieter übermittelt. Der Anbieter kann dabei auch Cookies setzen oder Informationen auf Ihrem Gerät speichern und auslesen. Ihre Einwilligung umfasst auch dies (§ 25 Abs. 1 TDDDG). Cookies können Sie jederzeit in den Einstellungen Ihres Browsers löschen oder blockieren. Die Rechtsgrundlage für diese Verarbeitung ist Ihre ausdrückliche Einwilligung gemäß <strong>Art. 6 Abs. 1 lit. a DSGVO</strong>.</p>
 
     <h3>YouTube (mit erweitertem Datenschutz)</h3>
     <p>Betreiber ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Durch die Aktivierung des Videos mittels der Zwei-Klick-Lösung wird eine Verbindung zu den Servern von YouTube hergestellt und dem YouTube-Server mitgeteilt, welche unserer Seiten Sie besucht haben. Weitere Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschutzerklärung von YouTube unter: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.</p>
