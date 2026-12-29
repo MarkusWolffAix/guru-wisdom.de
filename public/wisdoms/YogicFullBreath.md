@@ -29,4 +29,4 @@ In der Physiologie verstehen wir unter der *Vitalkapazität* die größtmöglich
 Auf einer tieferen Ebene ist die Vitalkapazität der messbare Ausdruck unserer inneren Bereitschaft, das Leben in seiner ganzen Fülle aufzunehmen und Altes restlos loszulassen. Jeder vollständige Atemzug massiert sanft die Organe und reichert das System mit frischem Sauerstoff und *Prana* an.
 
 ### Harmonie im Hier und Jetzt
-Indem wir diese Atemwelle bewusst lenken, zentrieren wir unseren Geist im gegenwärtigen Moment. Der Parasympathikus übernimmt die Führung, Stresshormone verebben, und eine tiefe innere Ruhe breitet sich aus. Solange wir atmen, sind wir weich, geborgen und im Fluss des Lebens getragen.
+Indem wir diese Atemwelle bewusst lenken, zentrieren wir unseren Geist im gegenwärtigen Moment. Anspannung kann nachlassen, und eine tiefe innere Ruhe kann sich ausbreiten. Solange wir atmen, sind wir weich, geborgen und im Fluss des Lebens getragen.

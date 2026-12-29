@@ -1,5 +1,5 @@
 ---
-description: "Elf kraftvolle Sätze, die helfen, den Tag bewusst abzuschließen, das Nervensystem zu beruhigen und den Geist auf Erholung auszurichten."
+description: "Elf kraftvolle Sätze, die helfen können, den Tag bewusst abzuschließen, zur Ruhe zu kommen und den Geist auf Erholung auszurichten."
 date: 2026-04-19
 tags: ["Achtsamkeit", "Heilung", "Psychologie", "Abendrituale", "Schlaf", "Loslassen"]
 categories: ["healing", "spirituality"]
@@ -9,7 +9,7 @@ source: mwolff77 - https://gemini.google.com/app/bf030926e76ef091
 # Abendliche Affirmationen
 ## Für einen friedlichen Schlaf
 
-Diese Sätze helfen dabei, den Tag bewusst abzuschließen, das Nervensystem zu beruhigen und den Geist auf Erholung und Fülle auszurichten.
+Diese Sätze können dabei helfen, den Tag bewusst abzuschließen, zur Ruhe zu kommen und den Geist auf Erholung und Fülle auszurichten.
 
 ### 1. Der Fokus auf Fülle
 
@@ -33,25 +33,25 @@ Dein Unterbewusstsein unterscheidet nicht zwischen dem, was real ist, und dem, w
 
 „Ich vergebe mir und anderen für alles, was heute nicht perfekt gelaufen ist.“
 
-Wer Groll, Frustration und Selbstkritik vor dem Einschlafen bewusst ablegt, senkt die Ausschüttung von Stresshormonen und erlaubt dem Geist, ohne emotionalen Ballast in tiefere Schlafphasen abzutauchen.
+Wer Groll, Frustration und Selbstkritik vor dem Einschlafen bewusst ablegt, kann innerlich ruhiger werden und erlaubt dem Geist, ohne emotionalen Ballast in den Schlaf zu finden.
 
 ### 5. Urvertrauen stärken
 
 „Ich vertraue dem Fluss des Lebens und weiß, dass ich in diesem Moment sicher und geborgen bin.“
 
-Ein bewusst herbeigeführtes Gefühl von Sicherheit signalisiert dem autonomen Nervensystem, dass es vom wachsamen Modus in den parasympathischen Ruhezustand wechseln darf.
+Ein bewusst herbeigeführtes Gefühl von Sicherheit kann dabei helfen, die Wachsamkeit des Tages abzulegen und zur Ruhe zu kommen.
 
 ### 6. Körperliche Wertschätzung
 
 „Mein Körper hat heute sein Bestes gegeben, und ich erlaube ihm nun, sich vollständig zu entspannen und zu heilen.“
 
-Die bewusste Wertschätzung des eigenen Körpers lenkt die Aufmerksamkeit weg vom ständigen Grübeln hin zur physischen Präsenz und löst unbewusste Muskelanspannungen.
+Die bewusste Wertschätzung des eigenen Körpers lenkt die Aufmerksamkeit weg vom ständigen Grübeln hin zur physischen Präsenz und kann dazu einladen, unbewusste Anspannung loszulassen.
 
 ### 7. Der mentale Schlussstrich
 
 „Ich schließe diesen Tag in Frieden ab; alles, was heute wichtig war, ist getan.“
 
-Dies verhindert den Zeigarnik-Effekt – die Tendenz des Gehirns, sich an unerledigte Aufgaben zu klammern. Es ist das klare Signal an den Verstand, dass seine Schicht für heute beendet ist.
+Dies kann dem Zeigarnik-Effekt entgegenwirken – der Tendenz des Gehirns, sich an unerledigte Aufgaben zu klammern. Es ist das klare Signal an den Verstand, dass seine Schicht für heute beendet ist.
 
 ### 8. Bedingungsloser Selbstwert
 
@@ -69,12 +69,12 @@ Diese bewusste Grenzziehung schützt die eigene mentale Energie und schafft eine
 
 „Alles, was heute passiert ist, darf so sein, wie es war. Ich leiste keinen Widerstand mehr gegen das Vergangene.“
 
-Beendet den mentalen Kampf und den Versuch, den Tag rückwirkend im Kopf umzuschreiben. Das spart kognitive Kraft und beschleunigt das Einschlafen.
+Beendet den mentalen Kampf und den Versuch, den Tag rückwirkend im Kopf umzuschreiben. Das kann den Kopf entlasten und das Einschlafen erleichtern.
 
-### 11. Physiologische Entspannung
+### 11. Körperliche Entspannung
 
 „Mit jedem Ausatmen sinke ich tiefer in die Ruhe und übergebe mein Gewicht an die Unterlage.“
 
-Die Konzentration auf das körperliche Loslassen und ein verlängertes Ausatmen stimulieren den Vagusnerv, verlangsamen den Herzschlag und fördern das Einschlafen auf körperlicher Ebene.
+Die Konzentration auf das körperliche Loslassen und ein verlängertes Ausatmen können beruhigend wirken und den Übergang in den Schlaf erleichtern.
 
 **Tipp für die Praxis:** Wähle jeden Abend intuitiv 1 bis 3 Affirmationen aus, die am besten zu dem passen, was du an diesem Tag erlebt hast oder loslassen möchtest.

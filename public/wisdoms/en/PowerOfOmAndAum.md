@@ -27,11 +27,11 @@ These phonetic observations can be directly applied to the spiritual AUM:
 
 ---
 
-### 3. Biology: Why mantras bring peace and switch off the intellect
-The effect of sounds like AUM or OM (or a deep sigh) is not esoteric, but pure biology:
+### 3. Biology: Why mantras can bring peace and give the intellect a break
+The effect of sounds like AUM or OM (or a deep sigh) can also be viewed from a physical perspective:
 
-* **The intellect takes a break:** Because sounds without grammar convey no intellectual message, the language and analysis center in the brain doesn't need to work. The constant thinking and evaluating (the "monkey mind") comes to rest.
-* **The vagus nerve and peace:** The long, resonant exhalation forces us into deep abdominal breathing. Together with the vibration in the larynx, this stimulates the vagus nerve (the body's rest nerve). Pulse and blood pressure measurably decrease.
+* **The intellect takes a break:** Because sounds without grammar convey no intellectual message, there is little for the mind to interpret. The constant thinking and evaluating (the "monkey mind") can come to rest.
+* **The vagus nerve and peace:** The long, resonant exhalation invites deep abdominal breathing. Together with the vibration in the larynx, it is often associated with the vagus nerve (the body's rest nerve). Many people find this calming.
 * **Awareness through focus:** Since the mind doesn't have to analyze anything, full attention shifts to the pure physical sensation of the sound in the present moment.
 
 ---

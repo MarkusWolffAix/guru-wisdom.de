@@ -7,6 +7,8 @@ tags: ["Biology", "Psychology", "Cure", "Self-healing", "Fractals", "Cellular me
 
 ## How the self grows through abstraction
 
+> **Note:** This text is for information only and does not replace medical advice. If you have any health concerns, please consult a doctor.
+
 ### 1. The fundamental principle and the chain of abstraction
 The self (creation/the universe) has a deep drive to learn from its own history and to continuously evolve ("to become better"). In order to understand and heal its own frictions, problems, or pain (the "storm"), the self must abstract itself. This abstraction occurs in stages:
 * **Love:** The formless, primordial state of complete acceptance, harmony, and unity. It transcends all else and is the space in which everything exists.
@@ -32,7 +34,7 @@ In order to learn from problems, the self goes through a clear cycle in which th
 3. **Integration (Clearing Up):** Once the lesson has been learned and the problem understood in an abstract way, the focus shifts again. The individual pieces are cleared away – everything is put back in its place, back into harmony and love.
 
 ### 4. The loving untangling (The Prism)
-Major problems or traumas are overwhelming in their entirety. Instead of militarily dividing them ( *divide and conquer* ), the self applies the principle of patient unraveling. As if through a **prism of perception,** the problem is split into its individual components (colors). One carefully attends to each individual thread, illuminates and understands it, in order to then integrate it back into the luminous whole.
+Major problems are often overwhelming in their entirety. Instead of militarily dividing them ( *divide and conquer* ), the self applies the principle of patient unraveling. As if through a **prism of perception,** the problem is split into its individual components (colors). One carefully attends to each individual thread, illuminates and understands it, in order to then integrate it back into the luminous whole.
 
 ---
 
@@ -41,7 +43,7 @@ The self uses the same core principle for healing in both the macrocosm (nature)
 
 | Phenomenon in the macrocosm (Earth) | Phenomenon in the microcosm (human) | The universal core idea of self-healing |
 | :--- | :--- | :--- |
-| **Forest fires & volcanism:** The old burns away, volcanoes bring deep earth to the surface. This creates extremely fertile ash for new growth. | **Fever & Anger:** The body raises its temperature against pathogens; the psyche uses anger/burnout to stop toxic conditions. | **The cleansing catharsis:** Controlled breakdown of old/toxic substances to create fertile ground and space for something completely new. |
+| **Forest fires & volcanism:** The old burns away, volcanoes bring deep earth to the surface. This creates extremely fertile ash for new growth. | **Fever & Anger:** The body raises its temperature against pathogens; anger can show that something is wrong. | **The cleansing catharsis:** Controlled breakdown of old/toxic substances to create fertile ground and space for something completely new. |
 | **Ecological succession:** After clear-cutting, robust lichens/mosses (pioneers) appear first, followed much later by large trees. | **Wound healing & scar formation:** First the blood clots, then a hard scab forms as protection before soft tissue grows back. | **Gradual regeneration:** Healing takes time and temporary, rough protective structures until the delicate final state can mature. |
 | **Mycelial networks:** When damage occurs in the forest, fungi redirect nutrients from healthy to diseased trees. | **Neuroplasticity:** In cases of brain injury, remaining neurons form new synapses to circumvent the damage. | **Adaptive rerouting:** If a path is blocked, the system flexibly shifts energy and creates new connections to maintain the whole. |
 | **Winter & Tides:** Sap retreats to the roots; ebb and flow wash away stagnation. | **Sleep & Rhythm:** Daily unconsciousness for cellular repair and abstraction in dreams. | **Rhythmic retreat (dormancy):** True healing requires cycles of absolute rest in which the focus is completely turned inward. |

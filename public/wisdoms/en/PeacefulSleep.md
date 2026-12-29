@@ -1,12 +1,12 @@
 ---
-description: "Eleven powerful phrases to help you consciously end the day, calm your nervous system, and focus your mind on recovery."
+description: "Eleven powerful phrases that can help you consciously end the day, find calm, and focus your mind on recovery."
 tags: ["Mindfulness", "Cure", "Psychology", "Evening rituals", "Sleep", "Release"]
 ---
 
 # Evening affirmations
 ## For a peaceful sleep
 
-These phrases help to consciously end the day, calm the nervous system, and focus the mind on rest and abundance.
+These phrases can help to consciously end the day, find calm, and focus the mind on rest and abundance.
 
 ### 1. The focus on abundance
 
@@ -30,25 +30,25 @@ Your subconscious mind does not distinguish between what is real and what is spo
 
 "I forgive myself and others for everything that didn't go perfectly today."
 
-Those who consciously let go of resentment, frustration, and self-criticism before falling asleep lower the release of stress hormones and allow the mind to dive into deeper sleep phases without emotional baggage.
+Those who consciously let go of resentment, frustration, and self-criticism before falling asleep can become calmer within and allow the mind to drift into sleep without emotional baggage.
 
 ### 5. Strengthen basic trust
 
 "I trust the flow of life and know that I am safe and secure in this moment."
 
-A consciously induced feeling of safety signals to the autonomic nervous system that it may switch from alert mode to the parasympathetic resting state.
+A consciously induced feeling of safety can help you set aside the alertness of the day and find calm.
 
 ### 6. Physical Appreciation
 
 "My body has done its best today, and I now allow it to fully relax and heal."
 
-Consciously appreciating one's own body directs attention away from constant brooding and towards physical presence, releasing unconscious muscle tension.
+Consciously appreciating one's own body directs attention away from constant brooding and towards physical presence, and can invite you to let go of unconscious tension.
 
 ### 7. The mental closure
 
 "I end this day in peace; everything that was important today has been done."
 
-This prevents the Zeigarnik effect – the brain's tendency to cling to unfinished tasks. It sends a clear signal to the mind that its shift is over for the day.
+This can counteract the Zeigarnik effect – the brain's tendency to cling to unfinished tasks. It sends a clear signal to the mind that its shift is over for the day.
 
 ### 8. Unconditional self-worth
 
@@ -66,12 +66,12 @@ This conscious boundary-setting protects one's own mental energy and creates an 
 
 "Everything that happened today is allowed to be as it was. I no longer resist the past."
 
-End the mental struggle and the attempt to rewrite the day in your mind. This saves cognitive energy and speeds up falling asleep.
+End the mental struggle and the attempt to rewrite the day in your mind. This can ease the mind and make it easier to fall asleep.
 
-### 11. Physiological relaxation
+### 11. Physical relaxation
 
 "With each exhale, I sink deeper into tranquility and transfer my weight to the surface beneath me."
 
-Focusing on physical relaxation and prolonged exhalation stimulates the vagus nerve, slows the heartbeat and promotes falling asleep on a physical level.
+Focusing on physical relaxation and prolonged exhalation can be calming and ease the transition into sleep.
 
 **Practical tip:** Every evening, intuitively choose 1 to 3 affirmations that best match what you experienced that day or what you want to let go of.

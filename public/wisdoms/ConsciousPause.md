@@ -18,16 +18,16 @@ Dieses Handout bietet konkrete Werkzeuge aus der Yogapraxis und der auditiven Ge
 Ein starker intellektueller Fokus führt oft zu einer unmerklichen Kompression des Atems. Die folgenden Techniken holen den Geist aus der gedanklichen Zukunft zurück in die physische Gegenwart.
 
 *   **Der 3-Stufen-Atem (Zur inneren Weitung):**
-    Langes Sitzen am Schreibtisch führt oft dazu, dass der Brustraum unmerklich gestaucht wird. Lenke die Einatmung ganz bewusst in drei Phasen: erst tief in den Bauch, dann in die seitlichen Rippenbögen und zuletzt bis unter die Schlüsselbeine. Lasse die Luft beim Ausatmen in umgekehrter Reihenfolge weich entweichen. Diese Technik signalisiert dem Körper sofort Sicherheit und weitet den komprimierten Raum von innen heraus.
+    Langes Sitzen am Schreibtisch führt oft dazu, dass der Brustraum unmerklich gestaucht wird. Lenke die Einatmung ganz bewusst in drei Phasen: erst tief in den Bauch, dann in die seitlichen Rippenbögen und zuletzt bis unter die Schlüsselbeine. Lasse die Luft beim Ausatmen in umgekehrter Reihenfolge weich entweichen. Diese Technik kann beruhigen und den komprimierten Raum von innen heraus weiten.
 *   **Der subtile Ujjayi-Atem (Gegen mentale Unruhe):**
     Wenn in einer Pause der Drang aufsteigt, sofort die nächste Aufgabe zu suchen, verenge sanft die Stimmritze. Das dadurch entstehende, feine Rauschen in der Kehle (hörbar oft nur für dich selbst) gibt dem analytischen Verstand ein klares, physisches Objekt zur Beobachtung. Drei bis fünf Ujjayi-Atemzüge reichen oft aus, um den ständigen Lösungsdrang zu unterbrechen.
 
 ### Teil 2: Asana – Physischer Raumgewinn am Stuhl
 
-Die typische Schreibtischhaltung zieht die Schultern nach vorne und flacht die Atmung ab. Diese Mikrobewegungen dekomprimieren die Struktur, ohne dass der Arbeitsplatz verlassen werden muss.
+Die typische Schreibtischhaltung zieht die Schultern nach vorne und flacht die Atmung ab. Diese Mikrobewegungen können wieder Weite schaffen, ohne dass der Arbeitsplatz verlassen werden muss.
 
 *   **Sitzende Flankendehnung (Parsva Urdhva Hastasana):**
-    Rutsche an die vordere Kante des Bürostuhls. Beide Sitzbeinhöcker sind geerdet, die Füße stehen fest auf dem Boden. Hebe mit der Einatmung beide Arme weit nach oben und greife mit der rechten Hand das linke Handgelenk. Neige dich ausatmend sanft nach rechts und atme gezielt in die geöffnete linke Flanke. Dies dekomprimiert die Wirbelsäule und gibt dem Zwerchfell seinen Bewegungsspielraum zurück.
+    Rutsche an die vordere Kante des Bürostuhls. Beide Sitzbeinhöcker sind geerdet, die Füße stehen fest auf dem Boden. Hebe mit der Einatmung beide Arme weit nach oben und greife mit der rechten Hand das linke Handgelenk. Neige dich ausatmend sanft nach rechts und atme gezielt in die geöffnete linke Flanke. Dies kann den Oberkörper spürbar strecken und dem Atem wieder mehr Raum geben.
 *   **Brustraum-Öffnung:**
     Greife mit beiden Händen hinter deinem Rücken die Lehne des Stuhls (oder verschränke die Finger ineinander). Rolle die Schulterblätter aktiv nach hinten und unten. Hebe das Brustbein sanft nach vorne oben an, während der Kopf in Verlängerung der Wirbelsäule bleibt. Halte diese Position für drei tiefe Atemzüge, um der nach vorn gerichteten Haltung entgegenzuwirken.
 
@@ -36,7 +36,7 @@ Die typische Schreibtischhaltung zieht die Schultern nach vorne und flacht die A
 Es gibt Momente, in denen wir schlichtweg warten müssen. Anstatt diese Lücke sofort kognitiv zu füllen, kann sie zur aktiven Regeneration genutzt werden.
 
 *   **Entspannung der Augenmuskulatur:**
-    Schließe die Augen. Bringe deine gesamte Aufmerksamkeit exakt in die kleinen Muskeln rund um die Augenhöhlen. Erlaube diesen Muskeln mit jeder Ausatmung, weicher zu werden und gefühlt in Richtung Hinterkopf zu sinken. Dieses gezielte Lösen signalisiert dem Gehirn, die visuelle und analytische Reizverarbeitung für einen Moment vollständig herunterzufahren.
+    Schließe die Augen. Bringe deine gesamte Aufmerksamkeit exakt in die kleinen Muskeln rund um die Augenhöhlen. Erlaube diesen Muskeln mit jeder Ausatmung, weicher zu werden und gefühlt in Richtung Hinterkopf zu sinken. Dieses gezielte Lösen kann dir eine kurze Pause von Bildern und Gedanken schenken.
 
 ### Teil 4: Die klangliche Begleitung
 

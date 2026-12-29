@@ -30,11 +30,11 @@ Diese phonetischen Beobachtungen lassen sich direkt auf das spirituelle AUM übe
 
 ---
 
-### 3. Biologie: Warum Mantras friedlich machen und den Intellekt ausschalten
-Die Wirkung von Lauten wie dem AUM oder OM (oder einem tiefen Seufzen) ist keine Esoterik, sondern pure Biologie:
+### 3. Biologie: Warum Mantras friedlich stimmen können und der Intellekt Pause hat
+Die Wirkung von Lauten wie dem AUM oder OM (oder einem tiefen Seufzen) lässt sich auch körperlich betrachten:
 
-* **Der Intellekt hat Pause:** Weil Laute ohne Grammatik keine intellektuelle Botschaft haben, muss das Sprach- und Analysezentrum im Gehirn nicht arbeiten. Das ständige Denken und Bewerten (das „Monkey Mind“) kommt zur Ruhe.
-* **Der Vagusnerv und der Friede:** Das lange, tönende Ausatmen zwingt uns in eine tiefe Bauchatmung. Zusammen mit der Vibration im Kehlkopf stimuliert das den Vagusnerv (den Ruhenerv des Körpers). Puls und Blutdruck sinken messbar.
+* **Der Intellekt hat Pause:** Weil Laute ohne Grammatik keine intellektuelle Botschaft haben, gibt es für den Verstand wenig zu deuten. Das ständige Denken und Bewerten (das „Monkey Mind“) kann zur Ruhe kommen.
+* **Der Vagusnerv und der Friede:** Das lange, tönende Ausatmen lädt zu einer tiefen Bauchatmung ein. Zusammen mit der Vibration im Kehlkopf wird es oft mit dem Vagusnerv (dem Ruhenerv des Körpers) in Verbindung gebracht. Viele Menschen empfinden das als beruhigend.
 * **Bewusstsein durch Fokus:** Da der Verstand nichts analysieren muss, wandert die volle Aufmerksamkeit auf das reine körperliche Spüren des Klangs im gegenwärtigen Moment.
 
 ---

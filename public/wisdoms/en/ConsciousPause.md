@@ -15,16 +15,16 @@ This handout offers concrete tools from yoga practice and auditory design to ini
 A strong intellectual focus often leads to an imperceptible compression of the breath. The following techniques bring the mind back from the mental future into the physical present.
 
 *   **The 3-stage breathing technique (for inner expansion):**
-    Prolonged sitting at a desk often leads to an imperceptible compression of the chest. Consciously guide your inhalation in three phases: first deeply into your abdomen, then into your rib cage, and finally up to your collarbones. Exhale gently in reverse order. This technique immediately signals safety to the body and expands the compressed space from within.
+    Prolonged sitting at a desk often leads to an imperceptible compression of the chest. Consciously guide your inhalation in three phases: first deeply into your abdomen, then into your rib cage, and finally up to your collarbones. Exhale gently in reverse order. This technique can be calming and expand the compressed space from within.
 *   **The subtle Ujjayi breath (against mental restlessness):**
     If, during a break, the urge arises to immediately seek the next task, gently constrict your glottis. The resulting subtle hissing in your throat (often audible only to yourself) provides your analytical mind with a clear, physical object to observe. Three to five Ujjayi breaths are often sufficient to interrupt this constant urge to find a solution.
 
 ### Part 2: Asana – Gaining Physical Space While Sitting in a Chair
 
-The typical desk posture pulls the shoulders forward and shallows breathing. These micro-movements decompress the structure without having to leave the workstation.
+The typical desk posture pulls the shoulders forward and shallows breathing. These micro-movements can create space again without having to leave the workstation.
 
 *   **Seated side stretch (Parsva Urdhva Hastasana):**
-    Slide to the front edge of your office chair. Both sit bones are grounded, and your feet are firmly planted on the floor. As you inhale, raise both arms high overhead and grasp your left wrist with your right hand. As you exhale, gently lean to the right and consciously breathe into your open left side. This decompresses the spine and restores the diaphragm's range of motion.
+    Slide to the front edge of your office chair. Both sit bones are grounded, and your feet are firmly planted on the floor. As you inhale, raise both arms high overhead and grasp your left wrist with your right hand. As you exhale, gently lean to the right and consciously breathe into your open left side. This can noticeably stretch the upper body and give the breath more room again.
 *   **Chest cavity opening:**
     Grasp the back of the chair with both hands behind your back (or interlock your fingers). Actively roll your shoulder blades back and down. Gently lift your sternum forward and up, keeping your head in line with your spine. Hold this position for three deep breaths to counteract any forward lean.
 
@@ -33,7 +33,7 @@ The typical desk posture pulls the shoulders forward and shallows breathing. The
 There are moments when we simply have to wait. Instead of immediately trying to fill this gap cognitively, it can be used for active regeneration.
 
 *   **Relaxation of the eye muscles:**
-    Close your eyes. Focus your full attention precisely on the small muscles around your eye sockets. With each exhale, allow these muscles to soften and feel themselves sinking towards the back of your head. This deliberate relaxation signals the brain to completely shut down visual and analytical processing for a moment.
+    Close your eyes. Focus your full attention precisely on the small muscles around your eye sockets. With each exhale, allow these muscles to soften and feel themselves sinking towards the back of your head. This deliberate relaxation can give you a short break from images and thoughts.
 
 ### Part 4: The musical accompaniment
 

@@ -10,6 +10,8 @@ source: markus.wolff - https://gemini.google.com/app/2310eabd640f4acb
 
 ## Wie das Selbst durch Abstraktion wächst
 
+> **Hinweis:** Dieser Text dient der Information und ersetzt keinen ärztlichen Rat. Bei Beschwerden wende dich bitte an eine Ärztin oder einen Arzt.
+
 ### 1. Das Ur-Prinzip und die Kette der Abstraktion
 Das Selbst (die Schöpfung / das Universum) hat das tiefe Bestreben, aus der eigenen Geschichte zu lernen und sich stetig weiterzuentwickeln ("besser zu werden"). Um eigene Reibungen, Probleme oder Schmerzen (das "Gewitter") zu verstehen und zu heilen, muss sich das Selbst abstrahieren. Diese Abstraktion verläuft in Stufen:
 * **Die Liebe:** Der formlose, ursprüngliche Zustand der völligen Akzeptanz, Harmonie und Einheit. Sie steht über allem und ist der Raum, in dem alles existiert.
@@ -35,7 +37,7 @@ Um aus Problemen zu lernen, durchläuft das Selbst einen klaren Zyklus, bei dem 
 3. **Die Integration (Das Aufräumen):** Sobald die Lektion gelernt und das Problem abstrahiert verstanden wurde, ändert sich der Fokus wieder. Die Einzelteile werden aufgeräumt – alles wird zurück an seinen Platz, zurück in die Harmonie und die Liebe gebracht.
 
 ### 4. Das liebevolle Entwirren (Das Prisma)
-Große Probleme oder Traumata sind in ihrer Gesamtheit zu überwältigend. Anstatt sie militärisch zu spalten (*Divide and Conquer*), wendet das Selbst das Prinzip des geduldigen Entwirrens an. Wie durch ein **Prisma der Erkenntnis** wird das Problem in seine Einzelteile (Farben) aufgespalten. Man widmet sich behutsam jedem einzelnen Faden, beleuchtet und versteht ihn, um ihn anschließend wieder in das leuchtende Ganze einzufügen.
+Große Probleme sind in ihrer Gesamtheit oft zu überwältigend. Anstatt sie militärisch zu spalten (*Divide and Conquer*), wendet das Selbst das Prinzip des geduldigen Entwirrens an. Wie durch ein **Prisma der Erkenntnis** wird das Problem in seine Einzelteile (Farben) aufgespalten. Man widmet sich behutsam jedem einzelnen Faden, beleuchtet und versteht ihn, um ihn anschließend wieder in das leuchtende Ganze einzufügen.
 
 ---
 
@@ -44,7 +46,7 @@ Das Selbst nutzt im Makrokosmos (Natur) und im Mikrokosmos (Psyche/Körper) dens
 
 | Phänomen im Makrokosmos (Erde) | Phänomen im Mikrokosmos (Mensch) | Der universelle Kerngedanke der Selbstheilung |
 | :--- | :--- | :--- |
-| **Waldbrände & Vulkanismus:** Altes verbrennt, Vulkane bringen tiefe Erde hoch. Schafft extrem fruchtbare Asche für Neues. | **Fieber & Wut:** Der Körper erhöht die Temperatur gegen Erreger; die Psyche nutzt Wut/Burnout, um toxische Zustände zu stoppen. | **Die reinigende Katharsis:** Kontrollierter Abbau von Altem/Toxischem, um Nährboden und Platz für etwas völlig Neues zu schaffen. |
+| **Waldbrände & Vulkanismus:** Altes verbrennt, Vulkane bringen tiefe Erde hoch. Schafft extrem fruchtbare Asche für Neues. | **Fieber & Wut:** Der Körper erhöht die Temperatur gegen Erreger; Wut kann zeigen, dass etwas nicht stimmt. | **Die reinigende Katharsis:** Kontrollierter Abbau von Altem/Toxischem, um Nährboden und Platz für etwas völlig Neues zu schaffen. |
 | **Ökologische Sukzession:** Nach Kahlschlag kommen erst robuste Flechten/Moose (Pioniere), viel später erst große Bäume. | **Wundheilung & Narbenbildung:** Erst gerinnt Blut, dann bildet sich harter Schorf als Schutz, bevor weiches Gewebe nachwächst. | **Stufenweise Regeneration:** Heilung braucht Zeit und temporäre, raue Schutzstrukturen, bis das feinfühlige Endgültige heranreifen kann. |
 | **Myzel-Netzwerke:** Pilze leiten bei Schäden im Wald Nährstoffe von gesunden zu kranken Bäumen um. | **Neuroplastizität:** Bei Gehirnverletzungen bilden verbleibende Neuronen neue Synapsen, um den Schaden zu umschiffen. | **Adaptive Umleitung:** Ist ein Weg blockiert, verlagert das System flexibel Energie und erschafft neue Verbindungen zum Erhalt des Ganzen. |
 | **Winter & Gezeiten:** Rückzug der Säfte in die Wurzeln; Ebbe und Flut waschen Stagnation fort. | **Schlaf & Rhythmus:** Tägliche Bewusstlosigkeit zur zellulären Reparatur und Abstraktion im Traum. | **Rhythmischer Rückzug (Dormanz):** Echte Heilung erfordert Zyklen absoluter Ruhe, in denen der Fokus vollständig nach innen gerichtet ist. |

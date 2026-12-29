@@ -35,11 +35,11 @@ Imagine a pyramid made of three stacked arches (like a smiling smiley face). The
 2. For the **U shape** , you flow into the middle arc and draw it in the opposite direction (from right to left).
 3. For the **M** , you draw the smallest, uppermost arc again from left to right.
 
-*Why this works:* Visualizing a smile physically relaxes the jaw and lifts the soft palate, which makes the sound warmer (an "inner smile"). The left-right movement distracts the mind, prevents tension in the throat, and promotes smooth breathing.
+*Why this works:* Visualizing a smile physically relaxes the jaw and lifts the soft palate, which makes the sound warmer (an "inner smile"). The left-right movement distracts the mind and can help keep the throat relaxed and the breath flowing.
 
 ### Further factual background
 * **Anatomical-acoustic:** The migrating vibration is an anatomical fact. Due to changes in the shape of the mouth and lips (vocal tract), the resonance chamber measurably shifts from the abdomen, across the chest and throat, to the nasal cavities and the skull.
-* **Neurologically:** Long exhalations and especially deep humming (nasal consonant) stimulate the vagus nerve. This activates the parasympathetic nervous system (rest and digest system), lowers heart rate and blood pressure, and measurably reduces stress hormones.
+* **Physically noticeable:** Long exhalations and especially deep humming (nasal consonant) are often associated with the vagus nerve, the "rest nerve". Many people find them calming, and they can help with relaxation.
 
 ### The practice exercises
 To integrate OM into everyday life, the following small routine is recommended (e.g., in the morning for clarity or in the evening for calming):

@@ -38,11 +38,11 @@ Stelle dir eine Pyramide aus drei übereinanderliegenden Bögen vor (wie bei ein
 2. Für das **U** fließt du in den mittleren Bogen und zeichnest ihn in die entgegengesetzte Richtung (von rechts nach links).
 3. Für das **M** ziehst du den kleinsten, obersten Bogen wieder von links nach rechts.
 
-*Warum das funktioniert:* Die Vorstellung eines Lächelns entspannt physisch den Kiefer und hebt den weichen Gaumen, was den Klang wärmer macht („inneres Lächeln“). Die Links-Rechts-Bewegung lenkt den Geist ab, verhindert Verkrampfungen im Hals und fördert einen fließenden Atem.
+*Warum das funktioniert:* Die Vorstellung eines Lächelns entspannt physisch den Kiefer und hebt den weichen Gaumen, was den Klang wärmer macht („inneres Lächeln“). Die Links-Rechts-Bewegung lenkt den Geist ab und kann helfen, den Hals locker zu halten und den Atem fließen zu lassen.
 
 ### Weitere faktische Hintergründe
 * **Anatomisch-Akustisch:** Die wandernde Vibration ist ein anatomischer Fakt. Durch die Veränderung der Mund- und Lippenform (Vokaltrakt) verschiebt sich der Resonanzraum messbar vom Bauch über den Brustkorb und Rachen bis in die Nasenhöhlen und den Schädel.
-* **Neurologisch:** Das lange Ausatmen und besonders das tiefe Summen (Nasalkonsonant) stimulieren den Vagusnerv. Dies aktiviert den Parasympathikus (Ruhenerv), senkt Herzfrequenz und Blutdruck und baut messbar Stresshormone ab.
+* **Körperlich spürbar:** Das lange Ausatmen und besonders das tiefe Summen (Nasalkonsonant) werden oft mit dem Vagusnerv, dem „Ruhenerv“, in Verbindung gebracht. Viele Menschen empfinden sie als beruhigend, und sie können beim Entspannen helfen.
 
 ### Die Übungspraxis
 Um das OM in den Alltag zu integrieren, empfiehlt sich folgende kleine Routine (z. B. morgens für Klarheit oder abends zur Beruhigung):

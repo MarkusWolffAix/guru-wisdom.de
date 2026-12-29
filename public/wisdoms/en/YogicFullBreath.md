@@ -31,4 +31,4 @@ On a deeper level, vital capacity is the measurable expression of our inner read
 
 
 ### Harmony in the Here and Now
-By consciously guiding this breath, we center our mind in the present moment. The parasympathetic nervous system takes over, stress hormones subside, and a deep inner peace spreads. As long as we breathe, we are soft, safe, and carried in the flow of life.
+By consciously guiding this breath, we center our mind in the present moment. Tension can ease, and a deep inner peace can spread. As long as we breathe, we are soft, safe, and carried in the flow of life.
