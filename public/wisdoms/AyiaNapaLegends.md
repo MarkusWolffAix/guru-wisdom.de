@@ -17,5 +17,5 @@ Das Herzstück und der historische Ursprung des Ortes ist das Kloster aus der ve
 1. **Der Jäger und das Licht:** Ein Jäger fand dank seines Hundes in einer Höhle im dichten Wald eine leuchtende Ikone der Jungfrau Maria. Diese wurde vermutlich während des byzantinischen Bilderstreits im 8. Jahrhundert dort versteckt, um sie vor der Zerstörung zu bewahren. Die Ikone wurde als *Panagia Napa* („Heilige Jungfrau der Wälder“) bekannt und gab dem Ort seinen Namen.
 2. **Die venezianische Adelige:** Eine reiche Aristokratin aus dem nahen Famagusta verliebte sich in einen Bürgerlichen. Als ihr Vater die Heirat verbot, floh sie in genau jene Höhle, widmete ihr Leben Gott und finanzierte den Bau des klösterlichen Festungsbaus. Sie pflanzte zudem einen Platanenbaum (Sykomore) am Südtor, der heute noch im Innenhof steht und über 600 Jahre alt ist.
 
-### 🎨 Kreative Verarbeitung: Bild & Musik
-Um diese Geschichten zum Leben zu erwecken, haben wir ein Bild des Klosterinnenhofs kreiert, das die Adelige beim Pflanzen des Baumes und den Jäger bei der Entdeckung der Höhle zeigt. Dazu entstand der atmosphärische Neo-Folk-Song **"The Octagonal Pulse"** (Der achteckige Puls), der diese Legenden musikalisch erzählt.
+### 🎵 Die Legenden als Lied
+Aus diesen Geschichten entstand der atmosphärische Neo-Folk-Song **„The Octagonal Pulse“** (Der achteckige Puls), der die Legenden musikalisch erzählt.

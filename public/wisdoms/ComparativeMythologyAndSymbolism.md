@@ -11,7 +11,7 @@ source: mwolff77 - https://gemini.google.com/app/c6fb3732dfd10e01
 
 Es ist ein absolut faszinierendes Phänomen der Menschheitsgeschichte, dass verschiedene Kulturen – die oft durch Ozeane, Kontinente und Jahrtausende voneinander getrennt waren – verblüffend ähnliche Geschichten und Archetypen entwickelt haben, um die Welt zu erklären. Diese tiefgreifenden Parallelen zeigen, dass universelle menschliche Erfahrungen wie die Ehrfurcht vor Naturgewalten, die Frage nach unserer Herkunft und die Auseinandersetzung mit dem Tod kollektive Erklärungsmodelle hervorbringen.
 
-Im Laufe unseres Gesprächs haben wir ein umfassendes Mosaik dieser Mythen erstellt, das antike polytheistische Systeme, fernöstliche Philosophien, die streng monotheistischen abrahamitischen Religionen und schließlich innere spirituelle Konzepte wie die Kundalini miteinander verbindet.
+So entsteht ein Mosaik, das antike polytheistische Systeme, fernöstliche Philosophien, die streng monotheistischen abrahamitischen Religionen und innere spirituelle Konzepte wie die Kundalini miteinander verbindet.
 
 ### 1. Der große interkulturelle Vergleich: Von Polytheismus bis Monotheismus
 
@@ -65,7 +65,7 @@ Das verbindende Element all dieser scheinbaren Widersprüche ist der **Ouroboros
 
 ---
 
-### 4. Tiefenpsychologische und spirituelle Bilddeutung (Stil: Guru-Wisdom)
+### 4. Tiefenpsychologische und spirituelle Bilddeutung
 
 Zusammenfassend lässt sich die komplexe Mythologie in einem symbolträchtigen Bild vereinen, das tiefe esoterische Wahrheiten transportiert:
 

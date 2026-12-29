@@ -1,11 +1,11 @@
 ---
-description: "A comprehensive summary of the spiritual creation story surrounding the golden Big Bang, the ether, the divine family, and the ensoulment of man."
+description: "A golden Big Bang, a protective egg of light and a divine family: a creation myth about love, ether and humankind."
 tags: ["OM", "Quantum physics", "Creation", "Big Bang", "Prana", "ether", "cosmology"]
 ---
 # Cosmic Creation
 ## The Myth of the Golden Big Bang and the Aether
 
-This summary documents the visionary origin story of the universe and humankind, which developed during our chat through image descriptions and textual refinements. It describes a worldview based on love, light, and the dynamic interplay of divine primal forces.
+This creation story tells of the origin of the universe and of humankind. Its worldview is based on love, light, and the interplay of divine primal forces.
 
 ---
 
@@ -27,10 +27,7 @@ At the center of this Ether exists a divine triad that embodies the cosmic balan
 
 He represents solar power, light, and life-sustaining **prana**. In an eternal cosmic cycle, the Father himself originates from the womb of Mother Earth. He rests within himself, tends to his image in perfect tranquility, and maintains the vibration of the universe with the meditative mantra **"OM"**.
 
-
-* **The Father God (The Sun & Prana):**
-
-** * **Mother Earth (Matter & Guidance):**
+* **Mother Earth (Matter & Guidance):**
 
 She is the ruler of physical form and sustains the world with life. She is profoundly caring, yet she also sets clear boundaries to maintain cosmic order. Her concise motto to the child is: **"Now be quiet, or else!"** – a loving, humorous admonition that directly alludes to the immense, dynamic force of her origin (the Big Bang).
 
@@ -55,7 +52,7 @@ The creation of the human child is a highly complex, interconnected cycle that i
 
 ### 4. Philosophical Conclusion and Insight
 
-The story developed in this chat unites scientific associations (such as the Big Bang and the planetary water cycle) with profound spirituality (God, Mother Earth, ether, prana, OM). It is a world of perfect **balance**:
+This story unites scientific associations (such as the Big Bang and the planetary water cycle) with profound spirituality (God, Mother Earth, ether, prana, OM). It is a world of perfect **balance**:
 
 * The balance between the explosive creative power of the beginning and the protective shell of the golden egg (the ether).
 

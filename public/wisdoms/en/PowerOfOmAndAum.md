@@ -7,10 +7,10 @@ tags: ["OM", "AUM", "Sound", "Mantra", "Psychology", "Linguistics", "Inner Child
 
 ## From linguistics to the mantra OM and AUM
 
-Here is the complete and unabridged summary of our fascinating journey – from pure linguistics through biology and spiritual philosophy to deep psychology, now expanded to include the direct application to the mantra OM:
+What happens when we let a single sound resonate? The path leads from linguistics through biology and spiritual philosophy to psychology and the mantra OM.
 
 ### 1. The linguistics of sounds (A, O, U, M)
-We first established that individual sounds in German function in two completely different ways:
+Individual sounds in German function in two completely different ways:
 
 * **As independent expressions of feeling (interjections):** When sounds like "A," "O," "U," or "M" stand alone, they convey direct meanings and emotions. The length of the sound determines the intensity. A short "Ah!" is a sudden fright or a quick realization, a long "Ahhh" deep relaxation. A long "Ohhh" represents great amazement or sympathy. A short "Uh!" expresses discomfort, a long "Uuuuh!" astonishment or vicarious embarrassment.
 * **As meaning-distinguishing elements in words (minimal pairs):** Within words, the sounds themselves have no meaning, but their length determines which word we pronounce (e.g., ban vs. railway, rum vs. fame, open vs. oven). An exception is made for consonants like the "m": A double "m" (comb) is not pronounced longer, but merely signals that the preceding vowel is short.
@@ -37,7 +37,7 @@ The effect of sounds like AUM or OM (or a deep sigh) is not esoteric, but pure b
 ---
 
 ### 4. The Paradox: The “Ahhh” as Relief AND Origin
-We have explained why the “Ahhh” of relief (seemingly an end) fits perfectly with the “A” as origin (beginning):
+The “Ahhh” of relief (seemingly an end) fits perfectly with the “A” as origin (beginning):
 
 * **The zero point:** True relief means letting go of artificial tension. With a deep "Ahhh" (e.g., when sitting down after a long day), we return to our completely relaxed, natural state of being. This relaxed state *is* the true origin.
 * **Space for the new (Tabula Rasa):** The "A" is the most physically expansive sound. To begin something new (origin), one must open and empty oneself (relief/exhalation). The end of the old breath is the absolute prerequisite for a new beginning.

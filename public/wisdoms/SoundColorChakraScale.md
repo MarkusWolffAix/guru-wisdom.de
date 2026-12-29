@@ -11,7 +11,7 @@ source: mwolff77 - https://gemini.google.com/app/25d5f096a0edf0c8
 
 Wenn ein Klang erklingt, berührt er mehr als nur das Trommelfell. In der Physik schwingt eine Welle in stufenloser Fülle zwischen Frequenzen, während die Musiktheorie das Kontinuum ordnet, indem sie Räume spannt, Wiederholungen erkennbar macht und Tonhöhen benennt. Eine ähnliche Spannung zeigt sich bei den Farben: Licht entfaltet sich als fließendes Spektrum und als Zusammenspiel aus Wahrnehmung, Helligkeit und Sättigung, bevor der Mensch es in Worte, Bilder und Systeme fasst.
 
-In unserer gemeinsamen Betrachtung entstand der Wunsch, beide Welten nicht bloß nebeneinanderzustellen, sondern in eine innere Ordnung zu bringen. Nicht als starres Dogma, sondern als lebendige Landkarte für Wahrnehmung, Stimme und inneres Erleben.
+Daraus entsteht der Wunsch, beide Welten nicht bloß nebeneinanderzustellen, sondern in eine innere Ordnung zu bringen. Nicht als starres Dogma, sondern als lebendige Landkarte für Wahrnehmung, Stimme und inneres Erleben.
 
 ## Das Fundament in der Tiefe und der Aufbruch der Oktaven
 

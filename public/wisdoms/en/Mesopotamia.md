@@ -1,16 +1,15 @@
 ---
-description: "A comprehensive summary of the origins of civilization, the pioneering role of Eridu and Uruk, the water-dependent prosperity of Ur, and the connection to the biblical Garden of Eden."
+description: "Eridu gave civilization the temple, Uruk writing, Ur maritime trade: how Sumer emerged and what the Garden of Eden has to do with it."
 tags: ["Mesopotamia", "Ancient times", "Ur", "Uruk", "Eridu", "Sumerians", "Civilization"]
 ---
 
 # Ancient Mesopotamia
 ## The story of Ur, Uruk and Eridu
 
-This summary documents the emergence of Sumerian civilization and illuminates the crucial developmental chain from the first religious centers to the imperial trading metropolises, as well as their far-reaching influence on biblical mythology. The central focus is on the fate of the city of Ur and its absolute dependence on water.
+Sumerian civilization emerged step by step: from the first religious centers to the great trading metropolises. Its influence reaches as far as biblical mythology. The focus here is on the fate of the city of Ur and its dependence on water.
 
-### 1. Geographical and visual classification
-Mesopotamia was shaped by the Euphrates and Tigris rivers. Since the Persian Gulf extended much further north in antiquity, the ruins now found near the desert were once flourishing centers on or close to the coast. The visual reconstruction in the chat illustrated this transformation and the close geographical connection between the ancient cities.
-
+### 1. Geographical setting
+Mesopotamia was shaped by the Euphrates and Tigris rivers. Since the Persian Gulf extended much further north in antiquity, the ruins now found near the desert were once flourishing centers on or close to the coast.
 ### 2. Eridu: The prototype of the temple city (pioneer & precursor)
 Eridu is considered the spiritual cradle of Mesopotamia. It provided the cultural and religious blueprint for all subsequent cities.
 * **The invention of the temple economy:** In Eridu, the concept of centering community life around the "house of a god" originated. Over millennia, a tiny square mud-brick shrine evolved into the monumental ziggurat. This model of the stepped temple as the economic and religious heart of the community was later copied by every Sumerian city.

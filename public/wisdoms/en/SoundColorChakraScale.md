@@ -8,7 +8,7 @@ tags: ["Sound", "Elements", "Yoga", "Mindfulness", "Octaves", "Color scale", "Ch
 
 When a sound is produced, it affects more than just the eardrum. In physics, a wave oscillates in a continuous range of frequencies, while music theory orders this continuum by defining spaces, making repetitions recognizable, and naming pitches. A similar tension exists with color: light unfolds as a flowing spectrum and as an interplay of perception, brightness, and saturation before humans capture it in words, images, and systems.
 
-Our shared exploration led to the desire not merely to juxtapose these two worlds, but to bring them into an inner order. Not as a rigid dogma, but as a living map for perception, voice, and inner experience.
+From this arises the desire not merely to juxtapose these two worlds, but to bring them into an inner order. Not as a rigid dogma, but as a living map for perception, voice, and inner experience.
 
 ## The foundation in the depths and the opening of the octaves
 
