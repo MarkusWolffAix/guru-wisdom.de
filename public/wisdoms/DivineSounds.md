@@ -1,7 +1,7 @@
 ---
 description: "Eine philosophische und linguistische Erkundung der Sanskrit-Laute AUM, UMA und UR sowie ihrer Verbindung zum Göttlichen und der universellen Liebe."
 date: 2026-04-26
-tags: ["OM", "AUM", "Klang", "Mantra", "Hinduismus", "Sanskrit", "AUM", "UMA", "Linguistik"]
+tags: ["OM", "AUM", "Klang", "Mantra", "Hinduismus", "Sanskrit", "UMA", "Linguistik"]
 categories: ["spirituality", "symbols"]
 source: mwolff77 - https://gemini.google.com/app/a979e8bd227cabd7
 ---

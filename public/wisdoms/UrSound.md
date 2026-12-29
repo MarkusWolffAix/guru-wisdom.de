@@ -1,5 +1,5 @@
 ---
-description: "Verbindung mit der Frequenz des Ursprungs durch Klangschalen und Mantras."
+description: "Zwei Buchstaben, viele Welten: Was „Ur“ vom Deutschen über das Baskische bis zum Sanskrit bedeutet, vom Ursprung über Wasser bis zur kosmischen Weite."
 date: 2026-03-27
 tags: ["Klang", "Schöpfung", "Urklang", "Frequenz"]
 categories: ["spirituality", "symbols"]

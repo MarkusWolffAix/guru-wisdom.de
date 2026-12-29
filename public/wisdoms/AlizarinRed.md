@@ -1,7 +1,7 @@
 ---
 description: "Eine essayistische Betrachtung der historischen Entwicklung des Rots – von den mühsamen Krapppflanzen in der Provence und Zeeland bis zur chemischen Synthese."
 date: 2026-07-31
-tags: ["Antike", "Europa", "Wissenschaft", "Färberkrapp", "Alizarin", "IndustrielleRevolution"]
+tags: ["Antike", "Europa", "Wissenschaft", "Färberkrapp", "Alizarin", "Industrielle Revolution"]
 categories: ["history", "science"]
 source: mwolff77 - https://gemini.google.com/app/9fa3dc743c8b6517
 ---

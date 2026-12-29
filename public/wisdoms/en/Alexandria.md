@@ -1,5 +1,5 @@
 ---
-description: "A detailed summary of the historical periods, occupiers and cultural influences of the city of Alexandria, complemented by poetic song lyrics."
+description: "From Alexander the Great to the present day: how Alexandria flourished, declined and reinvented itself under changing rulers."
 tags: ["Ancient times", "Science", "Library", "Egypt", "Timeline"]
 ---
 

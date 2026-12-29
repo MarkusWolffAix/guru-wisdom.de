@@ -1,7 +1,7 @@
 ---
 description: "Eine tiefgründige Betrachtung der historischen Säulen von Norf: Die fließende Natur, die verbindende Baukunst, das spirituelle Fundament und die bewusste Ästhetik."
 date: 2026-09-22
-tags: ["Christentum", "Heimat & Herkunft", "Elemente", "Vellbrüggen", "Schloss Müggenburg"]
+tags: ["Christentum", "Norf", "Elemente", "Vellbrüggen", "Schloss Müggenburg"]
 categories: ["history", "home"]
 source: mwolff77 - https://gemini.google.com/app/a9128b5842153f69
 ---

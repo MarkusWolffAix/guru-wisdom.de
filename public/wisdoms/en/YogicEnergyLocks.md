@@ -1,6 +1,6 @@
 ---
-description: "An in-depth analysis of the energetic locks for directing prana in the Hatha Yoga tradition, as well as their musical expression."
-tags: ["Yoga", "India", "Meditation", "Bandhas", "Sushumna Nadi", "Prana", "Lyrics"]
+description: "Three locks direct the life energy in Hatha Yoga: how Mula, Uddiyana and Jalandhara Bandha work and become one in Maha Bandha."
+tags: ["Yoga", "India", "Meditation", "Bandhas", "Sushumna Nadi", "Prana"]
 ---
 
 # The Gates of Energy

@@ -1,5 +1,5 @@
 ---
-description: "Eine Geschichte, der venezianischen und byzantinischen Legenden von Ayia Napa auf Zypern."
+description: "Eine leuchtende Ikone im Wald und eine verbotene Liebe: die Legenden hinter dem Kloster von Ayia Napa auf Zypern."
 date: 2026-04-11
 tags: ["Antike", "Orte", "Zypern", "Ayia Napa", "Meeresmythen"]
 categories: ["history", "home"]

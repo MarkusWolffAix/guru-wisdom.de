@@ -1,5 +1,5 @@
 ---
-description: "A detailed comparison of Urdu and the melodic love language Sanskrit with a special focus on their unique soundscape, complemented by poetic song lyrics."
+description: "Two languages of India, related and yet different: Sanskrit, the language of mantras, and Urdu, the language of ghazals."
 tags: ["Language", "India", "Urdu", "linguistics", "poetry"]
 ---
 # The Melody of Love

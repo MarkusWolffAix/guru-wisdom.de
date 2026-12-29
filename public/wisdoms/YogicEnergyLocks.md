@@ -1,7 +1,7 @@
 ---
-description: "Eine tiefgehende Analyse der energetischen Verschlüsse zur Lenkung des Prana in der Hatha-Yoga-Tradition sowie deren musikalischer Ausdruck."
+description: "Drei Verschlüsse lenken im Hatha-Yoga die Lebensenergie: wie Mula, Uddiyana und Jalandhara Bandha wirken und im Maha Bandha eins werden."
 date: 2026-05-02
-tags: ["Yoga", "Indien", "Meditation", "Bandhas", "Sushumna Nadi", "Prana", "Lyrics"]
+tags: ["Yoga", "Indien", "Meditation", "Bandhas", "Sushumna Nadi", "Prana"]
 categories: ["spirituality", "healing"]
 source: mwolff77 - https://gemini.google.com/app/ad4a5bf7f2f435e4
 ---

@@ -1,5 +1,5 @@
 ---
-description: "A comprehensive summary of the life of Rudolf I, his rise to power, important historical sites and his musical memorial."
+description: "How the “poor count” Rudolf became a king who ruled from the saddle and laid the foundation for the rise of the Habsburgs."
 tags: ["history", "Europe", "Rudolf I", "Habsburg", "Styria", "Speyer"]
 ---
 # Rudolf I of Habsburg

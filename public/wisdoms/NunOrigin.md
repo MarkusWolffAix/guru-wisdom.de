@@ -1,5 +1,5 @@
 ---
-description: "Eine philosophische Betrachtung des Begriffs NUN als absoluter Ursprung, unter Klärung der linguistischen Unabhängigkeit zwischen dem ägyptischen Urgewässer und dem sumerischen Nun.ki . Und NUN 😀 ?"
+description: "In Ägypten das Urwasser, in Sumer der edle Ort: Zwei Kulturen setzen denselben Klang an den Anfang, obwohl die Wörter nicht verwandt sind."
 date: 2026-05-17
 tags: ["Antike", "Mesopotamien", "Schöpfung", "Nun", "Eridu"]
 categories: ["history", "spirituality"]

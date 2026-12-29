@@ -1,5 +1,5 @@
 ---
-description: "A detailed summary of the philosophical, architectural, and musical metaphors of the new Library of Alexandria."
+description: "A circle that is never quite closed: what the new Library of Alexandria tells us about the knowledge of humanity."
 tags: ["Ancient times", "Egypt", "Science", "library", "architecture", "Universal knowledge"]
 ---
 # The Bibliotheca Alexandrina
@@ -7,7 +7,7 @@ tags: ["Ancient times", "Egypt", "Science", "library", "architecture", "Universa
 ## A Metaphorical Reflection of Universal Knowledge
 
 ### 1. Philosophical and Metaphorical Insights (Conveyed Through the Library)
-The library's redesign is a profound, symbolic representation of universal knowledge and human existence. As you learned during a guided tour led by library staff, these are not mere interpretations, but rather the actively lived guiding principles of the architecture:
+The library's redesign is a profound, symbolic representation of universal knowledge and human existence. During a guided tour on site, library staff explained how they interpret the architecture:
 
 * **The Incompleteness of Knowledge:** The library's architecturally unfinished circle is the central metaphor for the fact that world knowledge is never complete. There is always room for new discoveries.
 
@@ -22,19 +22,9 @@ The library's redesign is a profound, symbolic representation of universal knowl
 ---
 
 ### 2. Architectural and physical insights
-From combining your ideas with real-world references (satellite images and the physical model), we adapted the actual features of the modern *Bibliotheca Alexandrina*:
 
 * **The floor plan:** The main building is a massive, obliquely truncated cylinder that appears as an incomplete circle from above. In addition, the spherical planetarium and the angular conference center exist as separate but connected buildings.
 
-* **The Slope:** The striking roof of the main building slopes at a precise angle of **65 degrees**.
+* **The Slope:** The striking round roof measures 160 meters in diameter and tilts toward the Mediterranean, like a rising sun.
 
 * **The Roof Structure:** The grid-like structure of the roof is designed to deflect the glaring sunlight (the "eyelids") while allowing indirect light to enter the vast reading room—the perfect architectural embodiment of "protection."
-
----
-
-### 3. Artistic and Musical Insights
-We have translated these profound philosophical and architectural concepts into emotional soundscapes and visual artworks:
-
-* **Sublimity and Quest:** The vastness of incomplete knowledge can be musically represented through ethereal ambient sounds, expansive reverberation, and open vowels.
-
-* **Warmth and Connection:** The aspect of the sun god Ra, the protective light, and the gathering of people call for a more loving, warmer musical interpretation with gentle melodies.

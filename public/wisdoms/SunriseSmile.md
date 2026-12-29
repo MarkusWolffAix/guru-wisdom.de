@@ -1,5 +1,5 @@
 ---
-description: "Eine ganzheitliche Betrachtung darüber, wie das Morgenlicht und ein bewusster Lächeln unseren Tag auf biologischer, psychologischer und spiritueller Ebene prägen."
+description: "Eine ganzheitliche Betrachtung darüber, wie das Morgenlicht und ein bewusstes Lächeln unseren Tag auf biologischer, psychologischer und spiritueller Ebene prägen."
 date: 2026-08-07
 tags: ["Biologie", "Psychologie", "Sonnenaufgang", "Serotonin"]
 categories: ["healing", "spirituality"]

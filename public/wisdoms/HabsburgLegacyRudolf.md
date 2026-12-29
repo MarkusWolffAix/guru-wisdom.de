@@ -1,5 +1,5 @@
 ---
-description: "Eine umfassende Zusammenfassung über das Leben Rudolfs I., seinen Aufstieg zur Macht, wichtige historische Orte und sein musikalisches Denkmal."
+description: "Wie aus dem „armen Grafen“ Rudolf ein König wurde, der vom Sattel aus regierte und den Aufstieg der Habsburger begründete."
 date: 2026-04-11
 tags: ["Historie", "Europa", "Rudolf I", "Habsburg", "Steiermark", "Speyer"]
 categories: ["history", "home"]

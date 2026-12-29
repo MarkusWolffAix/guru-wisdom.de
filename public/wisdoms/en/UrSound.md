@@ -1,5 +1,5 @@
 ---
-description: "Connection with the frequency of origin through singing bowls and mantras."
+description: "Two letters, many worlds: what “Ur” means from German and Basque to Sanskrit, from origin and water to cosmic vastness."
 tags: ["Sound", "Creation", "Primordial sound", "Frequency"]
 ---
 

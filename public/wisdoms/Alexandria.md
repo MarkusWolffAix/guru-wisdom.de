@@ -1,5 +1,5 @@
 ---
-description: "Eine detaillierte Zusammenfassung der historischen Epochen, Besatzer und kulturellen Einflüsse der Stadt Alexandria, ergänzt durch poetische Songtexte."
+description: "Von Alexander dem Großen bis heute: Wie Alexandria unter wechselnden Herrschern aufblühte, verfiel und sich neu erfand."
 date: 2026-04-03
 tags: ["Antike", "Wissenschaft", "Bibliothek", "Ägypten", "Zeitstrahl"]
 categories: ["history", "science"]

@@ -1,5 +1,5 @@
 ---
-description: "An unabridged and comprehensive summary of the intercultural comparison of worldwide mythologies, the Abrahamic religions, the depth psychological interpretation of Kundalini, snake symbolism and the Ouroboros – including the musical interpretation 'Teeth and Bone'."
+description: "Why do cultures that never met tell such similar stories? From creation and the Great Flood to the serpent that bites its own tail."
 tags: ["Ancient times", "Psychology", "Religions", "Ouroboros", "Kundalini", "Archetypes"]
 ---
 

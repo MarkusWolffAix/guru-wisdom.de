@@ -1,6 +1,6 @@
 ---
 description: "A profound examination of the historical pillars of Norf: the flowing nature, the unifying architecture, the spiritual foundation and the conscious aesthetics."
-tags: ["Christianity", "Homeland & Origin", "elements", "Vellbrüggen", "Müggenburg Castle"]
+tags: ["Christianity", "Norf", "elements", "Vellbrüggen", "Müggenburg Castle"]
 ---
 
 # Norf Through the Ages

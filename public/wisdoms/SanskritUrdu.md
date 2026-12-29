@@ -1,5 +1,5 @@
 ---
-description: "Ein detaillierter Vergleich von Urdu und der melodischen Liebessprache Sanskrit mit besonderem Fokus auf ihr einzigartiges Klangbild, ergänzt durch poetische Liedtexte."
+description: "Zwei Sprachen Indiens, verwandt und doch verschieden: Sanskrit, die Sprache der Mantras, und Urdu, die Sprache der Ghazals."
 date: 2026-04-07
 tags: ["Sprache", "Indien", "Urdu", "Linguistik", "Poesie"]
 categories: ["symbols", "history"]

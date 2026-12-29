@@ -1,7 +1,7 @@
 ---
 description: "Eine Betrachtung über die Herkunft der Eselsbrücke und wie das Spiegelbild unserer Angst zur tiefsten Erkenntnis führen kann."
 date: 2026-09-03
-tags: ["Psychologie", "Achtsamkeit", "Eselsbruecke", "Spiegelbild", "Wortspiel"]
+tags: ["Psychologie", "Achtsamkeit", "Eselsbrücke", "Spiegelbild", "Wortspiel"]
 categories: ["history", "symbols"]
 source: mwolff77 - https://gemini.google.com/app/725967464579e383
 ---

@@ -1,5 +1,5 @@
 ---
-description: "Eine ungekürzte und umfassende Zusammenfassung des interkulturellen Vergleichs weltweiter Mythologien, der abrahamitischen Religionen, der tiefenpsychologischen Deutung von Kundalini, Schlangensymbolik und dem Ouroboros – inklusive der musikalischen Interpretation 'Teeth and Bone'."
+description: "Warum erzählen Kulturen, die sich nie begegnet sind, so ähnliche Geschichten? Von Schöpfung und Sintflut bis zur Schlange, die sich in den Schwanz beißt."
 date: 2026-03-31
 tags: ["Antike", "Psychologie", "Religionen", "Ouroboros", "Kundalini", "Archetypen"]
 categories: ["history", "symbols"]

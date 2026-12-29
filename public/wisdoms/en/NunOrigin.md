@@ -1,6 +1,6 @@
 ---
-description: "A philosophical examination of the concept of NUN as an absolute origin, clarifying the linguistic independence between the Egyptian primordial waters and the Sumerian Nun.ki. And NUN 😀?"
-tags: ["Ancient times", "Mesopotamia", "Creation", "Well", "Eridu"]
+description: "In Egypt the primordial waters, in Sumer the noble place: two cultures set the same sound at the beginning, although the words are not related."
+tags: ["Ancient times", "Mesopotamia", "Creation", "Nun", "Eridu"]
 ---
 # NUN
 ## The Absolute Origin in Egypt and Mesopotamia

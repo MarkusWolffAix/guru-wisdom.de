@@ -1,5 +1,5 @@
 ---
-description: "A story based on Venetian and Byzantine legends of Ayia Napa in Cyprus."
+description: "A glowing icon in the forest and a forbidden love: the legends behind the monastery of Ayia Napa in Cyprus."
 tags: ["Ancient times", "Places", "Cyprus", "Ayia Napa", "Sea myths"]
 ---
 

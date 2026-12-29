@@ -3,7 +3,7 @@ title: "Die Magie der Elemente in Tier- und Pflanzennamen"
 subtitle: "Eine faszinierende Sammlung von Lebewesen nach Erde, Wasser, Feuer, Luft und spirituellen Ursprüngen"
 description: "Umfassende Liste von Tieren, Pflanzen und Pilzen, die Bezeichnungen wie Erde, Wasser, Feuer, Luft, Äther, Ur, Om und Liebe in ihrem deutschen Trivialnamen tragen."
 date: 2026-04-04
-tags: ["Elemente", "Sprache", "Biologie", "Etymologie", "Biologie"]
+tags: ["Elemente", "Sprache", "Biologie", "Etymologie"]
 categories: ["symbols", "science"]
 source: markus.wolff - https://gemini.google.com/app/f93fb2f89e18842f
 ---
