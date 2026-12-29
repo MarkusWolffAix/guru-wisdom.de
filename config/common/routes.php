@@ -82,7 +82,7 @@ return [
     Route::get('/Nun')
         ->action(static fn (ResponseFactoryInterface $rf): ResponseInterface => $rf->createResponse(301)->withHeader('Location', '/NunOrigin')),
 
-    // Renamed: 2026-12-29, commit: see git log --follow public/wisdoms/VataPittaBalance.md
+    // Renamed: 2026-12-29, commit 0b71367
     Route::get('/VataPittaMasterplan')
         ->action(static fn (ResponseFactoryInterface $rf): ResponseInterface => $rf->createResponse(301)->withHeader('Location', '/VataPittaBalance')),
 
