@@ -1,5 +1,5 @@
 ---
-description: "Die große Lebensrückschau muss nicht bis zum Ende warten, sondern lässt sich jeden Abend als liebevolles Ausrichten leben. Ohne Strafe oder Selbstverurteilung wird der Tag zu einem geschützten Lernraum, in dem wir Erlebtes in die Liebe heimholen und um Hilfe bitten dürfen."
+description: "Die große Lebensrückschau muss nicht bis zum Ende warten. Jeder Abend lädt zu einem liebevollen Ausrichten ein, ohne Strafe und Selbstverurteilung."
 date: 2026-12-30
 tags: ["Liebe", "Achtsamkeit", "Meditation", "Abendrückschau", "Ausrichten", "Selbsterkenntnis", "Lebensbilanz"]
 categories: ["healing", "love"]

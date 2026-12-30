@@ -1,5 +1,5 @@
 ---
-description: "Looking back on life does not have to wait until the end. Every evening can be a loving realignment. Without punishment or self-judgment, the day becomes a safe place to learn, where we bring what we have lived home to love and may ask for help."
+description: "Looking back on life does not have to wait until the end. Every evening can be a loving realignment, without punishment or self-judgment."
 tags: ["Love", "Mindfulness", "Meditation", "Evening Reflection", "Alignment", "Self-Knowledge", "Life Review"]
 ---
 
