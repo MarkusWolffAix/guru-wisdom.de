@@ -25,40 +25,40 @@ A journey through the river systems of the tri-border region:
 The High Fens is an important European watershed between the Meuse and the Rhine.
 
 ### Size comparison of the main rivers
-| Flow | length | Outflow (mouth) | Characteristics |
+| River | Length | Outflow (mouth) | Characteristics |
 | :--- | :--- | :--- | :--- |
 | **Ourthe** | 165 km | ~ 55 m³/s | Most powerful river, origin in the Ardennes, tributaries of the Venn (55% 31 m³/s). |
-| **Rur** | 165 km | ~ 21 m³/s | Echter Venn river, flows into the Meuse (Netherlands). |
-| **Our** | 96 km | ~ 10 m³/s | Border river, flows into the Rhine (via Sauer/Mosel). |
+| **Rur** | 165 km | ~ 21 m³/s | True High Fens river, flows into the Meuse (Netherlands). |
+| **Our** | 96 km | ~ 10 m³/s | Border river, flows into the Rhine (via Sauer/Moselle). |
 
 ### Hierarchical family tree of the Venn rivers (list view)
 Sorted according to the target river system and the estuary hierarchy.
 
-* **I. SYSTEM RUR (Maas)**
-    * **Rur (main river)** (Empties into: Maas | Location: Roermond (NL))
-        * ↳ **Inde** (Mündet in: Rur | Ort: Jülich)
-            * ↳ **Vichtbach** (Mündet in: Inde | Ort: Stolberg)
-                * ↳ **Dreilägerbach** (Mündet in: Vichtbach | Ort: Roetgen)
-        * ↳ **Perlenbach (Schwalmbach)** (Mündet in: Rur | Ort: Monschau)
-        * ↳ **Kall** (Mündet in: Rur | Ort: Nideggen-Zerkall)
-            * ↳ **Wesebach** (Mündet in: Kall | Ort: Hürtgenwald)
-        * ↳ **Olef** (Mündet in: Urft (-> Rur) | Ort: Schleiden-Gemünd)
+* **I. SYSTEM RUR (Meuse)**
+    * **Rur (main river)** (Empties into: Meuse | Location: Roermond (NL))
+        * ↳ **Inde** (Flows into: Rur | Location: Jülich)
+            * ↳ **Vichtbach** (Flows into: Inde | Location: Stolberg)
+                * ↳ **Dreilägerbach** (Flows into: Vichtbach | Location: Roetgen)
+        * ↳ **Perlenbach (Schwalmbach)** (Flows into: Rur | Location: Monschau)
+        * ↳ **Kall** (Flows into: Rur | Location: Nideggen-Zerkall)
+            * ↳ **Wesebach** (Flows into: Kall | Location: Hürtgenwald)
+        * ↳ **Olef** (Flows into: Urft (-> Rur) | Location: Schleiden-Gemünd)
 
-* **II. SYSTEM OURTHE (Maas)**
+* **II. SYSTEM OURTHE (Meuse)**
     * **Ourthe (collection basin)** (flows into: Meuse | Location: Liège)
-        * ↳ **Amel (Amblève)** (Mündet in: Ourthe | Ort: Comblain-au-Pont)
-            * ↳ **Warche** (Mündet in: Amel | Ort: Malmedy (Bévercé))
+        * ↳ **Amel (Amblève)** (Flows into: Ourthe | Location: Comblain-au-Pont)
+            * ↳ **Warche** (Flows into: Amel | Location: Malmedy (Bévercé))
                 * ↳ **Trôs Marets** (Flows into: Warche | Location: Malmedy)
-                * ↳ **Bayehon** (Mouths into: Warche | Location: Robertville)
+                * ↳ **Bayehon** (Flows into: Warche | Location: Robertville)
             * ↳ **Eau Rouge** (Empties into: Amel | Location: Stavelot)
-        * ↳ **Vesdre (Weser)** (Mündet in: Ourthe | Ort: Liège (Chênée))
-            * ↳ **Hoëgne** (Mündet in: Vesdre | Ort: Pepinster)
-                * **Wayai** (Mouths into: Hoëgne | Location: Theux)
-                * ↳ **Statte** (Mündet in: Hoëgne | Ort: Jalhay)
-            * ↳ **Helle (Hill)** (Mündet in: Vesdre | Ort: Eupen)
-                * ↳ **Soor** (Mündet in: Helle | Ort: Eupen (Baelen))
-            * ↳ **Gileppe** (Mouths into: Vesdre | Location: Limbourg)
-            * ↳ **Getzbach** (Mündet in: Vesdre | Ort: Eupen)
+        * ↳ **Vesdre (Weser)** (Flows into: Ourthe | Location: Liège (Chênée))
+            * ↳ **Hoëgne** (Flows into: Vesdre | Location: Pepinster)
+                * **Wayai** (Flows into: Hoëgne | Location: Theux)
+                * ↳ **Statte** (Flows into: Hoëgne | Location: Jalhay)
+            * ↳ **Helle (Hill)** (Flows into: Vesdre | Location: Eupen)
+                * ↳ **Soor** (Flows into: Helle | Location: Eupen (Baelen))
+            * ↳ **Gileppe** (Flows into: Vesdre | Location: Limbourg)
+            * ↳ **Getzbach** (Flows into: Vesdre | Location: Eupen)
 
 * **III. SYSTEM Our and Kyll (Moselle->Rhine)**
     * **Our (main river)** (flows into: Sauer (-> Moselle) | Location: Wallendorf)
