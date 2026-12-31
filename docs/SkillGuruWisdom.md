@@ -61,7 +61,17 @@ Führe eine vollständige Archivierungssequenz in genau dieser Reihenfolge aus:
       - Alles links davon wird zur H1 (`# Titel`).
       - Alles rechts davon wird zur H2 (`## Untertitel`).
       - *Diese Überschriften müssen direkt unter dem YAML-Block im Markdown-Inhalt platziert werden.*
-  - **Kategorien (Zwingend!):** Wähle 1 bis maximal 2 Kategorien AUSSCHLIESSLICH aus dieser genauen Liste (nach Relevanz geordnet): *Spiritualität & Mystik, Geschichte & Mythen, Wissenschaft & Natur, Heimat & Herkunft, Heilung & Achtsamkeit, Symbole & Muster, Liebe & Verbundenheit.*
+  - **Beschreibung (Zwingend!):** Die `description` hat höchstens 145 Zeichen (inklusive Leerzeichen) und enthält KEINEN Doppelpunkt.
+  - **Kategorien (Zwingend!):** Wähle 1 bis maximal 2 Kategorien AUSSCHLIESSLICH aus dieser genauen Liste (nach Relevanz geordnet). Schreibe in `categories` NUR das englische Kürzel, niemals den deutschen Namen:
+      - `spirituality` (Spiritualität & Mystik)
+      - `history` (Geschichte & Mythen)
+      - `healing` (Heilung & Achtsamkeit)
+      - `science` (Wissenschaft & Natur)
+      - `symbols` (Symbole & Muster)
+      - `love` (Liebe & Verbundenheit)
+      - `home` (Heimat & Herkunft)
+      - `philosophy` (Philosophie)
+      - `body-mind` (Körper & Geist)
   - **Tags (Zwingend!):** Erstelle ein flaches Inline-Array bestehend aus 2 bis 4 "Unified Tags" UND 2 bis 4 "Spezifischen Keywords".
       - *Erlaubte Unified Tags (nur aus diesen wählen):*
           - Traditionen: Hinduismus, Christentum, Buddhismus, Antike, Sufismus
@@ -75,10 +85,10 @@ Führe eine vollständige Archivierungssequenz in genau dieser Reihenfolge aus:
 
 ```yaml
 ---
-description: "<Eine prägnante Beschreibung der Erkenntnis in 1-2 Sätzen>"
+description: "<Eine prägnante Beschreibung der Erkenntnis, höchstens 145 Zeichen>"
 date: YYYY-MM-DD
 tags: ["<UnifiedTag1>", "<UnifiedTag2>", "<SpezifischesKeyword1>", "<SpezifischesKeyword2>"]
-categories: ["<Kategorie1>", "<Kategorie2>"]
+categories: ["<Kürzel1>", "<Kürzel2>"]
 ---
 ```
 # <Inhalt der H1>
