@@ -1,5 +1,5 @@
 ---
-original: ?
+original: de
 ---
 
 ## Lyrik
