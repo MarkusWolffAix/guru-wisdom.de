@@ -85,6 +85,12 @@ final class GuruWisdomService
             'video_unsupported' => 'Dein Browser unterstützt das Video-Tag nicht. Bitte aktualisiere deinen Browser.',
             'image_alt' => 'Bild zur Weisheit',
             'html_fullscreen' => 'Im Vollbild öffnen',
+            'speech_play' => 'Text von einer KI-Stimme vorlesen lassen',
+            'speech_close' => 'Vorlesen beenden',
+            'speech_resume' => 'Abspielen (KI-Stimme)',
+            'speech_pause' => 'Pause',
+            'speech_position' => 'Position in der Vorlesung',
+            'speech_error' => 'Die Aufnahme lässt sich gerade nicht abspielen.',
         ],
         'en' => [
             'youtube_title' => 'External YouTube video',
@@ -99,6 +105,12 @@ final class GuruWisdomService
             'video_unsupported' => 'Your browser does not support the video tag. Please update your browser.',
             'image_alt' => 'Image of wisdom',
             'html_fullscreen' => 'Open full screen',
+            'speech_play' => 'Have the text read aloud by an AI voice',
+            'speech_close' => 'Stop reading',
+            'speech_resume' => 'Play (AI voice)',
+            'speech_pause' => 'Pause',
+            'speech_position' => 'Position in the reading',
+            'speech_error' => 'The recording cannot be played right now.',
         ],
     ];
 
@@ -364,6 +376,79 @@ final class GuruWisdomService
         $safeUrl = htmlspecialchars($url, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 
         return '<audio controls preload="metadata"> <source src="' . $safeUrl . '" type="audio/mpeg"> </audio>';
+    }
+
+    /**
+     * URL of the spoken recording of the wisdom text (not the song, see getAudioHtml()).
+     * Whether the recording exists is checked by SpeechAvailabilityService.
+     *
+     * @param string $id     The wisdom ID.
+     * @param string $locale The language code ('de' or 'en').
+     */
+    public static function getSpeechUrl(string $id, string $locale = 'de'): string
+    {
+        return self::MEDIA_BASE_URL . '/audio/speech/' . ($locale === 'en' ? 'en/' : '') . rawurlencode($id) . '.m4a';
+    }
+
+    /**
+     * Button that reads the wisdom aloud. /js/speech.js loads the recording on the first click only.
+     *
+     * @param string $id     The wisdom ID.
+     * @param string $locale The language code ('de' or 'en').
+     * @return string The HTML `<button>` element.
+     */
+    public function getSpeechButtonHtml(string $id, string $locale = 'de'): string
+    {
+        $url = self::getSpeechUrl($id, $locale);
+        $play = $this->t('speech_play', $locale);
+
+        // Ear icon: Tabler Icons (MIT)
+        return '<button type="button" class="speech-btn" data-src="' . $url . '" data-label-play="' . $play
+            . '" data-label-close="' . $this->t('speech_close', $locale) . '" title="' . $play . '" aria-label="' . $play . '">'
+            . '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+            . '<path d="M6 10a7 7 0 1 1 13 3.6a10 10 0 0 1 -2 2a8 8 0 0 0 -2 3a4.5 4.5 0 0 1 -6.8 1.4"/><path d="M10 10a3 3 0 1 1 5 2.2"/></svg>'
+            . '</button>';
+    }
+
+    /**
+     * Slim line with play/pause, time and position slider. Hidden until the ear is clicked.
+     *
+     * @param string $locale The language code ('de' or 'en').
+     */
+    public function getSpeechBarHtml(string $locale = 'de'): string
+    {
+        $resume = $this->t('speech_resume', $locale);
+
+        return '<div class="speech-bar" data-error="' . $this->t('speech_error', $locale) . '" hidden>'
+            . '<button type="button" class="speech-toggle" data-label-play="' . $resume . '" data-label-pause="'
+            . $this->t('speech_pause', $locale) . '" title="' . $resume . '" aria-label="' . $resume . '">'
+            . '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
+            . '<path class="speech-icon-play" d="M7 4.5v15l12 -7.5z"/>'
+            . '<path class="speech-icon-pause" d="M6 5h4v14h-4zM14 5h4v14h-4z"/></svg></button>'
+            . '<span class="speech-time">0:00</span>'
+            . '<input type="range" class="speech-seek" min="0" max="0" step="1" value="0" aria-label="' . $this->t('speech_position', $locale) . '">'
+            . '<span class="speech-duration"></span>'
+            . '<span class="speech-error" aria-live="polite"></span>'
+            . '</div>';
+    }
+
+    /**
+     * Puts the button behind the first H1 of the rendered text and the bar below it (below the
+     * subtitle if an H2 follows directly). The page hides its own title while the text is open.
+     */
+    public static function addSpeechToText(string $html, string $button, string $bar): string
+    {
+        if ($button === '') {
+            return $html;
+        }
+
+        return preg_replace_callback(
+            '~(<h1>.*?</h1>)(\s*<h2>.*?</h2>)?~s',
+            static fn (array $m): string => '<div class="speech-title">' . $m[1] . '&nbsp;' . $button . '</div>'
+                . ($m[2] ?? '') . $bar,
+            $html,
+            1
+        ) ?? $html;
     }
 
     /**

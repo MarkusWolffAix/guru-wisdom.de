@@ -13,6 +13,7 @@ use Yiisoft\Yii\View\Renderer\WebViewRenderer;
 use App\Service\CategoryLabelService;
 use App\Service\GuruWisdomService;
 use App\Service\SitemapBuilder;
+use App\Service\SpeechAvailabilityService;
 use App\Service\WisdomCacheService;
 use App\Web\NotFound\NotFoundHandler;
 
@@ -37,6 +38,7 @@ final class Action implements RequestHandlerInterface
      * @param GuruWisdomService  $guruWisdom   Helper class for accessing the parsed wisdom data.
      * @param WisdomCacheService $wisdomCache  Service für die performante Navigation.
      * @param CategoryLabelService $categoryLabels Liefert die Anzeigenamen der Kategorien je Sprache.
+     * @param SpeechAvailabilityService $speechAvailability Tells whether a spoken recording exists.
      */
     public function __construct(
         WebViewRenderer $viewRenderer, 
@@ -45,7 +47,8 @@ final class Action implements RequestHandlerInterface
         private WisdomCacheService $wisdomCache,
         private NotFoundHandler $notFoundHandler,
         private CategoryLabelService $categoryLabels,
-        private ResponseFactoryInterface $responseFactory
+        private ResponseFactoryInterface $responseFactory,
+        private SpeechAvailabilityService $speechAvailability
     ) {
         // Set the view path to the current directory of this class
         $this->viewRenderer = $viewRenderer->withViewPath(__DIR__);
@@ -128,7 +131,11 @@ final class Action implements RequestHandlerInterface
         $wisdomData = $this->guruWisdom->parseFile($id,$locale);
         $image      = $this->guruWisdom->getImageHtml($id,$locale);
         $audio      = GuruWisdomService::hasAudio($wisdomData) ? $this->guruWisdom->getAudioHtml($id, $locale) : '';
-        
+        $speechButton = $this->speechAvailability->exists(GuruWisdomService::getSpeechUrl($id, $locale))
+            ? $this->guruWisdom->getSpeechButtonHtml($id, $locale)
+            : '';
+        $speechBar    = $speechButton === '' ? '' : $this->guruWisdom->getSpeechBarHtml($locale);
+
         // Navigation (Neuere / Ältere Weisheit für die Pfeile)
         $neighbors = $this->wisdomCache->getNeighbors($id,$locale);
         $newerWisdom = $neighbors['newer'];
@@ -155,7 +162,9 @@ final class Action implements RequestHandlerInterface
                 'id'          => $id, 
                 'isDraft'     => (bool)($wisdomData['draft'] ?? false),
                 'scheduledFor' => $scheduledFor,
-                'wisdomText'  => $wisdomData['htmloutput'] ?? '', 
+                'wisdomText'  => GuruWisdomService::addSpeechToText((string)($wisdomData['htmloutput'] ?? ''), $speechButton, $speechBar),
+                'speechButton' => $speechButton,
+                'speechBar'   => $speechBar,
                 'title'       => $wisdomData['title'] ?? 'No Title',
                 'subtitle'    => $wisdomData['subtitle'] ?? '',
                 'description' => $wisdomData['description'] ?? '',

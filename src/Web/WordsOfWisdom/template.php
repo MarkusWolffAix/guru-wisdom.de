@@ -15,6 +15,8 @@ use Yiisoft\View\WebView;
  * @var string      $wisdomText     The parsed HTML text/markdown content.
  * @var string      $image          The rendered HTML string for the image.
  * @var string      $audio          The rendered HTML string for the audio player.
+ * @var string      $speechButton   Button that reads the text aloud (empty without a recording).
+ * @var string      $speechBar      Time, slider and AI voice note of the reading (empty without a recording).
  * @var string|null $description    A short description or excerpt.
  * @var string|null $prevId         The ID of the previous wisdom (for navigation).
  * @var string|null $nextId         The ID of the next wisdom (for navigation).
@@ -139,9 +141,10 @@ $jsonLd = json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICO
         <div class="preview-container" id="previewContainer">
             <div class="preview-content">
                 <div class="p-4 pb-2 text-center">
-                    <h1 class="mb-2"><?= Html::encode($title) ?></h1>
-                    <?php if (!empty($subtitle)): ?><h2 class="text-muted mb-3" style="font-size: 1.2rem;"><?= Html::encode($subtitle) ?></h2>
-                    <?php endif; ?><?php if (!empty($description)): ?><p style="font-size: 1.1rem; color: #555;"><?= Html::encode($description) ?></p>
+                    <?php if ($speechButton !== ''): ?><div class="speech-title"><h1><?= Html::encode($title) ?></h1>&nbsp;<?= $speechButton ?></div>
+                    <?php else: ?><h1 class="mb-2"><?= Html::encode($title) ?></h1>
+                    <?php endif; ?><?php if (!empty($subtitle)): ?><h2 class="text-muted mb-3" style="font-size: 1.2rem;"><?= Html::encode($subtitle) ?></h2>
+                    <?php endif; ?><?= $speechBar ?><?php if (!empty($description)): ?><p style="font-size: 1.1rem; color: #555;"><?= Html::encode($description) ?></p>
                     <?php endif; ?> 
                 </div>
             </div>
@@ -161,6 +164,10 @@ $jsonLd = json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICO
     <img src="/hit/<?= Html::encode($id) ?>" width="1" height="1" alt="" aria-hidden="true" style="position:absolute;left:-9999px">
 <?php endif; ?>
 <?php
+if ($speechButton !== '') {
+    $this->registerJsFile('/js/speech.js', WebView::POSITION_HEAD, ['defer' => true]);
+}
+
 // Auto height for own HTML pages embedded with [html:Name|Title|Height]:
 // the script is only loaded when this wisdom actually embeds such a page.
 if (str_contains($wisdomText, 'data-autoheight="true"')) {
