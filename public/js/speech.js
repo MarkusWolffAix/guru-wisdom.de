@@ -7,23 +7,29 @@ document.addEventListener('DOMContentLoaded', function () {
     const bars = document.querySelectorAll('.speech-bar');
     if (buttons.length === 0) return;
 
+    const tips = document.querySelectorAll('.speech-tip');
+    const TIP_MS = 5000;
     let speech = null;
+    let tipTimer = 0;
 
     function formatTime(seconds) {
         const total = Math.floor(seconds);
         return Math.floor(total / 60) + ':' + String(total % 60).padStart(2, '0');
     }
 
-    function setLabel(button, label) {
-        button.title = label;
-        button.setAttribute('aria-label', label);
+    // Names the AI voice at the start of the reading, also on touch screens without hover
+    function showTip(visible) {
+        clearTimeout(tipTimer);
+        tips.forEach(function (tip) { tip.classList.toggle('is-visible', visible); });
+        if (visible) tipTimer = setTimeout(function () { showTip(false); }, TIP_MS);
     }
 
     function showState() {
         const playing = !speech.paused && !speech.ended;
         toggles.forEach(function (toggle) {
             toggle.classList.toggle('is-playing', playing);
-            setLabel(toggle, playing ? toggle.dataset.labelPause : toggle.dataset.labelPlay);
+            toggle.title = playing ? toggle.dataset.labelPause : toggle.dataset.labelPlay;
+            toggle.setAttribute('aria-label', toggle.title);
         });
     }
 
@@ -47,7 +53,7 @@ document.addEventListener('DOMContentLoaded', function () {
             bar.querySelector('.speech-error').textContent = '';
         });
         buttons.forEach(function (button) {
-            setLabel(button, visible ? button.dataset.labelClose : button.dataset.labelPlay);
+            button.setAttribute('aria-label', visible ? button.dataset.labelClose : button.dataset.labelPlay);
         });
     }
 
@@ -92,8 +98,10 @@ document.addEventListener('DOMContentLoaded', function () {
         button.addEventListener('click', function (event) {
             event.stopPropagation(); // a click on the preview opens the text
             if (bars[0].hidden) {
+                showTip(true);
                 play();
             } else {
+                showTip(false);
                 speech.pause();
                 showBars(false);
             }

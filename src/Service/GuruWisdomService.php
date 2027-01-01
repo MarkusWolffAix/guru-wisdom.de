@@ -392,10 +392,12 @@ final class GuruWisdomService
 
     /**
      * Button that reads the wisdom aloud. /js/speech.js loads the recording on the first click only.
+     * The tooltip names the AI voice (required by OpenAI). It also shows for a few seconds when the
+     * reading starts, because touch screens have no hover.
      *
      * @param string $id     The wisdom ID.
      * @param string $locale The language code ('de' or 'en').
-     * @return string The HTML `<button>` element.
+     * @return string The HTML `<button>` element and its tooltip.
      */
     public function getSpeechButtonHtml(string $id, string $locale = 'de'): string
     {
@@ -404,10 +406,10 @@ final class GuruWisdomService
 
         // Ear icon: Tabler Icons (MIT)
         return '<button type="button" class="speech-btn" data-src="' . $url . '" data-label-play="' . $play
-            . '" data-label-close="' . $this->t('speech_close', $locale) . '" title="' . $play . '" aria-label="' . $play . '">'
+            . '" data-label-close="' . $this->t('speech_close', $locale) . '" aria-label="' . $play . '">'
             . '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
             . '<path d="M6 10a7 7 0 1 1 13 3.6a10 10 0 0 1 -2 2a8 8 0 0 0 -2 3a4.5 4.5 0 0 1 -6.8 1.4"/><path d="M10 10a3 3 0 1 1 5 2.2"/></svg>'
-            . '</button>';
+            . '</button><span class="speech-tip" aria-hidden="true">' . $play . '</span>';
     }
 
     /**

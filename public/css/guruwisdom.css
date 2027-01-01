@@ -250,7 +250,7 @@ audio::-webkit-media-controls-enclosure {
    Read aloud: ear icon behind the title, slim bar while reading (js/speech.js)
    ========================================= */
 /* Font of the h1, so that "vertical-align: middle" of the ear refers to the title text */
-.speech-title { font-family: 'Caveat', cursive; font-size: 2.8rem; text-align: center; line-height: 1.2; margin-bottom: 0.5rem; }
+.speech-title { position: relative; font-family: 'Caveat', cursive; font-size: 2.8rem; text-align: center; line-height: 1.2; margin-bottom: 0.5rem; }
 .speech-title h1 { display: inline; }
 
 .speech-btn {
@@ -262,13 +262,17 @@ audio::-webkit-media-controls-enclosure {
     margin: -8px -8px -8px -9px; /* larger touch area without moving the text; gap to the title: about 2px plus the padding */
     background: none;
     border: 0;
-    color: #8a5a44;
+    color: #444444;
     line-height: 1;
     vertical-align: middle;
     cursor: pointer;
     filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.3));
-    transition: transform 0.2s ease, filter 0.2s ease;
+    transition: transform 0.2s ease, filter 0.2s ease, color 0.2s ease;
 }
+
+.speech-btn:hover,
+.speech-btn:focus-visible,
+.speech-toggle:hover { color: #c9700f; }
 
 .speech-btn:hover,
 .speech-btn:focus-visible {
@@ -283,7 +287,37 @@ audio::-webkit-media-controls-enclosure {
 }
 
 .speech-btn:active { transform: translateY(1px); }
-.speech-toggle { display: flex; position: relative; top: -2px; margin-right: -8px; padding: 8px; background: none; border: 0; color: #8a5a44; cursor: pointer; }
+/* Tooltip below the title: centred on the title, so it never leaves the card */
+.speech-tip {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 5;
+    width: max-content;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 5px 12px;
+    border-radius: 8px;
+    background: #444444;
+    color: #ffffff;
+    font-family: 'Lora', serif;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.2s ease, visibility 0.2s;
+}
+
+.speech-btn:focus-visible + .speech-tip,
+.speech-tip.is-visible { opacity: 1; visibility: visible; }
+
+@media (hover: hover) {
+    .speech-btn:hover + .speech-tip { opacity: 1; visibility: visible; }
+}
+
+.speech-toggle { display: flex; position: relative; top: -2px; margin-right: -8px; padding: 8px; background: none; border: 0; color: #444444; cursor: pointer; }
 .speech-toggle .speech-icon-pause,
 .speech-toggle.is-playing .speech-icon-play { display: none; }
 .speech-toggle.is-playing .speech-icon-pause { display: inline; }
@@ -300,7 +334,7 @@ audio::-webkit-media-controls-enclosure {
 }
 
 .speech-bar[hidden] { display: none; }
-.speech-seek { flex: 1; min-width: 0; accent-color: #8a5a44; cursor: pointer; }
+.speech-seek { flex: 1; min-width: 0; accent-color: #444444; cursor: pointer; }
 .speech-bar.has-error { justify-content: center; }
 .speech-bar.has-error > :not(.speech-error) { display: none; }
 

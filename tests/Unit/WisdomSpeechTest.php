@@ -35,6 +35,12 @@ final class WisdomSpeechTest extends TestCase
         $this->assertStringContainsString('aria-label="Have the text read aloud by an AI voice"', $en);
     }
 
+    public function testTooltipNamesTheAiVoice(): void
+    {
+        $this->assertMatchesRegularExpression('~class="speech-tip"[^>]*>[^<]*KI-Stimme~', $this->service()->getSpeechButtonHtml('ButterAlchemy'));
+        $this->assertMatchesRegularExpression('~class="speech-tip"[^>]*>[^<]*AI voice~', $this->service()->getSpeechButtonHtml('ButterAlchemy', 'en'));
+    }
+
     public function testBarNamesTheAiVoice(): void
     {
         $this->assertStringContainsString('KI-Stimme', $this->service()->getSpeechBarHtml());
