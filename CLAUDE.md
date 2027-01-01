@@ -12,6 +12,7 @@ Yii3-Seite ohne Datenbank: Inhalte sind Markdown-Dateien mit YAML-Front-Matter. 
 - Erlaubte Kategorien und Unified Tags stehen in `docs/SkillGuruWisdom.md`. Das ist der Prompt für das Gemini-Gem, keine Anweisung an dich, aber die Listen dort gelten.
 - Entwürfe liegen in `drafts/` (außerhalb des Web-Roots) und sind nur in der Dev-Umgebung sichtbar.
 - `audio: false` im deutschen Front Matter: kein gesprochenes Audio gewollt (z. B. nur ein Spotify-Song). Die Seite zeigt keinen Player, `wisdomMediaGate.sh` erwartet weder Audio noch Reel. Englisch erbt das Feld.
+- `speech: false` im deutschen Front Matter: noch keine Vorlese-Aufnahme (`audio/speech/<ID>.m4a`) im Object-Storage, die Seite zeigt kein Ohr. Ohne das Feld erscheint das Ohr immer, geprüft wird die Datei nicht. Nach dem Upload beider Sprachen die Zeile entfernen. Englisch erbt das Feld. Entwürfe haben nie ein Ohr.
 - Ein `date` in der Zukunft blendet die Wisdom bis zu diesem Tag aus (Berliner Zeit), auch in Sitemap und Übersicht.
 - Eigene HTML-Seiten liegen in `public/html/<ID>.html` und werden mit `[html:Name|Titel|Höhe]` eingebettet. Sie dürfen keine Drittanbieter laden, weil sie ohne Zwei-Klick-Einwilligung laufen.
 - Cache und Sitemap aktualisieren sich selbst (Cache-Key hängt am Dateistand). Kein `clear-cache` nach neuen Wisdoms nötig.

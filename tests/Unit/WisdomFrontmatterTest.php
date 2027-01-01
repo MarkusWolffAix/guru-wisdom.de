@@ -129,9 +129,12 @@ final class WisdomFrontmatterTest extends TestCase
             "{$label} lists a category twice."
         );
 
-        // Optional switch: "audio: false" = no audio player (see WisdomAudioTest)
-        if (array_key_exists('audio', $data)) {
-            $this->assertSame('false', $data['audio'], "'audio' in {$label} may only be false (leave it out otherwise).");
+        // Optional switches: "audio: false" = no audio player (see WisdomAudioTest),
+        // "speech: false" = no read aloud button (see WisdomSpeechTest)
+        foreach (['audio', 'speech'] as $switch) {
+            if (array_key_exists($switch, $data)) {
+                $this->assertSame('false', $data[$switch], "'{$switch}' in {$label} may only be false (leave it out otherwise).");
+            }
         }
 
         // Optional: the Gemini chat the wisdom comes from; English inherits it. Added later, so it may be missing.

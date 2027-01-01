@@ -356,9 +356,23 @@ final class GuruWisdomService
      */
     public static function hasAudio(array $data): bool
     {
-        $value = $data['audio'] ?? null;
+        return !self::isSwitchedOff($data['audio'] ?? null);
+    }
 
-        return !is_string($value) || !in_array(strtolower(trim($value)), ['false', 'no', 'off', '0'], true);
+    /**
+     * Whether the page offers the spoken recording of the text. Every published wisdom has one, drafts never do.
+     * "speech: false" in the front matter hides the button until the recording is uploaded.
+     *
+     * @param array<array-key, mixed> $data Parsed wisdom (parseFile) or front matter (getFrontMatter).
+     */
+    public static function hasSpeech(array $data): bool
+    {
+        return empty($data['draft']) && !self::isSwitchedOff($data['speech'] ?? null);
+    }
+
+    private static function isSwitchedOff(mixed $value): bool
+    {
+        return is_string($value) && in_array(strtolower(trim($value)), ['false', 'no', 'off', '0'], true);
     }
 
     /**
@@ -380,7 +394,7 @@ final class GuruWisdomService
 
     /**
      * URL of the spoken recording of the wisdom text (not the song, see getAudioHtml()).
-     * Whether the recording exists is checked by SpeechAvailabilityService.
+     * Whether the page offers it is decided by hasSpeech().
      *
      * @param string $id     The wisdom ID.
      * @param string $locale The language code ('de' or 'en').

@@ -5,20 +5,14 @@ declare(strict_types=1);
 namespace App\Tests\Unit;
 
 use App\Service\GuruWisdomService;
-use App\Service\SpeechAvailabilityService;
 use PHPUnit\Framework\TestCase;
 use Yiisoft\Aliases\Aliases;
-use Yiisoft\Cache\ArrayCache;
-use Yiisoft\Cache\Cache;
 
 /**
- * Read aloud button: HTML, place in the text and the cached check for the recording.
+ * Read aloud button: HTML, place in the text and the switch in the front matter.
  */
 final class WisdomSpeechTest extends TestCase
 {
-    /** Nothing listens on this port, so a real request fails at once. */
-    private const UNREACHABLE = 'http://127.0.0.1:1/audio/speech/Any.m4a';
-
     private function service(): GuruWisdomService
     {
         return new GuruWisdomService(new Aliases(['@public' => sys_get_temp_dir()]), false);
@@ -58,19 +52,31 @@ final class WisdomSpeechTest extends TestCase
         $this->assertSame($html, GuruWisdomService::addSpeechToText($html, '', ''));
     }
 
-    public function testUnreachableMediaServerMeansNoRecordingAndIsCached(): void
+    public function testSwitchAndDraftsHideTheButton(): void
     {
-        $cache = new Cache(new ArrayCache());
-
-        $this->assertFalse((new SpeechAvailabilityService($cache))->exists(self::UNREACHABLE));
-        $this->assertFalse($cache->psr()->get(SpeechAvailabilityService::cacheKey(self::UNREACHABLE)));
+        $this->assertTrue(GuruWisdomService::hasSpeech([]));
+        $this->assertTrue(GuruWisdomService::hasSpeech(['draft' => false, 'audio' => 'false']));
+        $this->assertFalse(GuruWisdomService::hasSpeech(['speech' => 'false']));
+        $this->assertFalse(GuruWisdomService::hasSpeech(['draft' => true]));
     }
 
-    public function testCachedAnswerIsUsedWithoutARequest(): void
+    public function testEnglishInheritsTheSwitch(): void
     {
-        $cache = new Cache(new ArrayCache());
-        $cache->psr()->set(SpeechAvailabilityService::cacheKey(self::UNREACHABLE), true);
+        $dir = sys_get_temp_dir() . '/wisdom-speech-' . bin2hex(random_bytes(4));
+        mkdir($dir . '/wisdoms/en', 0777, true);
+        file_put_contents($dir . '/wisdoms/Silent.md', "---\nspeech: false\n---\n# Still\n");
+        file_put_contents($dir . '/wisdoms/en/Silent.md', "---\ndescription: \"x\"\n---\n# Silent\n");
 
-        $this->assertTrue((new SpeechAvailabilityService($cache))->exists(self::UNREACHABLE));
+        try {
+            $service = new GuruWisdomService(new Aliases(['@public' => $dir]), false);
+            $this->assertFalse(GuruWisdomService::hasSpeech($service->parseFile('Silent', 'de')));
+            $this->assertFalse(GuruWisdomService::hasSpeech($service->parseFile('Silent', 'en')));
+        } finally {
+            unlink($dir . '/wisdoms/en/Silent.md');
+            unlink($dir . '/wisdoms/Silent.md');
+            rmdir($dir . '/wisdoms/en');
+            rmdir($dir . '/wisdoms');
+            rmdir($dir);
+        }
     }
 }
