@@ -25,6 +25,13 @@ services:
       - caddy_data:/data
       - caddy_config:/config
 
+# The private network of the servers allows packets up to 1450 bytes, the Docker default is 1500:
+# larger packets get lost and TLS connections from the container hang for about 4 seconds.
+networks:
+  default:
+    driver_opts:
+      com.docker.network.driver.mtu: "1450"
+
 volumes:
   app_public_assets:
   app_runtime:
