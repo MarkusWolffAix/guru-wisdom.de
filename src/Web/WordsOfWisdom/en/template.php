@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use App\Web\Shared\AssetUrl;
 use Yiisoft\Html\Html;
 use Yiisoft\View\WebView;
 
@@ -165,7 +166,7 @@ $jsonLd = json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICO
 <?php endif; ?>
 <?php
 if ($speechButton !== '') {
-    $this->registerJsFile('/js/speech.js', WebView::POSITION_HEAD, ['defer' => true]);
+    $this->registerJsFile(AssetUrl::versioned('/js/speech.js'), WebView::POSITION_HEAD, ['defer' => true]);
 }
 
 // Auto height for own HTML pages embedded with [html:Name|Title|Height]:

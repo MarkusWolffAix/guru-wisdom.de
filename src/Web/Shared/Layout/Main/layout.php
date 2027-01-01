@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use App\Web\Shared\AssetUrl;
 use App\Web\Shared\LanguageSwitchHolder;
 use Yiisoft\Html\Html;
 
@@ -61,7 +62,7 @@ $this->beginPage();
 <link type="font/woff2" href="/fonts/lora-variable-italic.woff2" rel="preload" as="font" crossorigin="anonymous">
 <link type="image/x-icon" href="/favicon.ico" rel="icon">
 <link href="/css/bootstrap.5.3.2.min.css" rel="stylesheet">
-<link href="/css/guruwisdom.css" rel="stylesheet">
+<link href="<?= AssetUrl::versioned('/css/guruwisdom.css') ?>" rel="stylesheet">
 
 </head>
 
